@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inspiração</title>
+<meta name="description" content="Duas pausas por dia: um texto curto e um podcast sobre ideias que ajudam a viver melhor.">
+<meta name="theme-color" content="#e9dfcf">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="imagens/icone-192.png">
+<link rel="apple-touch-icon" href="imagens/icone-192.png">
+<link rel="preload" as="image" href="imagens/manha.webp">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<header class="capa" id="capa">
+  <div class="capa-img" id="capa-img"></div>
+  <div class="capa-veu"></div>
+  <nav class="topo">
+    <a class="marca" href="./">Inspiração</a>
+    <div class="topo-acoes">
+      <button id="instalar" hidden>Instalar</button>
+      <a href="https://adrianobarrosc.github.io/dashboard-pessoal/">Dashboard</a>
+    </div>
+  </nav>
+  <div class="capa-txt">
+    <p class="selo" id="selo">Carregando…</p>
+    <h1 id="titulo">&nbsp;</h1>
+    <p class="linha-fina" id="linha-fina"></p>
+  </div>
+</header>
+
+<main>
+  <section class="ouvir vidro" id="ouvir" hidden>
+    <button class="play" id="play" aria-label="Ouvir o podcast"><span></span></button>
+    <div class="ouvir-meio">
+      <p class="ouvir-rot">Podcast desta pausa · <span id="dur"></span></p>
+      <div class="barra" id="barra"><i id="prog"></i></div>
+    </div>
+    <span class="tempo" id="tempo">0:00</span>
+    <audio id="audio" preload="none"></audio>
+  </section>
+
+  <article class="texto" id="texto"></article>
+
+  <section class="dialogo" id="dialogo-sec" hidden>
+    <h2>Ideias em diálogo</h2>
+    <div class="cartoes" id="dialogo"></div>
+  </section>
+
+  <section class="pratica vidro" id="pratica-sec" hidden>
+    <h2>Para praticar hoje</h2>
+    <ol id="pratica"></ol>
+  </section>
+
+  <section class="pergunta" id="pergunta-sec" hidden>
+    <p class="rot">Uma pergunta para levar</p>
+    <p id="pergunta"></p>
+  </section>
+
+  <section class="leituras" id="leituras-sec" hidden>
+    <h2>Para ir mais fundo</h2>
+    <ul id="leituras"></ul>
+  </section>
+
+  <section class="arquivo" id="arquivo-sec" hidden>
+    <h2>Pausas anteriores</h2>
+    <ul id="arquivo"></ul>
+  </section>
+
+  <p class="nota">Textos escritos pelo Claude, inspirados livremente nas ideias dos autores citados — não são citações deles. Novas pausas às 8h e às 14h. Imagens criadas no Figma.</p>
+</main>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>

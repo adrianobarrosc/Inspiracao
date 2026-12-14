@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-14-tarde",
+  "data": "2026-12-14",
+  "turno": "tarde",
+  "data_extenso": "Segunda-feira, 14 de dezembro de 2026",
+  "tema": "Descanso",
+  "titulo": "O descanso não é um prêmio",
+  "linha_fina": "Parar não precisa ser merecido. É parte do trabalho bem feito — e da vida que o trabalho deveria servir.",
+  "texto": [
+    "Há um tipo de cansaço que não vem de um chefe exigente nem de uma tarefa difícil. Ele vem de dentro, de uma voz que repete que ainda dá para fazer mais um pouco: mais uma mensagem, mais um item riscado da lista, mais uma checada no celular antes de dormir. O filósofo Byung-Chul Han chama a nossa época de sociedade do desempenho justamente por isso. Ninguém precisa nos obrigar; nós mesmos assumimos o papel de quem cobra e de quem é cobrado, e por isso fica tão difícil perceber quando passamos do ponto.",
+    "Nessa lógica, o descanso vira recompensa. Só parece legítimo parar depois de cumprir tudo, como um prêmio concedido a quem zerou a caixa de entrada. O problema é que a lista nunca zera. Oliver Burkeman lembra que uma vida longa tem algo como quatro mil semanas, e que a quantidade de coisas interessantes, urgentes ou importantes que poderíamos fazer é sempre maior do que isso. Quem espera terminar tudo para então descansar está esperando por um dia que não vem.",
+    "A saída que Burkeman propõe não é uma técnica de produtividade mais esperta, e sim um alívio: aceitar que vamos deixar coisas por fazer. Escolher conscientemente o que fica de fora devolve à pessoa uma parte do controle que a agenda lotada tinha roubado. Descansar, nesse sentido, deixa de ser uma falha de disciplina e passa a ser uma decisão sobre o que realmente importa hoje.",
+    "Há também um detalhe do corpo que ajuda a entender por que é tão difícil parar. A psiquiatra Anna Lembke descreve o cérebro como uma balança entre prazer e desconforto. Cada estímulo rápido — uma notificação, um vídeo curto, a pequena satisfação de responder mais um e-mail — empurra a balança para um lado, e o organismo reage puxando para o outro. Por isso, depois de uma tarde inteira de pequenas recompensas, não nos sentimos descansados, e sim inquietos. O descanso verdadeiro costuma ser menos estimulante do que imaginamos: uma caminhada sem fone, alguns minutos olhando a janela, um almoço sem tela.",
+    "Juntas, essas ideias apontam para uma mudança simples de postura. Em vez de perguntar se você já fez o suficiente para merecer uma pausa, vale perguntar que tipo de pausa vai deixar você inteiro para o que ainda importa no dia. No serviço público, em que as demandas raramente terminam e muitas vezes chegam ao mesmo tempo, essa pergunta não é luxo: é o que separa o cansaço que se acumula da energia que se renova.",
+    "Descansar não é desistir do trabalho. É lembrar que ele existe para servir a uma vida, e não o contrário."
+  ],
+  "destaque": "Em vez de perguntar se você já merece uma pausa, pergunte que pausa vai deixar você inteiro para o que ainda importa.",
+  "autores": [
+    {
+      "nome": "Byung-Chul Han",
+      "campo": "Filosofia",
+      "ideia": "Na sociedade do desempenho, a cobrança deixa de vir de fora: cada um vira o próprio fiscal, e o cansaço nasce do excesso de positividade."
+    },
+    {
+      "nome": "Oliver Burkeman",
+      "campo": "Tempo e finitude",
+      "ideia": "Nunca daremos conta de tudo. Aceitar esse limite libera para escolher com clareza o que merece a nossa atenção."
+    },
+    {
+      "nome": "Anna Lembke",
+      "campo": "Psiquiatria",
+      "ideia": "O cérebro busca equilíbrio entre prazer e desconforto; excesso de pequenos estímulos deixa a mente mais inquieta, não mais descansada."
+    }
+  ],
+  "pratica": [
+    "Marque na agenda uma pausa de 10 minutos à tarde e trate-a como um compromisso, não como sobra de tempo.",
+    "Escolha hoje uma tarefa para deixar conscientemente para depois — e diga isso a si mesmo com todas as letras.",
+    "Faça uma pausa sem tela: caminhe, beba água, olhe para longe pela janela.",
+    "À noite, antes de dormir, anote em uma linha o que ficou bem feito, em vez do que faltou."
+  ],
+  "pergunta": "Se a sua lista nunca vai terminar, o que você escolhe fazer bem hoje — e o que escolhe deixar ir?",
+  "leituras": [
+    {
+      "autor": "Byung-Chul Han",
+      "obra": "Sociedade do cansaço"
+    },
+    {
+      "autor": "Oliver Burkeman",
+      "obra": "Quatro mil semanas"
+    },
+    {
+      "autor": "Anna Lembke",
+      "obra": "Nação dopamina"
+    }
+  ],
+  "imagem": "tarde",
+  "gerado_em": "2026-12-14T15:30:00-03:00",
+  "audio": "audio/2026-12-14-tarde.mp3",
+  "audio_duracao": "3:29"
+}
