@@ -1,61 +1,61 @@
 {
-  "id": "2026-12-15-manha",
+  "id": "2026-12-15-tarde",
   "data": "2026-12-15",
-  "turno": "manha",
+  "turno": "tarde",
   "data_extenso": "Terça-feira, 15 de dezembro de 2026",
-  "tema": "Coragem",
-  "titulo": "A coragem de começar imperfeito",
-  "linha_fina": "Quase nada importante começa pronto. A coragem, muitas vezes, é só aceitar mostrar o rascunho.",
+  "tema": "Conversas",
+  "titulo": "Conversas que devolvem o fôlego",
+  "linha_fina": "Nem toda conversa alivia. Algumas apenas repetem o problema; outras ajudam a enxergá-lo de outro lugar.",
   "texto": [
-    "Toda manhã tem aquela tarefa que a gente rodeia. Não é a mais difícil da lista, nem sempre a mais urgente. É a que nos expõe: o parecer que vai ser lido por alguém exigente, a conversa franca com um colega, a ideia que ainda parece frágil demais para ser dita em voz alta numa reunião. Arrumamos a mesa, respondemos mensagens, revisamos o que já estava bom. E a tarefa continua ali, esperando a hora em que vamos nos sentir prontos.",
-    "Brené Brown passou anos estudando justamente esse momento. A conclusão dela é simples e incômoda: não existe coragem sem vulnerabilidade. Mostrar um trabalho, pedir ajuda, admitir que não sabe, propor algo novo, tudo isso envolve o risco de ser criticado. Brown descreve como muita gente tenta escapar desse risco pelo perfeccionismo, que parece busca de excelência, mas funciona como um escudo. Enquanto o texto não está perfeito, ninguém pode julgá-lo. O preço é que ele também não chega a existir.",
-    "O psicólogo Adam Grant oferece um olhar curioso sobre esse adiamento. Ao estudar pessoas criativas e inovadoras, ele observou que elas também duvidam, também têm medo, também deixam coisas para depois. A diferença está no tipo de dúvida. Duvidar de si mesmo paralisa. Duvidar apenas da versão atual do trabalho movimenta, porque leva a melhorar em vez de desistir. Grant lembra ainda que as boas ideias costumam surgir no meio de muitas ideias medianas. Quem espera ter só ideias brilhantes acaba produzindo pouquíssimas.",
-    "Rick Rubin, produtor musical acostumado a acompanhar artistas em estúdio, chega a um lugar parecido por outro caminho. Para ele, a obra não nasce acabada na cabeça de ninguém. Ela vai se revelando enquanto é feita, em versões sucessivas, e muitas vezes surpreende o próprio autor. Rubin descreve o primeiro esboço como uma semente, não como uma prova. Sua função não é impressionar, e sim dar algo concreto com que trabalhar.",
-    "Trazido para o dia a dia de quem trabalha no serviço público, isso tem um sentido bem prático. Um parecer jurídico, uma minuta de contrato, uma resposta a um órgão de controle raramente saem certos na primeira vez. E não precisam. O que precisa existir é uma primeira versão honesta, que possa ser lida, discutida e melhorada pela equipe. Muitas vezes, a coragem do dia não é um gesto heroico. É abrir o arquivo em branco às oito e pouco da manhã e escrever o primeiro parágrafo sabendo que ele vai mudar.",
-    "Há também uma coragem mais silenciosa, a de dizer a um colega: não tenho certeza, me ajuda a pensar. Brown mostra que essa abertura, longe de enfraquecer, costuma criar confiança. Equipes em que as pessoas podem errar em voz alta aprendem mais depressa do que equipes em que todo mundo finge saber.",
-    "Então, antes que o dia acelere, vale escolher aquela tarefa que você vem rodeando e dar a ela vinte minutos imperfeitos. Não para terminar. Só para começar."
+    "Lá pelo meio da tarde, quando o dia já pesou um pouco, é comum procurar alguém para conversar. Um colega na copa, uma mensagem para um amigo, um desabafo rápido no corredor. Esse impulso é saudável: ninguém foi feito para carregar tudo sozinho. Mas vale reparar numa coisa simples. Há conversas das quais saímos mais leves e outras das quais saímos mais irritados do que entramos, mesmo tendo falado do mesmo assunto.",
+    "O psicólogo Ethan Kross ajuda a entender essa diferença. Ele observa que desabafar, por si só, nem sempre acalma. Quando a conversa se limita a recontar o que aconteceu, a reviver a injustiça e a concordar que tudo foi mesmo terrível, a cabeça continua girando no mesmo lugar, agora com companhia. O que costuma ajudar é outra coisa: alguém que primeiro acolhe, sem pressa, e depois ajuda a dar um passo para trás. Uma pergunta como \"o que disso depende de você?\" ou \"como você vai ver isso daqui a um mês?\" abre uma janela que o desabafo sozinho não abre.",
+    "Isso muda o modo como podemos ouvir os outros também. Quando alguém chega até você com um problema, a tentação é resolver logo ou, no outro extremo, apenas reforçar a indignação. Entre uma coisa e outra existe um caminho mais calmo: escutar até o fim, reconhecer o que a pessoa está sentindo e só então, se fizer sentido, oferecer um ângulo diferente.",
+    "Susan Cain lembra que a escuta atenta é uma força que costuma passar despercebida. Num ambiente que valoriza quem fala mais alto e mais rápido, as pessoas mais quietas muitas vezes são justamente as que percebem o que ficou nas entrelinhas. Elas preferem uma conversa de verdade a dez trocas superficiais. Não é preciso ser introvertido para aprender com isso: basta, de vez em quando, falar menos e perguntar melhor.",
+    "Há ainda uma camada anterior a qualquer técnica, que é a forma como imaginamos o outro antes mesmo de abrir a boca. O historiador Rutger Bregman defende que a maioria das pessoas é, no fundo, mais decente do que costumamos supor, e que essa suposição pessimista acaba moldando o modo como tratamos os outros. No dia a dia de uma secretaria, isso tem um efeito concreto. O colega que atrasou o parecer, o servidor de outro setor que devolveu o processo, o cidadão que ligou irritado: ler essas pessoas com um pouco mais de boa-fé costuma render conversas melhores e soluções mais rápidas.",
+    "Nada disso funciona com o celular na mesa. Uma conversa que devolve o fôlego pede presença, e presença se perde fácil quando a tela acende a cada minuto. Talvez por isso a refeição seja um bom lugar para começar: é um dos poucos momentos do dia em que ainda nos sentamos frente a frente com alguém.",
+    "No fim, as conversas que mais nos fazem bem não são as que concordam com tudo, nem as que corrigem tudo. São as que nos fazem sentir acompanhados e, ao mesmo tempo, um pouco mais largos do que quando chegamos."
   ],
-  "destaque": "A coragem do dia, muitas vezes, não é um gesto heroico: é escrever o primeiro parágrafo sabendo que ele vai mudar.",
+  "destaque": "As conversas que mais nos fazem bem são as que nos deixam acompanhados e, ao mesmo tempo, um pouco mais largos.",
   "autores": [
     {
-      "nome": "Brené Brown",
-      "campo": "Serviço social e pesquisa",
-      "ideia": "Coragem e vulnerabilidade andam juntas, e o perfeccionismo costuma ser um escudo contra o risco de ser visto."
+      "nome": "Ethan Kross",
+      "campo": "Psicologia",
+      "ideia": "Desabafar só alivia de verdade quando, além de acolher, a conversa ajuda a ganhar distância e enxergar o problema de outro ângulo."
     },
     {
-      "nome": "Adam Grant",
-      "campo": "Psicologia organizacional",
-      "ideia": "Duvidar da ideia, e não de si mesmo, transforma o medo em melhoria; a quantidade de tentativas alimenta a qualidade."
+      "nome": "Susan Cain",
+      "campo": "Comportamento",
+      "ideia": "A escuta atenta e a preferência por conversas profundas são forças silenciosas que costumam ser subestimadas."
     },
     {
-      "nome": "Rick Rubin",
-      "campo": "Criatividade",
-      "ideia": "A obra se revela enquanto é feita; o primeiro esboço é uma semente para trabalhar, não uma prova a ser julgada."
+      "nome": "Rutger Bregman",
+      "campo": "História",
+      "ideia": "A maioria das pessoas é mais decente do que supomos, e o que esperamos dos outros molda a forma como os tratamos."
     }
   ],
   "pratica": [
-    "Escolha a tarefa que você vem adiando e dedique a ela 20 minutos agora de manhã, sem a obrigação de terminar.",
-    "Escreva uma primeira versão chamando-a, de propósito, de rascunho, e mande para alguém de confiança comentar.",
-    "Em algum momento do dia, diga a um colega: não tenho certeza, me ajuda a pensar?",
-    "No fim do expediente, anote em uma linha o que você começou hoje, mesmo que ainda esteja imperfeito."
+    "Na próxima refeição com alguém, deixe o celular guardado do início ao fim e preste atenção só na conversa.",
+    "Quando alguém desabafar com você hoje, escute até o fim antes de opinar e depois pergunte: o que disso depende de você?",
+    "Antes de responder a uma mensagem que irritou você, imagine a explicação mais generosa possível para ela.",
+    "Escolha uma pessoa com quem você só troca formalidades e faça a ela uma pergunta de verdade."
   ],
-  "pergunta": "Que tarefa você está esperando se sentir pronto para começar — e como ela seria se você começasse imperfeito hoje?",
+  "pergunta": "Depois das suas conversas de hoje, as pessoas saíram mais leves ou só mais convencidas de que tudo vai mal?",
   "leituras": [
     {
-      "autor": "Brené Brown",
-      "obra": "A coragem de ser imperfeito"
+      "autor": "Ethan Kross",
+      "obra": "A voz na sua cabeça"
     },
     {
-      "autor": "Adam Grant",
-      "obra": "Originais"
+      "autor": "Susan Cain",
+      "obra": "O poder dos quietos"
     },
     {
-      "autor": "Rick Rubin",
-      "obra": "O ato criativo"
+      "autor": "Rutger Bregman",
+      "obra": "Humanidade: uma história otimista do homem"
     }
   ],
-  "imagem": "manha",
-  "gerado_em": "2026-12-15T08:15:00-03:00",
-  "audio": "audio/2026-12-15-manha.mp3",
-  "audio_duracao": "3:25"
+  "imagem": "tarde",
+  "gerado_em": "2026-12-15T14:20:00-03:00",
+  "audio": "audio/2026-12-15-tarde.mp3",
+  "audio_duracao": "3:37"
 }

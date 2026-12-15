@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-15-tarde",
+    "data": "2026-12-15",
+    "turno": "tarde",
+    "tema": "Conversas",
+    "titulo": "Conversas que devolvem o fôlego",
+    "autores": [
+      "Ethan Kross",
+      "Susan Cain",
+      "Rutger Bregman"
+    ]
+  },
+  {
     "id": "2026-12-15-manha",
     "data": "2026-12-15",
     "turno": "manha",
