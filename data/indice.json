@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-15-manha",
+    "data": "2026-12-15",
+    "turno": "manha",
+    "tema": "Coragem",
+    "titulo": "A coragem de começar imperfeito",
+    "autores": [
+      "Brené Brown",
+      "Adam Grant",
+      "Rick Rubin"
+    ]
+  },
+  {
     "id": "2026-12-14-tarde",
     "data": "2026-12-14",
     "turno": "tarde",

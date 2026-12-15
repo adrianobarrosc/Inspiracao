@@ -1,60 +1,61 @@
 {
-  "id": "2026-12-14-tarde",
-  "data": "2026-12-14",
-  "turno": "tarde",
-  "data_extenso": "Segunda-feira, 14 de dezembro de 2026",
-  "tema": "Descanso",
-  "titulo": "O descanso não é um prêmio",
-  "linha_fina": "Parar não precisa ser merecido. É parte do trabalho bem feito — e da vida que o trabalho deveria servir.",
+  "id": "2026-12-15-manha",
+  "data": "2026-12-15",
+  "turno": "manha",
+  "data_extenso": "Terça-feira, 15 de dezembro de 2026",
+  "tema": "Coragem",
+  "titulo": "A coragem de começar imperfeito",
+  "linha_fina": "Quase nada importante começa pronto. A coragem, muitas vezes, é só aceitar mostrar o rascunho.",
   "texto": [
-    "Há um tipo de cansaço que não vem de um chefe exigente nem de uma tarefa difícil. Ele vem de dentro, de uma voz que repete que ainda dá para fazer mais um pouco: mais uma mensagem, mais um item riscado da lista, mais uma checada no celular antes de dormir. O filósofo Byung-Chul Han chama a nossa época de sociedade do desempenho justamente por isso. Ninguém precisa nos obrigar; nós mesmos assumimos o papel de quem cobra e de quem é cobrado, e por isso fica tão difícil perceber quando passamos do ponto.",
-    "Nessa lógica, o descanso vira recompensa. Só parece legítimo parar depois de cumprir tudo, como um prêmio concedido a quem zerou a caixa de entrada. O problema é que a lista nunca zera. Oliver Burkeman lembra que uma vida longa tem algo como quatro mil semanas, e que a quantidade de coisas interessantes, urgentes ou importantes que poderíamos fazer é sempre maior do que isso. Quem espera terminar tudo para então descansar está esperando por um dia que não vem.",
-    "A saída que Burkeman propõe não é uma técnica de produtividade mais esperta, e sim um alívio: aceitar que vamos deixar coisas por fazer. Escolher conscientemente o que fica de fora devolve à pessoa uma parte do controle que a agenda lotada tinha roubado. Descansar, nesse sentido, deixa de ser uma falha de disciplina e passa a ser uma decisão sobre o que realmente importa hoje.",
-    "Há também um detalhe do corpo que ajuda a entender por que é tão difícil parar. A psiquiatra Anna Lembke descreve o cérebro como uma balança entre prazer e desconforto. Cada estímulo rápido — uma notificação, um vídeo curto, a pequena satisfação de responder mais um e-mail — empurra a balança para um lado, e o organismo reage puxando para o outro. Por isso, depois de uma tarde inteira de pequenas recompensas, não nos sentimos descansados, e sim inquietos. O descanso verdadeiro costuma ser menos estimulante do que imaginamos: uma caminhada sem fone, alguns minutos olhando a janela, um almoço sem tela.",
-    "Juntas, essas ideias apontam para uma mudança simples de postura. Em vez de perguntar se você já fez o suficiente para merecer uma pausa, vale perguntar que tipo de pausa vai deixar você inteiro para o que ainda importa no dia. No serviço público, em que as demandas raramente terminam e muitas vezes chegam ao mesmo tempo, essa pergunta não é luxo: é o que separa o cansaço que se acumula da energia que se renova.",
-    "Descansar não é desistir do trabalho. É lembrar que ele existe para servir a uma vida, e não o contrário."
+    "Toda manhã tem aquela tarefa que a gente rodeia. Não é a mais difícil da lista, nem sempre a mais urgente. É a que nos expõe: o parecer que vai ser lido por alguém exigente, a conversa franca com um colega, a ideia que ainda parece frágil demais para ser dita em voz alta numa reunião. Arrumamos a mesa, respondemos mensagens, revisamos o que já estava bom. E a tarefa continua ali, esperando a hora em que vamos nos sentir prontos.",
+    "Brené Brown passou anos estudando justamente esse momento. A conclusão dela é simples e incômoda: não existe coragem sem vulnerabilidade. Mostrar um trabalho, pedir ajuda, admitir que não sabe, propor algo novo, tudo isso envolve o risco de ser criticado. Brown descreve como muita gente tenta escapar desse risco pelo perfeccionismo, que parece busca de excelência, mas funciona como um escudo. Enquanto o texto não está perfeito, ninguém pode julgá-lo. O preço é que ele também não chega a existir.",
+    "O psicólogo Adam Grant oferece um olhar curioso sobre esse adiamento. Ao estudar pessoas criativas e inovadoras, ele observou que elas também duvidam, também têm medo, também deixam coisas para depois. A diferença está no tipo de dúvida. Duvidar de si mesmo paralisa. Duvidar apenas da versão atual do trabalho movimenta, porque leva a melhorar em vez de desistir. Grant lembra ainda que as boas ideias costumam surgir no meio de muitas ideias medianas. Quem espera ter só ideias brilhantes acaba produzindo pouquíssimas.",
+    "Rick Rubin, produtor musical acostumado a acompanhar artistas em estúdio, chega a um lugar parecido por outro caminho. Para ele, a obra não nasce acabada na cabeça de ninguém. Ela vai se revelando enquanto é feita, em versões sucessivas, e muitas vezes surpreende o próprio autor. Rubin descreve o primeiro esboço como uma semente, não como uma prova. Sua função não é impressionar, e sim dar algo concreto com que trabalhar.",
+    "Trazido para o dia a dia de quem trabalha no serviço público, isso tem um sentido bem prático. Um parecer jurídico, uma minuta de contrato, uma resposta a um órgão de controle raramente saem certos na primeira vez. E não precisam. O que precisa existir é uma primeira versão honesta, que possa ser lida, discutida e melhorada pela equipe. Muitas vezes, a coragem do dia não é um gesto heroico. É abrir o arquivo em branco às oito e pouco da manhã e escrever o primeiro parágrafo sabendo que ele vai mudar.",
+    "Há também uma coragem mais silenciosa, a de dizer a um colega: não tenho certeza, me ajuda a pensar. Brown mostra que essa abertura, longe de enfraquecer, costuma criar confiança. Equipes em que as pessoas podem errar em voz alta aprendem mais depressa do que equipes em que todo mundo finge saber.",
+    "Então, antes que o dia acelere, vale escolher aquela tarefa que você vem rodeando e dar a ela vinte minutos imperfeitos. Não para terminar. Só para começar."
   ],
-  "destaque": "Em vez de perguntar se você já merece uma pausa, pergunte que pausa vai deixar você inteiro para o que ainda importa.",
+  "destaque": "A coragem do dia, muitas vezes, não é um gesto heroico: é escrever o primeiro parágrafo sabendo que ele vai mudar.",
   "autores": [
     {
-      "nome": "Byung-Chul Han",
-      "campo": "Filosofia",
-      "ideia": "Na sociedade do desempenho, a cobrança deixa de vir de fora: cada um vira o próprio fiscal, e o cansaço nasce do excesso de positividade."
+      "nome": "Brené Brown",
+      "campo": "Serviço social e pesquisa",
+      "ideia": "Coragem e vulnerabilidade andam juntas, e o perfeccionismo costuma ser um escudo contra o risco de ser visto."
     },
     {
-      "nome": "Oliver Burkeman",
-      "campo": "Tempo e finitude",
-      "ideia": "Nunca daremos conta de tudo. Aceitar esse limite libera para escolher com clareza o que merece a nossa atenção."
+      "nome": "Adam Grant",
+      "campo": "Psicologia organizacional",
+      "ideia": "Duvidar da ideia, e não de si mesmo, transforma o medo em melhoria; a quantidade de tentativas alimenta a qualidade."
     },
     {
-      "nome": "Anna Lembke",
-      "campo": "Psiquiatria",
-      "ideia": "O cérebro busca equilíbrio entre prazer e desconforto; excesso de pequenos estímulos deixa a mente mais inquieta, não mais descansada."
+      "nome": "Rick Rubin",
+      "campo": "Criatividade",
+      "ideia": "A obra se revela enquanto é feita; o primeiro esboço é uma semente para trabalhar, não uma prova a ser julgada."
     }
   ],
   "pratica": [
-    "Marque na agenda uma pausa de 10 minutos à tarde e trate-a como um compromisso, não como sobra de tempo.",
-    "Escolha hoje uma tarefa para deixar conscientemente para depois — e diga isso a si mesmo com todas as letras.",
-    "Faça uma pausa sem tela: caminhe, beba água, olhe para longe pela janela.",
-    "À noite, antes de dormir, anote em uma linha o que ficou bem feito, em vez do que faltou."
+    "Escolha a tarefa que você vem adiando e dedique a ela 20 minutos agora de manhã, sem a obrigação de terminar.",
+    "Escreva uma primeira versão chamando-a, de propósito, de rascunho, e mande para alguém de confiança comentar.",
+    "Em algum momento do dia, diga a um colega: não tenho certeza, me ajuda a pensar?",
+    "No fim do expediente, anote em uma linha o que você começou hoje, mesmo que ainda esteja imperfeito."
   ],
-  "pergunta": "Se a sua lista nunca vai terminar, o que você escolhe fazer bem hoje — e o que escolhe deixar ir?",
+  "pergunta": "Que tarefa você está esperando se sentir pronto para começar — e como ela seria se você começasse imperfeito hoje?",
   "leituras": [
     {
-      "autor": "Byung-Chul Han",
-      "obra": "Sociedade do cansaço"
+      "autor": "Brené Brown",
+      "obra": "A coragem de ser imperfeito"
     },
     {
-      "autor": "Oliver Burkeman",
-      "obra": "Quatro mil semanas"
+      "autor": "Adam Grant",
+      "obra": "Originais"
     },
     {
-      "autor": "Anna Lembke",
-      "obra": "Nação dopamina"
+      "autor": "Rick Rubin",
+      "obra": "O ato criativo"
     }
   ],
-  "imagem": "tarde",
-  "gerado_em": "2026-12-14T15:30:00-03:00",
-  "audio": "audio/2026-12-14-tarde.mp3",
-  "audio_duracao": "3:29"
+  "imagem": "manha",
+  "gerado_em": "2026-12-15T08:15:00-03:00",
+  "audio": "audio/2026-12-15-manha.mp3",
+  "audio_duracao": "3:25"
 }
