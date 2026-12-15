@@ -170,3 +170,21 @@ h2 {
 .arquivo li b { font-family: var(--serif); font-weight: 400; font-size: 18px; }
 .arquivo li.atual b { color: var(--acento); }
 .nota { margin-top: 48px; font-size: 13px; color: var(--suave); text-align: center; }
+
+/* Instalar como app */
+.instalar-dlg {
+  max-width: min(420px, calc(100vw - 32px)); width: 100%;
+  padding: 22px 22px 18px; border-radius: 20px;
+  color: var(--tinta); background: var(--fundo);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .25);
+}
+.instalar-dlg::backdrop { background: rgba(20, 26, 24, .45); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+.instalar-dlg h2 { margin: 0 0 12px; font-family: var(--serif); font-weight: 400; font-size: 22px; }
+.instalar-dlg ol { margin: 0; padding-left: 20px; line-height: 1.55; }
+.instalar-dlg li + li { margin-top: 6px; }
+.instalar-nota { margin: 12px 0 0; font-size: 14px; color: var(--suave); }
+.instalar-dlg form { margin: 18px 0 0; text-align: right; }
+.instalar-ok {
+  font: inherit; color: #fff; background: var(--acento);
+  border: 0; border-radius: 999px; padding: 8px 20px; cursor: pointer;
+}

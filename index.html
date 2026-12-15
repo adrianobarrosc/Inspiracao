@@ -10,7 +10,7 @@
 <link rel="icon" href="imagens/icone-192.png">
 <link rel="apple-touch-icon" href="imagens/icone-192.png">
 <link rel="preload" as="image" href="imagens/manha.webp">
-<link rel="stylesheet" href="styles.css?v=1">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 <header class="capa" id="capa">
@@ -19,7 +19,7 @@
   <nav class="topo">
     <a class="marca" href="./">Inspiração</a>
     <div class="topo-acoes">
-      <button id="instalar" hidden>Instalar</button>
+      <button id="instalar" hidden>Instalar app</button>
       <a href="https://adrianobarrosc.github.io/dashboard-pessoal/">Dashboard</a>
     </div>
   </nav>
@@ -71,6 +71,12 @@
   <p class="nota">Textos escritos pelo Claude, inspirados livremente nas ideias dos autores citados — não são citações deles. Novas pausas às 8h e às 14h. Imagens criadas no Figma.</p>
 </main>
 
-<script src="app.js?v=1"></script>
+<dialog class="instalar-dlg vidro" id="instalar-dlg" aria-labelledby="instalar-tit">
+  <h2 id="instalar-tit">Instalar como app</h2>
+  <div id="instalar-passos"></div>
+  <form method="dialog"><button class="instalar-ok">Entendi</button></form>
+</dialog>
+
+<script src="app.js?v=2"></script>
 </body>
 </html>

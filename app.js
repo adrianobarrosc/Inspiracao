@@ -110,6 +110,32 @@ iniciar();
 
 // Instalação (PWA)
 let pedido;
-addEventListener('beforeinstallprompt', (ev) => { ev.preventDefault(); pedido = ev; $('instalar').hidden = false; });
-$('instalar').onclick = async () => { if (pedido) { pedido.prompt(); await pedido.userChoice; pedido = null; $('instalar').hidden = true; } };
+const btnInst = $('instalar');
+const jaInstalado = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const ua = navigator.userAgent;
+const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+if (!jaInstalado) btnInst.hidden = false;
+addEventListener('beforeinstallprompt', (ev) => { ev.preventDefault(); pedido = ev; btnInst.hidden = false; });
+addEventListener('appinstalled', () => { pedido = null; btnInst.hidden = true; });
+function passosInstalacao() {
+  if (ios) {
+    const outro = /CriOS|FxiOS|EdgiOS/.test(ua) ? '<p class="instalar-nota">No iPhone, a instalação funciona melhor pelo Safari.</p>' : '';
+    return `<ol><li>Toque no botão <b>Compartilhar</b> (o quadrado com a seta para cima).</li><li>Role a lista e escolha <b>Adicionar à Tela de Início</b>.</li><li>Confirme em <b>Adicionar</b>.</li></ol>${outro}`;
+  }
+  if (/Android/.test(ua)) return '<ol><li>Abra o menu do navegador (os três pontinhos).</li><li>Escolha <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</li><li>Confirme.</li></ol>';
+  if (/Safari/.test(ua) && !/Chrome|Chromium|Edg/.test(ua)) return '<ol><li>No menu <b>Arquivo</b> do Safari, escolha <b>Adicionar ao Dock</b>.</li><li>Confirme em <b>Adicionar</b>.</li></ol>';
+  return '<ol><li>Procure o ícone de instalar na barra de endereço (um monitor com uma seta) ou abra o menu do navegador.</li><li>Escolha <b>Instalar Inspiração</b> ou <b>Instalar página como app</b>.</li><li>Confirme.</li></ol>';
+}
+btnInst.onclick = async () => {
+  if (pedido) {
+    pedido.prompt();
+    const { outcome } = await pedido.userChoice;
+    pedido = null;
+    if (outcome === 'accepted') btnInst.hidden = true;
+    return;
+  }
+  $('instalar-passos').innerHTML = passosInstalacao();
+  const dlg = $('instalar-dlg');
+  if (dlg.showModal) dlg.showModal(); else alert(dlg.textContent.replace(/\s+/g, ' ').trim());
+};
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
