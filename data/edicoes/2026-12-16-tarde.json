@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-16-tarde",
+  "data": "2026-12-16",
+  "turno": "tarde",
+  "data_extenso": "Quarta-feira, 16 de dezembro de 2026",
+  "tema": "Cuidado",
+  "titulo": "O cuidado que ninguém conta",
+  "linha_fina": "Os gestos que não entram em relatório nenhum são os que mantêm uma equipe de pé.",
+  "texto": [
+    "Há um tipo de trabalho que não aparece em nenhum relatório. É o colega que percebe que o outro está sobrecarregado e oferece ajuda com uma minuta. É a pessoa do protocolo que explica com paciência, pela terceira vez, onde fica o setor certo. É quem lembra de perguntar como foi a semana difícil de alguém. Nada disso entra na contagem de processos despachados, e ainda assim é esse cuidado miúdo que mantém uma equipe de pé quando a semana aperta.",
+    "Leonardo Boff passou boa parte da vida pensando nisso. Para ele, o cuidado não é um sentimento ocasional nem um gesto de bondade extra; é um modo de estar no mundo. Antes de qualquer regra, cuidar é decidir tratar as pessoas, os lugares e as coisas como algo que importa, e não como meros instrumentos. Boff liga essa ideia à ecologia e à convivência: a mesma atenção que preserva um rio preserva uma relação, e a falta dela desgasta os dois devagar, quase sem que se perceba.",
+    "bell hooks levou a conversa para um lugar parecido ao insistir que o amor é menos algo que se sente e mais algo que se faz. Ela descreve o amor como uma prática feita de escolhas concretas: atenção, responsabilidade, respeito, disposição para ouvir. Vista assim, a palavra deixa de soar distante e ganha os pés no chão. Cuidar de uma equipe, de um atendimento ou de uma comunidade é escolher esses gestos todos os dias, inclusive quando seria mais rápido não escolher.",
+    "Há ainda uma razão bem física para levar isso a sério. O neurocientista Robert Sapolsky estudou durante décadas como o estresse age nos animais e em nós. Uma das ideias que ele repete é que, para os seres humanos, o estresse raramente é um predador correndo atrás; é a preocupação que não desliga, a sensação de estar sozinho diante de algo que não se controla. E um dos amortecedores mais poderosos que ele aponta é justamente o vínculo: ter com quem contar, sentir que se pertence a um grupo. O cuidado entre colegas não é enfeite do ambiente de trabalho. É parte do que permite atravessar o peso das demandas sem se esgotar por dentro.",
+    "No jurídico de uma secretaria, a rotina convida ao contrário. Prazos, pareceres, ofícios, pedidos urgentes que chegam todos juntos. É fácil passar o dia tratando pessoas como números de processo e a si mesmo como uma máquina de despachar. Cuidar, aqui, pode ser algo pequeno: um despacho escrito de modo que quem lê entenda sem precisar ligar de volta, uma conversa de cinco minutos com alguém que parece cansado, a decisão de não responder mensagens de trabalho à noite para que a noite volte a ser sua e de quem vive com você.",
+    "Esse último ponto merece atenção. Parte do cuidado com quem está perto é estar de fato perto. Uma noite por semana sem redes sociais é um jeito simples de experimentar isso: menos rolagem, mais conversa, mais silêncio dividido. Não é penitência; é uma forma de dizer, com o próprio tempo, que aquelas pessoas importam.",
+    "O cuidado não resolve a pilha de processos, mas muda o lugar de onde você a enfrenta. E é ele, no fim, que faz de um expediente um trabalho que vale a pena."
+  ],
+  "destaque": "O cuidado não resolve a pilha de processos, mas muda o lugar de onde você a enfrenta.",
+  "autores": [
+    {
+      "nome": "Leonardo Boff",
+      "campo": "Ética e ecologia",
+      "ideia": "O cuidado é um modo de estar no mundo: tratar pessoas, lugares e coisas como algo que importa, e não como instrumentos."
+    },
+    {
+      "nome": "bell hooks",
+      "campo": "Educação e crítica cultural",
+      "ideia": "O amor é uma prática, feita de escolhas concretas de atenção, responsabilidade, respeito e escuta."
+    },
+    {
+      "nome": "Robert M. Sapolsky",
+      "campo": "Neurociência",
+      "ideia": "Nos humanos, o estresse costuma ser a preocupação que não desliga, e os vínculos sociais estão entre os seus amortecedores mais fortes."
+    }
+  ],
+  "pratica": [
+    "Escolha um colega e ofereça uma ajuda concreta em algo que esteja pesando para ele hoje.",
+    "Releia o próximo despacho ou parecer pensando em quem vai lê-lo: ficou claro sem precisar de explicação extra?",
+    "Escolha uma noite desta semana para ficar sem redes sociais e use esse tempo com quem vive com você ou com quem você gosta.",
+    "Antes de sair, agradeça a alguém por um gesto de cuidado que normalmente passa despercebido."
+  ],
+  "pergunta": "Que gesto de cuidado, pequeno e concreto, você pode oferecer hoje a alguém que divide o dia de trabalho com você?",
+  "leituras": [
+    {
+      "autor": "Leonardo Boff",
+      "obra": "Saber cuidar: ética do humano, compaixão pela terra"
+    },
+    {
+      "autor": "bell hooks",
+      "obra": "Tudo sobre o amor: novas perspectivas"
+    },
+    {
+      "autor": "Robert M. Sapolsky",
+      "obra": "Por que as zebras não têm úlceras?"
+    }
+  ],
+  "imagem": "tarde",
+  "gerado_em": "2026-12-16T14:20:00-03:00",
+  "audio": "audio/2026-12-16-tarde.mp3",
+  "audio_duracao": "3:30"
+}

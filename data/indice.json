@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-16-tarde",
+    "data": "2026-12-16",
+    "turno": "tarde",
+    "tema": "Cuidado",
+    "titulo": "O cuidado que ninguém conta",
+    "autores": [
+      "Leonardo Boff",
+      "bell hooks",
+      "Robert M. Sapolsky"
+    ]
+  },
+  {
     "id": "2026-12-16-manha",
     "data": "2026-12-16",
     "turno": "manha",
