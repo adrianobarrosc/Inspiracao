@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-17-manha",
+  "data": "2026-12-17",
+  "turno": "manha",
+  "data_extenso": "Quinta-feira, 17 de dezembro de 2026",
+  "tema": "Clareza",
+  "titulo": "Escrever para quem vai ler",
+  "linha_fina": "Um texto claro não é um texto simplório: é um texto que fez o trabalho difícil antes de chegar ao leitor.",
+  "texto": [
+    "Há uma tentação silenciosa em quem trabalha com documentos: escrever para provar que se sabe, e não para que o outro entenda. O parecer fica longo, cheio de ressalvas, com a conclusão escondida na última página. Tudo está tecnicamente correto. Mas quem precisa decidir lê duas vezes, ainda fica em dúvida e devolve o processo com uma pergunta que o próprio texto deveria ter respondido.",
+    "Cole Nussbaumer Knaflic, que passou anos ensinando pessoas a comunicar com dados, insiste num ponto que vale para qualquer escrita de trabalho: antes de produzir qualquer coisa, é preciso saber quem vai receber, o que essa pessoa precisa saber e o que se espera que ela faça depois. Ela sugere um exercício exigente, o de resumir a mensagem central numa única frase completa, que diga a posição e o que está em jogo. Se a frase não sai, o problema não é de redação. É que a ideia ainda não ficou pronta.",
+    "Richard Feynman chegaria à mesma conclusão por outro caminho. O físico contava que o pai lhe ensinou, ainda menino, a diferença entre saber o nome de um pássaro e saber alguma coisa sobre o pássaro. Dá para repetir o nome em várias línguas e continuar sem entender nada do bicho. Feynman levou isso para a vida inteira: desconfiava de jargão usado no lugar de compreensão e testava o próprio entendimento tentando explicar as coisas em palavras simples. Quando a explicação tropeçava, era ali que estava a lacuna.",
+    "Daniel Kahneman acrescenta um motivo prático para levar isso a sério. Ele descreve como a mente prefere o que é fácil de processar. Um texto que flui exige menos do pensamento lento e deliberado, aquele que cansa e que todos economizamos quando o dia está cheio. O leitor de um despacho às quatro da tarde, com mais vinte processos na mesa, tem pouca atenção sobrando. Cada frase confusa consome um pouco dela, e o que sobra para julgar o mérito fica menor.",
+    "Juntas, essas ideias mudam a pergunta de quem escreve. Em vez de perguntar se está tudo dito, vale perguntar se está tudo claro para aquela pessoa, naquele momento, com aquele tempo. No jurídico de uma secretaria, isso pode significar abrir o parecer com a conclusão e a recomendação, deixar a fundamentação vir depois, trocar a expressão rebuscada pela palavra comum e cortar o parágrafo que só estava ali para mostrar zelo.",
+    "Clareza, nesse sentido, é uma forma de respeito. Respeito pelo tempo de quem decide, pelo cidadão que espera do outro lado do processo e também pelo próprio trabalho, que só cumpre sua função quando é entendido. E há um ganho escondido: quem se obriga a escrever claro acaba pensando melhor, porque não tem onde esconder a dúvida.",
+    "O texto mais útil do dia talvez não seja o mais longo. Talvez seja aquele que alguém lê uma vez e sabe exatamente o que fazer."
+  ],
+  "destaque": "Quem se obriga a escrever claro acaba pensando melhor, porque não tem onde esconder a dúvida.",
+  "autores": [
+    {
+      "nome": "Cole Nussbaumer Knaflic",
+      "campo": "Comunicação com dados",
+      "ideia": "Comunicar bem começa por saber quem recebe a mensagem, o que essa pessoa precisa saber e fazer, e resumir a ideia central numa única frase."
+    },
+    {
+      "nome": "Richard Feynman",
+      "campo": "Física",
+      "ideia": "Saber o nome de algo não é entender esse algo; tentar explicar em palavras simples revela onde a compreensão falha."
+    },
+    {
+      "nome": "Daniel Kahneman",
+      "campo": "Psicologia e economia comportamental",
+      "ideia": "A mente favorece o que é fácil de processar, e o pensamento deliberado é um recurso limitado que se esgota ao longo do dia."
+    }
+  ],
+  "pratica": [
+    "Antes de começar o próximo parecer ou despacho, escreva numa frase qual é a conclusão e o que você espera que o leitor faça.",
+    "Coloque essa conclusão logo no início do texto e deixe a fundamentação vir depois.",
+    "Releia um parágrafo seu e troque uma expressão técnica ou rebuscada por uma palavra comum, sem perder a precisão.",
+    "Se uma explicação travar, tente contá-la em voz baixa como se fosse para alguém de fora do Direito e veja onde ela tropeça."
+  ],
+  "pergunta": "Quem vai ler o que você escrever hoje, e do que essa pessoa precisa para decidir sem ter que ler duas vezes?",
+  "leituras": [
+    {
+      "autor": "Cole Nussbaumer Knaflic",
+      "obra": "Storytelling com dados"
+    },
+    {
+      "autor": "Richard Feynman",
+      "obra": "Só pode ser brincadeira, Sr. Feynman!"
+    },
+    {
+      "autor": "Daniel Kahneman",
+      "obra": "Rápido e devagar: duas formas de pensar"
+    }
+  ],
+  "imagem": "manha",
+  "gerado_em": "2026-12-17T08:20:00-03:00",
+  "audio": "audio/2026-12-17-manha.mp3",
+  "audio_duracao": "3:17"
+}

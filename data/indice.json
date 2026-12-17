@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-17-manha",
+    "data": "2026-12-17",
+    "turno": "manha",
+    "tema": "Clareza",
+    "titulo": "Escrever para quem vai ler",
+    "autores": [
+      "Cole Nussbaumer Knaflic",
+      "Richard Feynman",
+      "Daniel Kahneman"
+    ]
+  },
+  {
     "id": "2026-12-16-tarde",
     "data": "2026-12-16",
     "turno": "tarde",
