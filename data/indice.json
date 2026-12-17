@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-17-tarde",
+    "data": "2026-12-17",
+    "turno": "tarde",
+    "tema": "Balanço",
+    "titulo": "Um balanço de fim de ano sem tribunal",
+    "autores": [
+      "Ana Suy",
+      "Mark Manson",
+      "Nassim Nicholas Taleb"
+    ]
+  },
+  {
     "id": "2026-12-17-manha",
     "data": "2026-12-17",
     "turno": "manha",

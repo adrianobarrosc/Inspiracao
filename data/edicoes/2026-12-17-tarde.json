@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-17-tarde",
+  "data": "2026-12-17",
+  "turno": "tarde",
+  "data_extenso": "Quinta-feira, 17 de dezembro de 2026",
+  "tema": "Balanço",
+  "titulo": "Um balanço de fim de ano sem tribunal",
+  "linha_fina": "Olhar para o ano que passou pode ser um gesto de cuidado, e não um julgamento sobre o que faltou.",
+  "texto": [
+    "Dezembro tem um jeito próprio de apertar. Os processos que precisam sair antes do recesso, as confraternizações, as mensagens de fim de ano e, no meio disso tudo, uma conta silenciosa que muita gente faz sem perceber: o que eu prometi em janeiro e não cumpri? A lista de metas vira uma espécie de tribunal, e quase sempre a sentença é dura. Vale a pena, nesta tarde, tentar outro tipo de balanço.",
+    "A psicanalista Ana Suy escreve sobre algo que costumamos tratar como defeito: a falta. Para ela, nenhuma conquista, relação ou realização vai nos completar de vez, e isso não é um fracasso pessoal, é a condição de quem deseja. É justamente porque algo sempre falta que continuamos querendo, buscando, criando vínculos. Um ano que termina com coisas por fazer não é um ano perdido. É um ano vivido por alguém que ainda tem desejo.",
+    "Mark Manson chega a uma conclusão parecida por outro caminho, mais direto. Ele lembra que ninguém consegue se importar com tudo ao mesmo tempo e que a vida melhora quando escolhemos com mais cuidado aquilo que merece a nossa preocupação. Se o balanço do ano mostra uma porção de metas abandonadas, talvez a pergunta útil não seja por que eu falhei, e sim quais dessas coisas eu realmente queria. Algumas foram deixadas de lado porque a vida apontou para algo mais importante. Isso também é decisão.",
+    "Nassim Nicholas Taleb oferece uma ferramenta que cabe bem neste momento. Em vez de perguntar o que acrescentar para melhorar, ele sugere olhar primeiro para o que retirar. Muitas vezes, o ganho mais sólido vem de tirar algo que pesa: um hábito que drena, um compromisso que já não faz sentido, uma reunião que existe só porque sempre existiu. Planejar o próximo ano por subtração costuma ser mais honesto do que empilhar novas promessas sobre uma agenda que já não comporta as antigas.",
+    "No trabalho, esse olhar muda a forma de encerrar o ciclo. Em vez de contar apenas os pareceres que ficaram pendentes, dá para lembrar das orientações que evitaram um problema, da dúvida de um colega que você ajudou a resolver, do contrato que saiu mais claro porque alguém teve paciência de reler. No serviço público, muito do que fazemos de melhor é invisível justamente porque deu certo. Um balanço justo precisa enxergar isso também.",
+    "E há o descanso que o fim de ano promete e nem sempre entrega. Se os feriados chegarem e você continuar respondendo grupos e rolando a tela como em qualquer dia útil, a pausa passa sem que você esteja nela. Talvez um dia inteiro longe da internet, entre o Natal e o Ano-Novo, seja o melhor fechamento possível: um espaço vazio para o ano assentar.",
+    "Fazer um balanço sem tribunal não significa fingir que tudo correu bem. Significa olhar para o que aconteceu com a mesma generosidade que você ofereceria a um amigo, e escolher, com calma, o que levar adiante e o que deixar ficar em 2027."
+  ],
+  "destaque": "Um ano que termina com coisas por fazer não é um ano perdido. É um ano vivido por alguém que ainda tem desejo.",
+  "autores": [
+    {
+      "nome": "Ana Suy",
+      "campo": "Psicanálise",
+      "ideia": "A falta não é um defeito a ser corrigido: é a condição de quem deseja, e nada nos completa de vez."
+    },
+    {
+      "nome": "Mark Manson",
+      "campo": "Comportamento",
+      "ideia": "Não dá para se importar com tudo; a vida melhora quando escolhemos com cuidado o que merece a nossa preocupação."
+    },
+    {
+      "nome": "Nassim Nicholas Taleb",
+      "campo": "Incerteza e risco",
+      "ideia": "Muitas vezes o ganho mais sólido vem de retirar o que atrapalha, e não de acrescentar mais coisas."
+    }
+  ],
+  "pratica": [
+    "Anote três coisas do seu trabalho neste ano que deram certo e que quase ninguém percebeu.",
+    "Olhe a lista de metas de janeiro e risque, sem culpa, as que você já não quer de verdade.",
+    "Escolha uma coisa para tirar da rotina no próximo ano, antes de pensar no que acrescentar.",
+    "Reserve um dia inteiro sem internet entre o Natal e o Ano-Novo e avise as pessoas próximas com antecedência."
+  ],
+  "pergunta": "Se você olhasse para este ano como olharia para o ano de um amigo querido, o que veria nele que hoje está deixando passar?",
+  "leituras": [
+    {
+      "autor": "Ana Suy",
+      "obra": "A gente mira no amor e acerta na solidão"
+    },
+    {
+      "autor": "Mark Manson",
+      "obra": "A sutil arte de ligar o f*da-se"
+    },
+    {
+      "autor": "Nassim Nicholas Taleb",
+      "obra": "Antifrágil"
+    }
+  ],
+  "imagem": "tarde",
+  "gerado_em": "2026-12-17T14:20:00-03:00",
+  "audio": "audio/2026-12-17-tarde.mp3",
+  "audio_duracao": "3:26"
+}
