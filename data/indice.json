@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-18-manha",
+    "data": "2026-12-18",
+    "turno": "manha",
+    "tema": "Atenção",
+    "titulo": "Uma coisa de cada vez, de verdade",
+    "autores": [
+      "Byung-Chul Han",
+      "Oliver Burkeman",
+      "Rick Rubin"
+    ]
+  },
+  {
     "id": "2026-12-17-tarde",
     "data": "2026-12-17",
     "turno": "tarde",

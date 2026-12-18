@@ -1,61 +1,61 @@
 {
-  "id": "2026-12-17-tarde",
-  "data": "2026-12-17",
-  "turno": "tarde",
-  "data_extenso": "Quinta-feira, 17 de dezembro de 2026",
-  "tema": "Balanço",
-  "titulo": "Um balanço de fim de ano sem tribunal",
-  "linha_fina": "Olhar para o ano que passou pode ser um gesto de cuidado, e não um julgamento sobre o que faltou.",
+  "id": "2026-12-18-manha",
+  "data": "2026-12-18",
+  "turno": "manha",
+  "data_extenso": "Sexta-feira, 18 de dezembro de 2026",
+  "tema": "Atenção",
+  "titulo": "Uma coisa de cada vez, de verdade",
+  "linha_fina": "A atenção inteira é rara e cara, e talvez seja o melhor presente que se pode dar ao trabalho e às pessoas.",
   "texto": [
-    "Dezembro tem um jeito próprio de apertar. Os processos que precisam sair antes do recesso, as confraternizações, as mensagens de fim de ano e, no meio disso tudo, uma conta silenciosa que muita gente faz sem perceber: o que eu prometi em janeiro e não cumpri? A lista de metas vira uma espécie de tribunal, e quase sempre a sentença é dura. Vale a pena, nesta tarde, tentar outro tipo de balanço.",
-    "A psicanalista Ana Suy escreve sobre algo que costumamos tratar como defeito: a falta. Para ela, nenhuma conquista, relação ou realização vai nos completar de vez, e isso não é um fracasso pessoal, é a condição de quem deseja. É justamente porque algo sempre falta que continuamos querendo, buscando, criando vínculos. Um ano que termina com coisas por fazer não é um ano perdido. É um ano vivido por alguém que ainda tem desejo.",
-    "Mark Manson chega a uma conclusão parecida por outro caminho, mais direto. Ele lembra que ninguém consegue se importar com tudo ao mesmo tempo e que a vida melhora quando escolhemos com mais cuidado aquilo que merece a nossa preocupação. Se o balanço do ano mostra uma porção de metas abandonadas, talvez a pergunta útil não seja por que eu falhei, e sim quais dessas coisas eu realmente queria. Algumas foram deixadas de lado porque a vida apontou para algo mais importante. Isso também é decisão.",
-    "Nassim Nicholas Taleb oferece uma ferramenta que cabe bem neste momento. Em vez de perguntar o que acrescentar para melhorar, ele sugere olhar primeiro para o que retirar. Muitas vezes, o ganho mais sólido vem de tirar algo que pesa: um hábito que drena, um compromisso que já não faz sentido, uma reunião que existe só porque sempre existiu. Planejar o próximo ano por subtração costuma ser mais honesto do que empilhar novas promessas sobre uma agenda que já não comporta as antigas.",
-    "No trabalho, esse olhar muda a forma de encerrar o ciclo. Em vez de contar apenas os pareceres que ficaram pendentes, dá para lembrar das orientações que evitaram um problema, da dúvida de um colega que você ajudou a resolver, do contrato que saiu mais claro porque alguém teve paciência de reler. No serviço público, muito do que fazemos de melhor é invisível justamente porque deu certo. Um balanço justo precisa enxergar isso também.",
-    "E há o descanso que o fim de ano promete e nem sempre entrega. Se os feriados chegarem e você continuar respondendo grupos e rolando a tela como em qualquer dia útil, a pausa passa sem que você esteja nela. Talvez um dia inteiro longe da internet, entre o Natal e o Ano-Novo, seja o melhor fechamento possível: um espaço vazio para o ano assentar.",
-    "Fazer um balanço sem tribunal não significa fingir que tudo correu bem. Significa olhar para o que aconteceu com a mesma generosidade que você ofereceria a um amigo, e escolher, com calma, o que levar adiante e o que deixar ficar em 2027."
+    "Sexta-feira de dezembro costuma começar com a sensação de que tudo precisa ser resolvido antes do recesso. Abrimos o processo, mas a aba do e-mail fica piscando. Começamos a minuta, e o grupo do setor pede uma resposta rápida. No fim da manhã, mexemos em dez coisas e não terminamos nenhuma. O cansaço que fica não vem só do volume. Vem de ter dividido a mente em pedaços tão pequenos que nenhum deles chegou a pousar de fato em lugar algum.",
+    "Byung-Chul Han tem uma observação incômoda sobre isso. Para ele, essa atenção espalhada, que salta de uma coisa para outra sem parar, não é um avanço da vida moderna. É um retorno a algo antigo: lembra o animal na natureza, que precisa vigiar ao mesmo tempo a comida, o rival e o predador, sem nunca se entregar por inteiro a nada. O filósofo sugere que muito do que a humanidade criou de mais valioso nasceu justamente do contrário, de uma atenção demorada e profunda, capaz de suportar um certo tédio sem fugir dele.",
+    "Oliver Burkeman chega perto do mesmo ponto por um caminho bem prático. Ele lembra que a nossa vida tem um número limitado de semanas e que a lista de tarefas, por definição, nunca vai acabar. Daí vem uma conclusão libertadora: o desafio não é dar conta de tudo, mas escolher bem o que vai ficar sem resposta por enquanto. Burkeman sugere limitar o número de coisas em andamento ao mesmo tempo, e só abrir uma nova quando outra estiver concluída. Parece pouco. Na prática, muda o dia.",
+    "Rick Rubin traz a dimensão mais sutil. Ao falar de criatividade, ele descreve a atenção como uma forma de estar no mundo, um hábito de notar o que está diante de nós sem pressa de classificar ou julgar. Para Rubin, o trabalho bem feito costuma vir menos de esforço desesperado e mais de presença: ouvir de verdade, olhar de novo, deixar que a coisa mostre o que precisa. Isso vale para uma canção e vale também para um parecer, em que a solução às vezes está escondida num detalhe que só aparece na segunda leitura calma.",
+    "Juntas, essas três vozes não pedem heroísmo. Pedem uma troca modesta: menos frentes abertas, mais profundidade em cada uma. Para quem trabalha no jurídico de uma secretaria, isso pode significar ler o processo inteiro antes de responder qualquer mensagem sobre ele, ou fechar o e-mail por quarenta minutos enquanto a minuta ganha forma. O que se perde em velocidade aparente costuma voltar em menos retrabalho, menos idas e vindas, menos dúvidas devolvidas por quem vai decidir.",
+    "E a atenção não é só um recurso de produtividade. É também a forma mais concreta de cuidado que temos. Quando alguém nos procura no corredor e encontra os nossos olhos, e não o topo da nossa cabeça curvada sobre o celular, sente que importa. Uma refeição sem a tela por perto é um bom lugar para reaprender isso, porque a comida, a conversa e o próprio silêncio voltam a ter gosto.",
+    "Hoje não é preciso mudar a rotina inteira. Basta escolher uma coisa e dar a ela a atenção completa por um tempo. O resto continua lá, esperando, e quase sempre sobrevive à espera."
   ],
-  "destaque": "Um ano que termina com coisas por fazer não é um ano perdido. É um ano vivido por alguém que ainda tem desejo.",
+  "destaque": "O desafio não é dar conta de tudo, mas escolher bem o que vai ficar sem resposta por enquanto.",
   "autores": [
     {
-      "nome": "Ana Suy",
-      "campo": "Psicanálise",
-      "ideia": "A falta não é um defeito a ser corrigido: é a condição de quem deseja, e nada nos completa de vez."
+      "nome": "Byung-Chul Han",
+      "campo": "Filosofia",
+      "ideia": "A atenção dispersa, que salta de estímulo em estímulo, nos afasta da atenção profunda de onde nascem as coisas de valor."
     },
     {
-      "nome": "Mark Manson",
-      "campo": "Comportamento",
-      "ideia": "Não dá para se importar com tudo; a vida melhora quando escolhemos com cuidado o que merece a nossa preocupação."
+      "nome": "Oliver Burkeman",
+      "campo": "Tempo e produtividade",
+      "ideia": "Como o tempo é finito e as tarefas não acabam, viver bem depende de escolher o que deixar de lado e de limitar o que fica em andamento."
     },
     {
-      "nome": "Nassim Nicholas Taleb",
-      "campo": "Incerteza e risco",
-      "ideia": "Muitas vezes o ganho mais sólido vem de retirar o que atrapalha, e não de acrescentar mais coisas."
+      "nome": "Rick Rubin",
+      "campo": "Criatividade",
+      "ideia": "A atenção paciente, que nota sem pressa de julgar, é a base do trabalho criativo e de qualquer trabalho bem feito."
     }
   ],
   "pratica": [
-    "Anote três coisas do seu trabalho neste ano que deram certo e que quase ninguém percebeu.",
-    "Olhe a lista de metas de janeiro e risque, sem culpa, as que você já não quer de verdade.",
-    "Escolha uma coisa para tirar da rotina no próximo ano, antes de pensar no que acrescentar.",
-    "Reserve um dia inteiro sem internet entre o Natal e o Ano-Novo e avise as pessoas próximas com antecedência."
+    "Escolha a tarefa mais importante da manhã e trabalhe nela por quarenta minutos com o e-mail e as mensagens fechados.",
+    "Limite a três as coisas em andamento hoje e só abra uma nova quando concluir uma delas.",
+    "Almoce hoje sem o celular na mesa, guardado na bolsa ou na gaveta.",
+    "Na próxima conversa de corredor, pare o que estiver fazendo e olhe para a pessoa até ela terminar de falar."
   ],
-  "pergunta": "Se você olhasse para este ano como olharia para o ano de um amigo querido, o que veria nele que hoje está deixando passar?",
+  "pergunta": "Se a sua atenção fosse um presente que você pode dar a uma só coisa hoje, a quem ou a que você a daria?",
   "leituras": [
     {
-      "autor": "Ana Suy",
-      "obra": "A gente mira no amor e acerta na solidão"
+      "autor": "Byung-Chul Han",
+      "obra": "Sociedade do cansaço"
     },
     {
-      "autor": "Mark Manson",
-      "obra": "A sutil arte de ligar o f*da-se"
+      "autor": "Oliver Burkeman",
+      "obra": "Quatro mil semanas"
     },
     {
-      "autor": "Nassim Nicholas Taleb",
-      "obra": "Antifrágil"
+      "autor": "Rick Rubin",
+      "obra": "O ato criativo"
     }
   ],
-  "imagem": "tarde",
-  "gerado_em": "2026-12-17T14:20:00-03:00",
-  "audio": "audio/2026-12-17-tarde.mp3",
-  "audio_duracao": "3:26"
+  "imagem": "manha",
+  "gerado_em": "2026-12-18T08:15:00-03:00",
+  "audio": "audio/2026-12-18-manha.mp3",
+  "audio_duracao": "3:05"
 }

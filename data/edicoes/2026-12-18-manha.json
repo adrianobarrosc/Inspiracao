@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-18-manha",
+  "data": "2026-12-18",
+  "turno": "manha",
+  "data_extenso": "Sexta-feira, 18 de dezembro de 2026",
+  "tema": "Atenção",
+  "titulo": "Uma coisa de cada vez, de verdade",
+  "linha_fina": "A atenção inteira é rara e cara, e talvez seja o melhor presente que se pode dar ao trabalho e às pessoas.",
+  "texto": [
+    "Sexta-feira de dezembro costuma começar com a sensação de que tudo precisa ser resolvido antes do recesso. Abrimos o processo, mas a aba do e-mail fica piscando. Começamos a minuta, e o grupo do setor pede uma resposta rápida. No fim da manhã, mexemos em dez coisas e não terminamos nenhuma. O cansaço que fica não vem só do volume. Vem de ter dividido a mente em pedaços tão pequenos que nenhum deles chegou a pousar de fato em lugar algum.",
+    "Byung-Chul Han tem uma observação incômoda sobre isso. Para ele, essa atenção espalhada, que salta de uma coisa para outra sem parar, não é um avanço da vida moderna. É um retorno a algo antigo: lembra o animal na natureza, que precisa vigiar ao mesmo tempo a comida, o rival e o predador, sem nunca se entregar por inteiro a nada. O filósofo sugere que muito do que a humanidade criou de mais valioso nasceu justamente do contrário, de uma atenção demorada e profunda, capaz de suportar um certo tédio sem fugir dele.",
+    "Oliver Burkeman chega perto do mesmo ponto por um caminho bem prático. Ele lembra que a nossa vida tem um número limitado de semanas e que a lista de tarefas, por definição, nunca vai acabar. Daí vem uma conclusão libertadora: o desafio não é dar conta de tudo, mas escolher bem o que vai ficar sem resposta por enquanto. Burkeman sugere limitar o número de coisas em andamento ao mesmo tempo, e só abrir uma nova quando outra estiver concluída. Parece pouco. Na prática, muda o dia.",
+    "Rick Rubin traz a dimensão mais sutil. Ao falar de criatividade, ele descreve a atenção como uma forma de estar no mundo, um hábito de notar o que está diante de nós sem pressa de classificar ou julgar. Para Rubin, o trabalho bem feito costuma vir menos de esforço desesperado e mais de presença: ouvir de verdade, olhar de novo, deixar que a coisa mostre o que precisa. Isso vale para uma canção e vale também para um parecer, em que a solução às vezes está escondida num detalhe que só aparece na segunda leitura calma.",
+    "Juntas, essas três vozes não pedem heroísmo. Pedem uma troca modesta: menos frentes abertas, mais profundidade em cada uma. Para quem trabalha no jurídico de uma secretaria, isso pode significar ler o processo inteiro antes de responder qualquer mensagem sobre ele, ou fechar o e-mail por quarenta minutos enquanto a minuta ganha forma. O que se perde em velocidade aparente costuma voltar em menos retrabalho, menos idas e vindas, menos dúvidas devolvidas por quem vai decidir.",
+    "E a atenção não é só um recurso de produtividade. É também a forma mais concreta de cuidado que temos. Quando alguém nos procura no corredor e encontra os nossos olhos, e não o topo da nossa cabeça curvada sobre o celular, sente que importa. Uma refeição sem a tela por perto é um bom lugar para reaprender isso, porque a comida, a conversa e o próprio silêncio voltam a ter gosto.",
+    "Hoje não é preciso mudar a rotina inteira. Basta escolher uma coisa e dar a ela a atenção completa por um tempo. O resto continua lá, esperando, e quase sempre sobrevive à espera."
+  ],
+  "destaque": "O desafio não é dar conta de tudo, mas escolher bem o que vai ficar sem resposta por enquanto.",
+  "autores": [
+    {
+      "nome": "Byung-Chul Han",
+      "campo": "Filosofia",
+      "ideia": "A atenção dispersa, que salta de estímulo em estímulo, nos afasta da atenção profunda de onde nascem as coisas de valor."
+    },
+    {
+      "nome": "Oliver Burkeman",
+      "campo": "Tempo e produtividade",
+      "ideia": "Como o tempo é finito e as tarefas não acabam, viver bem depende de escolher o que deixar de lado e de limitar o que fica em andamento."
+    },
+    {
+      "nome": "Rick Rubin",
+      "campo": "Criatividade",
+      "ideia": "A atenção paciente, que nota sem pressa de julgar, é a base do trabalho criativo e de qualquer trabalho bem feito."
+    }
+  ],
+  "pratica": [
+    "Escolha a tarefa mais importante da manhã e trabalhe nela por quarenta minutos com o e-mail e as mensagens fechados.",
+    "Limite a três as coisas em andamento hoje e só abra uma nova quando concluir uma delas.",
+    "Almoce hoje sem o celular na mesa, guardado na bolsa ou na gaveta.",
+    "Na próxima conversa de corredor, pare o que estiver fazendo e olhe para a pessoa até ela terminar de falar."
+  ],
+  "pergunta": "Se a sua atenção fosse um presente que você pode dar a uma só coisa hoje, a quem ou a que você a daria?",
+  "leituras": [
+    {
+      "autor": "Byung-Chul Han",
+      "obra": "Sociedade do cansaço"
+    },
+    {
+      "autor": "Oliver Burkeman",
+      "obra": "Quatro mil semanas"
+    },
+    {
+      "autor": "Rick Rubin",
+      "obra": "O ato criativo"
+    }
+  ],
+  "imagem": "manha",
+  "gerado_em": "2026-12-18T08:15:00-03:00",
+  "audio": "audio/2026-12-18-manha.mp3",
+  "audio_duracao": "3:05"
+}
