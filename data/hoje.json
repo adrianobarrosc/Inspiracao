@@ -1,61 +1,61 @@
 {
-  "id": "2026-12-18-manha",
+  "id": "2026-12-18-tarde",
   "data": "2026-12-18",
-  "turno": "manha",
+  "turno": "tarde",
   "data_extenso": "Sexta-feira, 18 de dezembro de 2026",
-  "tema": "Atenção",
-  "titulo": "Uma coisa de cada vez, de verdade",
-  "linha_fina": "A atenção inteira é rara e cara, e talvez seja o melhor presente que se pode dar ao trabalho e às pessoas.",
+  "tema": "Confiança",
+  "titulo": "Começar pela boa-fé",
+  "linha_fina": "A confiança sustenta o trabalho em silêncio, e quase sempre volta para quem a oferece.",
   "texto": [
-    "Sexta-feira de dezembro costuma começar com a sensação de que tudo precisa ser resolvido antes do recesso. Abrimos o processo, mas a aba do e-mail fica piscando. Começamos a minuta, e o grupo do setor pede uma resposta rápida. No fim da manhã, mexemos em dez coisas e não terminamos nenhuma. O cansaço que fica não vem só do volume. Vem de ter dividido a mente em pedaços tão pequenos que nenhum deles chegou a pousar de fato em lugar algum.",
-    "Byung-Chul Han tem uma observação incômoda sobre isso. Para ele, essa atenção espalhada, que salta de uma coisa para outra sem parar, não é um avanço da vida moderna. É um retorno a algo antigo: lembra o animal na natureza, que precisa vigiar ao mesmo tempo a comida, o rival e o predador, sem nunca se entregar por inteiro a nada. O filósofo sugere que muito do que a humanidade criou de mais valioso nasceu justamente do contrário, de uma atenção demorada e profunda, capaz de suportar um certo tédio sem fugir dele.",
-    "Oliver Burkeman chega perto do mesmo ponto por um caminho bem prático. Ele lembra que a nossa vida tem um número limitado de semanas e que a lista de tarefas, por definição, nunca vai acabar. Daí vem uma conclusão libertadora: o desafio não é dar conta de tudo, mas escolher bem o que vai ficar sem resposta por enquanto. Burkeman sugere limitar o número de coisas em andamento ao mesmo tempo, e só abrir uma nova quando outra estiver concluída. Parece pouco. Na prática, muda o dia.",
-    "Rick Rubin traz a dimensão mais sutil. Ao falar de criatividade, ele descreve a atenção como uma forma de estar no mundo, um hábito de notar o que está diante de nós sem pressa de classificar ou julgar. Para Rubin, o trabalho bem feito costuma vir menos de esforço desesperado e mais de presença: ouvir de verdade, olhar de novo, deixar que a coisa mostre o que precisa. Isso vale para uma canção e vale também para um parecer, em que a solução às vezes está escondida num detalhe que só aparece na segunda leitura calma.",
-    "Juntas, essas três vozes não pedem heroísmo. Pedem uma troca modesta: menos frentes abertas, mais profundidade em cada uma. Para quem trabalha no jurídico de uma secretaria, isso pode significar ler o processo inteiro antes de responder qualquer mensagem sobre ele, ou fechar o e-mail por quarenta minutos enquanto a minuta ganha forma. O que se perde em velocidade aparente costuma voltar em menos retrabalho, menos idas e vindas, menos dúvidas devolvidas por quem vai decidir.",
-    "E a atenção não é só um recurso de produtividade. É também a forma mais concreta de cuidado que temos. Quando alguém nos procura no corredor e encontra os nossos olhos, e não o topo da nossa cabeça curvada sobre o celular, sente que importa. Uma refeição sem a tela por perto é um bom lugar para reaprender isso, porque a comida, a conversa e o próprio silêncio voltam a ter gosto.",
-    "Hoje não é preciso mudar a rotina inteira. Basta escolher uma coisa e dar a ela a atenção completa por um tempo. O resto continua lá, esperando, e quase sempre sobrevive à espera."
+    "Sexta-feira à tarde, perto do recesso, é um bom momento para notar uma coisa que quase nunca entra na pauta: a quantidade de confiança que sustenta o nosso dia. Confiamos que o colega vai mandar a informação que prometeu, que o setor vizinho vai devolver o processo, que a pessoa do outro lado do balcão está dizendo a verdade. Quando isso funciona, ninguém repara. Quando falha, tudo fica mais lento, mais caro e mais pesado.",
+    "Rutger Bregman escreveu um livro inteiro para defender uma ideia que soa ingênua à primeira vista e que ele sustenta com muita história: a de que a maioria das pessoas, na maior parte do tempo, é razoavelmente decente. Ele lembra que nossa visão costuma ser mais sombria do que a realidade, em parte porque o noticiário e as redes vivem do que é raro e assustador. Um único caso de má-fé ocupa a tela inteira; os milhares de gestos corretos do mesmo dia não viram notícia. Bregman conta, por exemplo, a história real de um grupo de garotos isolados numa ilha que, ao contrário do romance famoso, cooperou para sobreviver.",
+    "Simon Sinek leva essa conversa para dentro das equipes. Ele descreve o que chama de círculo de segurança: quando as pessoas sentem que quem lidera vai protegê-las, deixam de gastar energia se defendendo umas das outras e passam a usar essa energia para o trabalho comum. Quando o ambiente é de suspeita, cada um guarda informação, documenta tudo para se proteger e evita pedir ajuda. A confiança, nesse sentido, não é um sentimento bonito. É uma condição de funcionamento.",
+    "Adam Grant acrescenta um cuidado importante. Ao estudar quem tende a dar, quem tende a tomar e quem prefere trocar na medida exata, ele observa que as pessoas generosas aparecem tanto entre as mais bem-sucedidas quanto entre as mais esgotadas. A diferença costuma estar em saber dar sem se anular: ajudar de verdade, mas com limites, e perceber quando alguém está apenas se aproveitando. Confiar não é desligar o discernimento. É começar com a porta aberta e ajustar com base no que se vê.",
+    "No serviço público, há boas razões para a cautela, e o jurídico existe justamente para ela. Mas existe uma diferença entre a desconfiança técnica, que lê o contrato com lupa, e a desconfiança de fundo, que presume má intenção em toda pessoa que pede algo. A primeira protege o interesse público. A segunda corrói o ambiente e, curiosamente, não deixa o trabalho mais seguro, só mais solitário. Dá para ser rigoroso com o papel e generoso com a pessoa ao mesmo tempo.",
+    "Talvez por isso valha a pena, de vez em quando, reduzir o volume do que distorce a nossa visão dos outros. Uma noite por semana sem redes sociais não resolve o mundo, mas devolve um pouco de proporção. Em vez do caso escandaloso da vez, sobra espaço para lembrar as pessoas concretas que, nesta semana, fizeram a parte delas sem alarde.",
+    "Antes de fechar a sexta, pode ser bom reconhecer pelo menos uma dessas pessoas. A confiança cresce quando é vista, e quase sempre volta para quem a oferece."
   ],
-  "destaque": "O desafio não é dar conta de tudo, mas escolher bem o que vai ficar sem resposta por enquanto.",
+  "destaque": "Dá para ser rigoroso com o papel e generoso com a pessoa ao mesmo tempo.",
   "autores": [
     {
-      "nome": "Byung-Chul Han",
-      "campo": "Filosofia",
-      "ideia": "A atenção dispersa, que salta de estímulo em estímulo, nos afasta da atenção profunda de onde nascem as coisas de valor."
+      "nome": "Rutger Bregman",
+      "campo": "História",
+      "ideia": "A maioria das pessoas é mais decente do que imaginamos, e a nossa visão sombria vem em parte do que o noticiário e as redes escolhem mostrar."
     },
     {
-      "nome": "Oliver Burkeman",
-      "campo": "Tempo e produtividade",
-      "ideia": "Como o tempo é finito e as tarefas não acabam, viver bem depende de escolher o que deixar de lado e de limitar o que fica em andamento."
+      "nome": "Simon Sinek",
+      "campo": "Liderança",
+      "ideia": "Quando as pessoas se sentem protegidas dentro da equipe, param de se defender umas das outras e passam a cooperar."
     },
     {
-      "nome": "Rick Rubin",
-      "campo": "Criatividade",
-      "ideia": "A atenção paciente, que nota sem pressa de julgar, é a base do trabalho criativo e de qualquer trabalho bem feito."
+      "nome": "Adam Grant",
+      "campo": "Psicologia organizacional",
+      "ideia": "Pessoas generosas prosperam quando ajudam de verdade, mas com limites e com atenção a quem só quer se aproveitar."
     }
   ],
   "pratica": [
-    "Escolha a tarefa mais importante da manhã e trabalhe nela por quarenta minutos com o e-mail e as mensagens fechados.",
-    "Limite a três as coisas em andamento hoje e só abra uma nova quando concluir uma delas.",
-    "Almoce hoje sem o celular na mesa, guardado na bolsa ou na gaveta.",
-    "Na próxima conversa de corredor, pare o que estiver fazendo e olhe para a pessoa até ela terminar de falar."
+    "Mande uma mensagem curta agradecendo a um colega que fez a parte dele nesta semana sem que ninguém precisasse cobrar.",
+    "No próximo pedido que chegar hoje, comece presumindo boa-fé e faça as perguntas técnicas sem tom de suspeita.",
+    "Escolha uma noite da próxima semana para ficar sem redes sociais e avise alguém da casa, para ficar combinado.",
+    "Ao ajudar alguém, diga com clareza até onde você pode ir, para que a generosidade não vire sobrecarga."
   ],
-  "pergunta": "Se a sua atenção fosse um presente que você pode dar a uma só coisa hoje, a quem ou a que você a daria?",
+  "pergunta": "Em quem você poderia confiar um pouco mais, e o que mudaria no seu trabalho se fizesse isso?",
   "leituras": [
     {
-      "autor": "Byung-Chul Han",
-      "obra": "Sociedade do cansaço"
+      "autor": "Rutger Bregman",
+      "obra": "Humanidade: uma história otimista do homem"
     },
     {
-      "autor": "Oliver Burkeman",
-      "obra": "Quatro mil semanas"
+      "autor": "Simon Sinek",
+      "obra": "Líderes se servem por último"
     },
     {
-      "autor": "Rick Rubin",
-      "obra": "O ato criativo"
+      "autor": "Adam Grant",
+      "obra": "Dar e receber"
     }
   ],
-  "imagem": "manha",
-  "gerado_em": "2026-12-18T08:15:00-03:00",
-  "audio": "audio/2026-12-18-manha.mp3",
-  "audio_duracao": "3:05"
+  "imagem": "tarde",
+  "gerado_em": "2026-12-18T14:20:00-03:00",
+  "audio": "audio/2026-12-18-tarde.mp3",
+  "audio_duracao": "3:50"
 }

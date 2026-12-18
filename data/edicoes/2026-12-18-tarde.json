@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-18-tarde",
+  "data": "2026-12-18",
+  "turno": "tarde",
+  "data_extenso": "Sexta-feira, 18 de dezembro de 2026",
+  "tema": "Confiança",
+  "titulo": "Começar pela boa-fé",
+  "linha_fina": "A confiança sustenta o trabalho em silêncio, e quase sempre volta para quem a oferece.",
+  "texto": [
+    "Sexta-feira à tarde, perto do recesso, é um bom momento para notar uma coisa que quase nunca entra na pauta: a quantidade de confiança que sustenta o nosso dia. Confiamos que o colega vai mandar a informação que prometeu, que o setor vizinho vai devolver o processo, que a pessoa do outro lado do balcão está dizendo a verdade. Quando isso funciona, ninguém repara. Quando falha, tudo fica mais lento, mais caro e mais pesado.",
+    "Rutger Bregman escreveu um livro inteiro para defender uma ideia que soa ingênua à primeira vista e que ele sustenta com muita história: a de que a maioria das pessoas, na maior parte do tempo, é razoavelmente decente. Ele lembra que nossa visão costuma ser mais sombria do que a realidade, em parte porque o noticiário e as redes vivem do que é raro e assustador. Um único caso de má-fé ocupa a tela inteira; os milhares de gestos corretos do mesmo dia não viram notícia. Bregman conta, por exemplo, a história real de um grupo de garotos isolados numa ilha que, ao contrário do romance famoso, cooperou para sobreviver.",
+    "Simon Sinek leva essa conversa para dentro das equipes. Ele descreve o que chama de círculo de segurança: quando as pessoas sentem que quem lidera vai protegê-las, deixam de gastar energia se defendendo umas das outras e passam a usar essa energia para o trabalho comum. Quando o ambiente é de suspeita, cada um guarda informação, documenta tudo para se proteger e evita pedir ajuda. A confiança, nesse sentido, não é um sentimento bonito. É uma condição de funcionamento.",
+    "Adam Grant acrescenta um cuidado importante. Ao estudar quem tende a dar, quem tende a tomar e quem prefere trocar na medida exata, ele observa que as pessoas generosas aparecem tanto entre as mais bem-sucedidas quanto entre as mais esgotadas. A diferença costuma estar em saber dar sem se anular: ajudar de verdade, mas com limites, e perceber quando alguém está apenas se aproveitando. Confiar não é desligar o discernimento. É começar com a porta aberta e ajustar com base no que se vê.",
+    "No serviço público, há boas razões para a cautela, e o jurídico existe justamente para ela. Mas existe uma diferença entre a desconfiança técnica, que lê o contrato com lupa, e a desconfiança de fundo, que presume má intenção em toda pessoa que pede algo. A primeira protege o interesse público. A segunda corrói o ambiente e, curiosamente, não deixa o trabalho mais seguro, só mais solitário. Dá para ser rigoroso com o papel e generoso com a pessoa ao mesmo tempo.",
+    "Talvez por isso valha a pena, de vez em quando, reduzir o volume do que distorce a nossa visão dos outros. Uma noite por semana sem redes sociais não resolve o mundo, mas devolve um pouco de proporção. Em vez do caso escandaloso da vez, sobra espaço para lembrar as pessoas concretas que, nesta semana, fizeram a parte delas sem alarde.",
+    "Antes de fechar a sexta, pode ser bom reconhecer pelo menos uma dessas pessoas. A confiança cresce quando é vista, e quase sempre volta para quem a oferece."
+  ],
+  "destaque": "Dá para ser rigoroso com o papel e generoso com a pessoa ao mesmo tempo.",
+  "autores": [
+    {
+      "nome": "Rutger Bregman",
+      "campo": "História",
+      "ideia": "A maioria das pessoas é mais decente do que imaginamos, e a nossa visão sombria vem em parte do que o noticiário e as redes escolhem mostrar."
+    },
+    {
+      "nome": "Simon Sinek",
+      "campo": "Liderança",
+      "ideia": "Quando as pessoas se sentem protegidas dentro da equipe, param de se defender umas das outras e passam a cooperar."
+    },
+    {
+      "nome": "Adam Grant",
+      "campo": "Psicologia organizacional",
+      "ideia": "Pessoas generosas prosperam quando ajudam de verdade, mas com limites e com atenção a quem só quer se aproveitar."
+    }
+  ],
+  "pratica": [
+    "Mande uma mensagem curta agradecendo a um colega que fez a parte dele nesta semana sem que ninguém precisasse cobrar.",
+    "No próximo pedido que chegar hoje, comece presumindo boa-fé e faça as perguntas técnicas sem tom de suspeita.",
+    "Escolha uma noite da próxima semana para ficar sem redes sociais e avise alguém da casa, para ficar combinado.",
+    "Ao ajudar alguém, diga com clareza até onde você pode ir, para que a generosidade não vire sobrecarga."
+  ],
+  "pergunta": "Em quem você poderia confiar um pouco mais, e o que mudaria no seu trabalho se fizesse isso?",
+  "leituras": [
+    {
+      "autor": "Rutger Bregman",
+      "obra": "Humanidade: uma história otimista do homem"
+    },
+    {
+      "autor": "Simon Sinek",
+      "obra": "Líderes se servem por último"
+    },
+    {
+      "autor": "Adam Grant",
+      "obra": "Dar e receber"
+    }
+  ],
+  "imagem": "tarde",
+  "gerado_em": "2026-12-18T14:20:00-03:00",
+  "audio": "audio/2026-12-18-tarde.mp3",
+  "audio_duracao": "3:50"
+}

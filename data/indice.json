@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-18-tarde",
+    "data": "2026-12-18",
+    "turno": "tarde",
+    "tema": "Confiança",
+    "titulo": "Começar pela boa-fé",
+    "autores": [
+      "Rutger Bregman",
+      "Simon Sinek",
+      "Adam Grant"
+    ]
+  },
+  {
     "id": "2026-12-18-manha",
     "data": "2026-12-18",
     "turno": "manha",
