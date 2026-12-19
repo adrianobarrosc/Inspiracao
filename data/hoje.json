@@ -1,61 +1,61 @@
 {
-  "id": "2026-12-19-manha",
+  "id": "2026-12-19-tarde",
   "data": "2026-12-19",
-  "turno": "manha",
+  "turno": "tarde",
   "data_extenso": "Sábado, 19 de dezembro de 2026",
-  "tema": "Curiosidade",
-  "titulo": "O prazer de não saber ainda",
-  "linha_fina": "A sensação de já saber é confortável, mas fecha portas. Uma pergunta sincera costuma abri-las de novo.",
+  "tema": "Pertencimento",
+  "titulo": "Pertencer a um lugar, não só a uma rede",
+  "linha_fina": "Estamos conectados a muita gente e, às vezes, perto de quase ninguém. O sábado é um bom dia para inverter essa conta.",
   "texto": [
-    "Com o tempo, a gente fica bom em reconhecer as coisas. Um tipo de processo, um tipo de pedido, um tipo de pessoa: bate o olho e já sabe do que se trata. Essa experiência é preciosa, mas tem um custo silencioso. Quanto mais rápido reconhecemos, menos olhamos. E aquilo que deixamos de olhar com atenção começa, aos poucos, a parecer sem graça, sem novidade, sem nada a ensinar.",
-    "Malcolm Gladwell construiu boa parte do seu trabalho sobre um gesto simples: voltar a histórias que todo mundo acha que já entendeu e perguntar se faltou alguma coisa. Muitas vezes falta. Um detalhe ignorado, uma explicação aceita cedo demais, uma versão contada tantas vezes que ninguém mais conferiu. O que ele mostra não é que estávamos burros, e sim que a sensação de já saber é confortável o bastante para encerrar a investigação antes da hora.",
-    "Michael Lewis conta algo parecido em outro cenário. Em Moneyball, ele narra como um time de beisebol com pouco dinheiro passou a questionar critérios que o esporte inteiro repetia havia décadas, simplesmente porque sempre tinha sido assim. Bastou alguém perguntar o que de fato fazia um time ganhar para enxergar valor onde os outros só viam defeito. A lição não é sobre esporte nem sobre números. É sobre a coragem de fazer uma pergunta ingênua num lugar onde todo mundo parece ter certeza.",
-    "E aqui entra Brené Brown. Para ela, a curiosidade anda de mãos dadas com a vulnerabilidade. Perguntar é admitir que não se sabe, e isso expõe. Em ambientes onde parecer competente vale muito, é mais seguro fingir que já entendeu do que levantar a mão. Por isso a curiosidade não é só um traço de personalidade: é uma escolha que exige um pouco de coragem, sobretudo para quem já é visto como alguém que deveria saber.",
-    "Um sábado de manhã é um bom lugar para treinar esse músculo sem pressão. Não há prazo, não há despacho esperando. Dá para ler sobre um assunto que não tem nada a ver com o trabalho, perguntar a alguém da família como foi o dia dele de verdade, reparar numa rua do bairro por onde se passa sempre sem ver. A curiosidade praticada no tempo livre volta com a gente na segunda-feira, quando aquele processo que parece igual a todos os outros talvez tenha um detalhe que só aparece para quem ainda pergunta.",
-    "No serviço público, essa disposição tem um valor especial. Por trás de cada requerimento há uma situação concreta, e a pergunta certa, feita com interesse genuíno, costuma economizar idas e vindas, evitar injustiças pequenas e tornar o trabalho menos mecânico. Curiosidade não atrasa a decisão. Muitas vezes, é ela que impede a decisão errada.",
-    "Talvez o convite de hoje seja apenas este: trocar, de vez em quando, a satisfação de já saber pelo prazer de descobrir."
+    "Há uma solidão curiosa no nosso tempo. Passamos o dia trocando mensagens com dezenas de pessoas, acompanhamos a vida de conhecidos que moram em outras cidades, sabemos o que pensa um desconhecido do outro lado do país. E, ainda assim, é comum não saber o nome de quem mora no apartamento ao lado, nem de quem atende na padaria da esquina há anos. Estamos conectados a muita gente e, às vezes, perto de quase ninguém.",
+    "O sociólogo Manuel Castells ajudou a dar nome a esse descompasso. Ele descreve uma sociedade organizada em redes, em que o que circula com mais força são os fluxos: informação, dinheiro, decisões que atravessam distâncias em segundos. Ao lado desse espaço de fluxos continua existindo o espaço dos lugares, onde as pessoas de fato vivem, caminham, envelhecem e se encontram. A tensão entre os dois ajuda a entender por que a vida pode parecer, ao mesmo tempo, tão ampla e tão rarefeita.",
+    "Jonathan Haidt acrescenta uma peça a esse quadro. Para ele, os seres humanos são profundamente grupais: florescemos quando fazemos parte de algo maior do que nós, e essa sensação costuma nascer de atividades partilhadas no mesmo lugar e no mesmo ritmo, como cantar junto, jogar, trabalhar lado a lado num mutirão. Haidt também observa que, quando boa parte da convivência migra para as telas, ganhamos contato, mas perdemos parte daquilo que fazia o contato virar laço.",
+    "Frei Betto, com sua longa experiência em grupos de base e movimentos comunitários, lembra que a convivência não é um detalhe da vida, e sim o lugar onde ela ganha sentido. A solidariedade, na visão dele, não começa em grandes gestos, mas na disposição de se reconhecer parte de um mesmo chão, de dividir o tempo e os problemas com quem está perto. Comunidade não é algo que se encontra pronto; é algo que se faz, devagar, com presença repetida.",
+    "Para quem trabalha numa secretaria de infraestrutura, essa ideia tem um peso concreto. Uma praça bem cuidada, uma calçada por onde se pode andar, uma rua iluminada são mais do que obras: são as condições materiais para que as pessoas se encontrem. Cada processo que passa pela mesa, por mais árido que pareça, tem do outro lado um pedaço de cidade onde alguém vai, talvez, conhecer o vizinho pelo nome.",
+    "Nada disso pede que abandonemos as redes. Elas aproximam quem está longe e organizam muita coisa boa. O convite é outro: equilibrar a conta, lembrando que pertencimento não se mede pelo número de contatos, mas pela quantidade de lugares onde a nossa ausência seria notada. E esse tipo de lugar se constrói com coisas pequenas, repetidas, quase banais: o cumprimento diário, a feira de sábado, a conversa que não tinha pauta.",
+    "Talvez seja essa a pergunta boa para uma tarde de fim de semana: onde é que eu pertenço, de verdade, para além da tela?"
   ],
-  "destaque": "Curiosidade não atrasa a decisão. Muitas vezes, é ela que impede a decisão errada.",
+  "destaque": "Pertencimento não se mede pelo número de contatos, mas pela quantidade de lugares onde a nossa ausência seria notada.",
   "autores": [
     {
-      "nome": "Malcolm Gladwell",
-      "campo": "Jornalismo e ciências sociais",
-      "ideia": "Histórias que todos julgam entendidas muitas vezes escondem detalhes ignorados, e vale a pena revisitá-las com olhar novo."
+      "nome": "Manuel Castells",
+      "campo": "Sociologia",
+      "ideia": "Na sociedade em rede, o espaço dos fluxos ganha força, mas a vida continua acontecendo no espaço dos lugares, onde as pessoas se encontram."
     },
     {
-      "nome": "Michael Lewis",
-      "campo": "Jornalismo",
-      "ideia": "Questionar critérios repetidos só por hábito pode revelar valor onde todos enxergavam apenas defeito."
+      "nome": "Jonathan Haidt",
+      "campo": "Psicologia social",
+      "ideia": "Somos seres grupais, e o sentimento de pertencer costuma nascer de atividades partilhadas no mesmo lugar, mais do que do contato pela tela."
     },
     {
-      "nome": "Brené Brown",
-      "campo": "Pesquisa social",
-      "ideia": "Ser curioso exige vulnerabilidade, porque perguntar é admitir que ainda não se sabe."
+      "nome": "Frei Betto",
+      "campo": "Educação popular",
+      "ideia": "A comunidade se faz com convivência e solidariedade cotidianas, na disposição de dividir o tempo e os problemas com quem está perto."
     }
   ],
   "pratica": [
-    "Escolha um assunto que desperte seu interesse e que não tenha nada a ver com o trabalho e dedique a ele vinte minutos de leitura hoje.",
-    "Numa conversa em casa ou com um amigo, faça uma segunda pergunta depois da resposta automática e escute com calma.",
-    "Faça um trajeto conhecido do bairro prestando atenção em três coisas que você nunca tinha reparado.",
-    "Anote uma pergunta ingênua sobre algo que você faz sempre do mesmo jeito no trabalho e guarde para pensar na segunda-feira."
+    "Cumprimente hoje alguém do seu bairro ou prédio que você vê sempre e pergunte o nome, se ainda não souber.",
+    "Faça uma compra pequena num comércio do bairro, sem pressa, e puxe uma conversa curta com quem atende.",
+    "Lembre de um grupo de que você já fez parte e sente falta e mande uma mensagem propondo um encontro presencial.",
+    "Passe meia hora numa praça ou espaço público perto de casa e repare em como as pessoas usam aquele lugar."
   ],
-  "pergunta": "Sobre o que você deixou de fazer perguntas só porque acha que já sabe a resposta?",
+  "pergunta": "Em quais lugares da sua vida a sua ausência seria notada — e qual deles você anda deixando de cuidar?",
   "leituras": [
     {
-      "autor": "Malcolm Gladwell",
-      "obra": "Falando com estranhos"
+      "autor": "Manuel Castells",
+      "obra": "A sociedade em rede"
     },
     {
-      "autor": "Michael Lewis",
-      "obra": "Moneyball: o homem que mudou o jogo"
+      "autor": "Jonathan Haidt",
+      "obra": "A mente moralista"
     },
     {
-      "autor": "Brené Brown",
-      "obra": "A coragem de ser imperfeito"
+      "autor": "Jonathan Haidt",
+      "obra": "A geração ansiosa"
     }
   ],
-  "imagem": "manha",
-  "gerado_em": "2026-12-19T08:10:00-03:00",
-  "audio": "audio/2026-12-19-manha.mp3",
-  "audio_duracao": "3:16"
+  "imagem": "tarde",
+  "gerado_em": "2026-12-19T14:20:00-03:00",
+  "audio": "audio/2026-12-19-tarde.mp3",
+  "audio_duracao": "3:31"
 }

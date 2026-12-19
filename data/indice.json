@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-19-tarde",
+    "data": "2026-12-19",
+    "turno": "tarde",
+    "tema": "Pertencimento",
+    "titulo": "Pertencer a um lugar, não só a uma rede",
+    "autores": [
+      "Manuel Castells",
+      "Jonathan Haidt",
+      "Frei Betto"
+    ]
+  },
+  {
     "id": "2026-12-19-manha",
     "data": "2026-12-19",
     "turno": "manha",
