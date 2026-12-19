@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-19-manha",
+  "data": "2026-12-19",
+  "turno": "manha",
+  "data_extenso": "Sábado, 19 de dezembro de 2026",
+  "tema": "Curiosidade",
+  "titulo": "O prazer de não saber ainda",
+  "linha_fina": "A sensação de já saber é confortável, mas fecha portas. Uma pergunta sincera costuma abri-las de novo.",
+  "texto": [
+    "Com o tempo, a gente fica bom em reconhecer as coisas. Um tipo de processo, um tipo de pedido, um tipo de pessoa: bate o olho e já sabe do que se trata. Essa experiência é preciosa, mas tem um custo silencioso. Quanto mais rápido reconhecemos, menos olhamos. E aquilo que deixamos de olhar com atenção começa, aos poucos, a parecer sem graça, sem novidade, sem nada a ensinar.",
+    "Malcolm Gladwell construiu boa parte do seu trabalho sobre um gesto simples: voltar a histórias que todo mundo acha que já entendeu e perguntar se faltou alguma coisa. Muitas vezes falta. Um detalhe ignorado, uma explicação aceita cedo demais, uma versão contada tantas vezes que ninguém mais conferiu. O que ele mostra não é que estávamos burros, e sim que a sensação de já saber é confortável o bastante para encerrar a investigação antes da hora.",
+    "Michael Lewis conta algo parecido em outro cenário. Em Moneyball, ele narra como um time de beisebol com pouco dinheiro passou a questionar critérios que o esporte inteiro repetia havia décadas, simplesmente porque sempre tinha sido assim. Bastou alguém perguntar o que de fato fazia um time ganhar para enxergar valor onde os outros só viam defeito. A lição não é sobre esporte nem sobre números. É sobre a coragem de fazer uma pergunta ingênua num lugar onde todo mundo parece ter certeza.",
+    "E aqui entra Brené Brown. Para ela, a curiosidade anda de mãos dadas com a vulnerabilidade. Perguntar é admitir que não se sabe, e isso expõe. Em ambientes onde parecer competente vale muito, é mais seguro fingir que já entendeu do que levantar a mão. Por isso a curiosidade não é só um traço de personalidade: é uma escolha que exige um pouco de coragem, sobretudo para quem já é visto como alguém que deveria saber.",
+    "Um sábado de manhã é um bom lugar para treinar esse músculo sem pressão. Não há prazo, não há despacho esperando. Dá para ler sobre um assunto que não tem nada a ver com o trabalho, perguntar a alguém da família como foi o dia dele de verdade, reparar numa rua do bairro por onde se passa sempre sem ver. A curiosidade praticada no tempo livre volta com a gente na segunda-feira, quando aquele processo que parece igual a todos os outros talvez tenha um detalhe que só aparece para quem ainda pergunta.",
+    "No serviço público, essa disposição tem um valor especial. Por trás de cada requerimento há uma situação concreta, e a pergunta certa, feita com interesse genuíno, costuma economizar idas e vindas, evitar injustiças pequenas e tornar o trabalho menos mecânico. Curiosidade não atrasa a decisão. Muitas vezes, é ela que impede a decisão errada.",
+    "Talvez o convite de hoje seja apenas este: trocar, de vez em quando, a satisfação de já saber pelo prazer de descobrir."
+  ],
+  "destaque": "Curiosidade não atrasa a decisão. Muitas vezes, é ela que impede a decisão errada.",
+  "autores": [
+    {
+      "nome": "Malcolm Gladwell",
+      "campo": "Jornalismo e ciências sociais",
+      "ideia": "Histórias que todos julgam entendidas muitas vezes escondem detalhes ignorados, e vale a pena revisitá-las com olhar novo."
+    },
+    {
+      "nome": "Michael Lewis",
+      "campo": "Jornalismo",
+      "ideia": "Questionar critérios repetidos só por hábito pode revelar valor onde todos enxergavam apenas defeito."
+    },
+    {
+      "nome": "Brené Brown",
+      "campo": "Pesquisa social",
+      "ideia": "Ser curioso exige vulnerabilidade, porque perguntar é admitir que ainda não se sabe."
+    }
+  ],
+  "pratica": [
+    "Escolha um assunto que desperte seu interesse e que não tenha nada a ver com o trabalho e dedique a ele vinte minutos de leitura hoje.",
+    "Numa conversa em casa ou com um amigo, faça uma segunda pergunta depois da resposta automática e escute com calma.",
+    "Faça um trajeto conhecido do bairro prestando atenção em três coisas que você nunca tinha reparado.",
+    "Anote uma pergunta ingênua sobre algo que você faz sempre do mesmo jeito no trabalho e guarde para pensar na segunda-feira."
+  ],
+  "pergunta": "Sobre o que você deixou de fazer perguntas só porque acha que já sabe a resposta?",
+  "leituras": [
+    {
+      "autor": "Malcolm Gladwell",
+      "obra": "Falando com estranhos"
+    },
+    {
+      "autor": "Michael Lewis",
+      "obra": "Moneyball: o homem que mudou o jogo"
+    },
+    {
+      "autor": "Brené Brown",
+      "obra": "A coragem de ser imperfeito"
+    }
+  ],
+  "imagem": "manha",
+  "gerado_em": "2026-12-19T08:10:00-03:00",
+  "audio": "audio/2026-12-19-manha.mp3",
+  "audio_duracao": "3:16"
+}

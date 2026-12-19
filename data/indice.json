@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-19-manha",
+    "data": "2026-12-19",
+    "turno": "manha",
+    "tema": "Curiosidade",
+    "titulo": "O prazer de não saber ainda",
+    "autores": [
+      "Malcolm Gladwell",
+      "Michael Lewis",
+      "Brené Brown"
+    ]
+  },
+  {
     "id": "2026-12-18-tarde",
     "data": "2026-12-18",
     "turno": "tarde",
