@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-21-manha",
+  "data": "2026-12-21",
+  "turno": "manha",
+  "data_extenso": "Segunda-feira, 21 de dezembro de 2026",
+  "tema": "Prioridades",
+  "titulo": "O que fica de fora também é escolha",
+  "linha_fina": "Numa semana cheia, a pergunta mais útil talvez não seja o que acrescentar, mas o que deixar de lado.",
+  "texto": [
+    "Segunda-feira de manhã, semana de Natal. A lista do que precisa ser feito parece maior que os dias que restam no ano: o processo que ficou para depois, a minuta que alguém pediu com urgência, as confraternizações, os presentes, as mensagens. A tentação é tentar dar conta de tudo, um pouco de cada coisa, e chegar na sexta com a sensação de ter corrido muito sem ter chegado a lugar nenhum.",
+    "Mark Manson tem uma forma direta de olhar para isso. Para ele, a questão nunca foi se importar com menos coisas por indiferença, e sim escolher com cuidado com o que vale a pena se importar. A energia é limitada. Quem tenta tratar tudo como prioridade acaba sem prioridade nenhuma, porque o que é urgente para os outros vai ocupando, sem pedir licença, o espaço do que é importante para nós. Escolher é, inevitavelmente, deixar algumas coisas de fora. E isso não é falha de caráter. É o preço de fazer bem o que importa.",
+    "Nassim Nicholas Taleb acrescenta uma ideia que ele chama de via negativa: muitas vezes, melhoramos mais tirando do que acrescentando. Em vez de perguntar o que mais eu preciso fazer esta semana, vale perguntar o que eu posso parar de fazer, adiar sem prejuízo ou simplesmente não começar. Uma reunião que não precisava existir, uma revisão a mais num texto que já está bom, uma notificação que interrompe a manhã inteira. Cortar o excesso costuma ser mais eficaz do que se esforçar para caber mais coisa no mesmo dia.",
+    "Charles Duhigg, ao estudar como os hábitos funcionam, descreve o que chama de hábitos-chave: pequenas rotinas que, quando mudam, puxam outras mudanças junto. Não é preciso reorganizar a vida inteira numa segunda-feira. Basta encontrar um gesto pequeno que dê o tom para o resto. Começar o expediente resolvendo a tarefa mais importante antes de abrir o e-mail, por exemplo, é um hábito modesto que reorganiza o dia sem alarde.",
+    "No jurídico de uma secretaria, isso tem um sentido bem concreto. Nem todo processo pesa igual. Alguns têm prazo que corre, outros afetam uma obra que não pode parar, outros podem esperar a semana que vem sem prejuízo para ninguém. Separar uns dos outros com calma, logo cedo, não é burocracia a mais. É justamente o que permite dar atenção inteira ao que exige atenção inteira, e tratar o restante no tempo certo, sem culpa.",
+    "Há também o que fica fora do trabalho. Uma semana como esta pede que algumas coisas sejam protegidas: a ceia com a família, a conversa sem pressa, o descanso que vem depois. Uma boa forma de abrir espaço é escolher uma noite desta semana para ficar longe das redes sociais. Não como sacrifício, mas como uma subtração que devolve tempo e presença para quem está perto.",
+    "Talvez a pergunta da manhã não seja como fazer tudo, e sim o que merece de verdade o seu melhor esta semana. O resto pode esperar, e quase sempre espera bem."
+  ],
+  "destaque": "Escolher é, inevitavelmente, deixar algumas coisas de fora. E isso não é falha de caráter.",
+  "autores": [
+    {
+      "nome": "Mark Manson",
+      "campo": "Escrita e comportamento",
+      "ideia": "A energia é limitada, por isso é preciso escolher com cuidado com o que vale a pena se importar."
+    },
+    {
+      "nome": "Nassim Nicholas Taleb",
+      "campo": "Ensaio e teoria da incerteza",
+      "ideia": "Muitas vezes melhoramos mais retirando o excesso do que acrescentando coisas novas."
+    },
+    {
+      "nome": "Charles Duhigg",
+      "campo": "Jornalismo",
+      "ideia": "Pequenos hábitos-chave, quando mudam, puxam consigo a reorganização de outras rotinas."
+    }
+  ],
+  "pratica": [
+    "Antes de abrir o e-mail, escreva as três coisas que merecem o seu melhor nesta semana e comece pela primeira.",
+    "Escolha uma tarefa, reunião ou revisão que você pode cortar ou adiar sem prejuízo e tire-a da lista hoje.",
+    "Separe os processos da semana em dois grupos: os que têm prazo ou impacto real e os que podem esperar sem culpa.",
+    "Marque uma noite desta semana para ficar sem redes sociais e reserve esse tempo para quem estiver por perto."
+  ],
+  "pergunta": "O que você pode deixar de fazer nesta semana para fazer bem o que realmente importa?",
+  "leituras": [
+    {
+      "autor": "Mark Manson",
+      "obra": "A sutil arte de ligar o f*da-se"
+    },
+    {
+      "autor": "Nassim Nicholas Taleb",
+      "obra": "Antifrágil"
+    },
+    {
+      "autor": "Charles Duhigg",
+      "obra": "O poder do hábito"
+    }
+  ],
+  "imagem": "manha",
+  "gerado_em": "2026-12-21T08:10:00-03:00",
+  "audio": "audio/2026-12-21-manha.mp3",
+  "audio_duracao": "3:00"
+}
