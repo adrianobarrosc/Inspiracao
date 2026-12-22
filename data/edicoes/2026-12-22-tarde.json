@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-22-tarde",
+  "data": "2026-12-22",
+  "turno": "tarde",
+  "data_extenso": "Terça-feira, 22 de dezembro de 2026",
+  "tema": "Esperança",
+  "titulo": "A esperança como trabalho de mãos",
+  "linha_fina": "Esperança não é prever um ano melhor: é cuidar, todos os dias, do que está ao nosso alcance.",
+  "texto": [
+    "Nesta época do ano, a palavra esperança aparece em todo canto: nos cartões, nas mensagens de grupo, nos discursos de confraternização. De tanto ser repetida, ela corre o risco de virar enfeite, uma coisa bonita que se pendura em dezembro e se guarda em janeiro. Mas há um jeito mais firme de pensar nela, que não depende de otimismo nem de previsões favoráveis para o ano que vem.",
+    "bell hooks escreveu muito sobre comunidade e sobre o amor como prática, e não como sentimento que simplesmente acontece. Para ela, amar é uma soma de gestos escolhidos todos os dias: cuidar, ser honesto, assumir responsabilidade, reconhecer o outro. Quando falava de esperança, ia na mesma direção. Esperança não seria uma espera passiva de que as coisas melhorem, e sim a decisão de agir como se a mudança fosse possível, mesmo sem garantia. Ela vem menos de olhar o horizonte e mais de colocar as mãos no que está perto.",
+    "Leonardo Boff ajuda a dar chão a essa ideia. Ele descreve o cuidado como algo que está na base de tudo o que é humano: sem alguém que cuide, nada floresce, nem uma criança, nem uma planta, nem uma cidade. O cuidado é miúdo, repetido, quase invisível. E é justamente por isso que ele sustenta a esperança. Quem cuida de alguma coisa está, sem dizer, apostando que ela tem futuro.",
+    "Oliver Burkeman acrescenta uma camada que pode parecer pessimista, mas é libertadora. Ele lembra que o nosso tempo é curto e que nunca daremos conta de tudo o que gostaríamos. Muita gente perde a esperança exatamente aí, diante do tamanho dos problemas: a fila que não diminui, a cidade que precisa de tanto, a sensação de que o esforço de uma pessoa não muda nada. Burkeman sugere aceitar esse limite de frente. Não vamos resolver tudo, e não precisamos. Podemos escolher bem onde colocar a nossa parte e fazê-la com inteireza.",
+    "Para quem trabalha no serviço público, essa conversa tem endereço certo. Um parecer bem fundamentado que destrava uma obra de drenagem, uma resposta clara a um cidadão que esperava há meses, uma orientação paciente a um colega novo. Nada disso aparece nas manchetes, e quase nunca alguém agradece. Ainda assim, são essas peças pequenas que fazem uma cidade funcionar um pouco melhor. A esperança, ali, não é um sentimento de fim de ano. É a prática de fazer direito aquilo que está ao alcance, sabendo que outras pessoas estão fazendo o mesmo em outras mesas.",
+    "Talvez por isso a esperança cresça melhor em companhia. Sozinhos, diante do noticiário ou da tela do celular, tendemos a enxergar só o que falta. À mesa, numa conversa sem pressa, lembramos que há gente cuidando, consertando, recomeçando. O desânimo costuma ser solitário; a esperança quase sempre é partilhada.",
+    "Nestes últimos dias do ano, vale trocar a pergunta. Em vez de querer saber se o ano que vem será melhor, perguntar o que você pode cuidar nele, por pequeno que seja. A esperança não é uma previsão. É um jeito de pôr as mãos no mundo."
+  ],
+  "destaque": "A esperança não é uma previsão. É um jeito de pôr as mãos no mundo.",
+  "autores": [
+    {
+      "nome": "bell hooks",
+      "campo": "Educação e crítica cultural",
+      "ideia": "Amor e esperança são práticas escolhidas no dia a dia, feitas de gestos concretos, e não sentimentos que apenas esperamos sentir."
+    },
+    {
+      "nome": "Leonardo Boff",
+      "campo": "Filosofia e ética",
+      "ideia": "O cuidado está na base de tudo o que é humano, e quem cuida de algo aposta, sem dizer, no futuro daquilo."
+    },
+    {
+      "nome": "Oliver Burkeman",
+      "campo": "Jornalismo e comportamento",
+      "ideia": "Aceitar que nunca daremos conta de tudo nos liberta para escolher bem onde colocar a nossa parte."
+    }
+  ],
+  "pratica": [
+    "Escolha uma tarefa pequena que depende só de você, como uma resposta atrasada ou um despacho simples, e conclua-a com capricho ainda hoje.",
+    "Mande uma mensagem curta a um colega agradecendo algo concreto que ele fez neste ano e que talvez ninguém tenha notado.",
+    "Faça a refeição desta noite sem celular na mesa e conte a quem estiver com você uma coisa boa que viu acontecer neste ano.",
+    "Anote uma coisa, uma pessoa ou um lugar de que você quer cuidar melhor no próximo ano."
+  ],
+  "pergunta": "O que, por pequeno que seja, você quer cuidar no ano que vem?",
+  "leituras": [
+    {
+      "autor": "bell hooks",
+      "obra": "Tudo sobre o amor: novas perspectivas"
+    },
+    {
+      "autor": "bell hooks",
+      "obra": "Ensinando comunidade: uma pedagogia da esperança"
+    },
+    {
+      "autor": "Leonardo Boff",
+      "obra": "Saber cuidar: ética do humano, compaixão pela terra"
+    },
+    {
+      "autor": "Oliver Burkeman",
+      "obra": "Quatro mil semanas: gestão do tempo para mortais"
+    }
+  ],
+  "imagem": "tarde",
+  "gerado_em": "2026-12-22T14:10:00-03:00",
+  "audio": "audio/2026-12-22-tarde.mp3",
+  "audio_duracao": "3:04"
+}

@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-22-tarde",
+    "data": "2026-12-22",
+    "turno": "tarde",
+    "tema": "Esperança",
+    "titulo": "A esperança como trabalho de mãos",
+    "autores": [
+      "bell hooks",
+      "Leonardo Boff",
+      "Oliver Burkeman"
+    ]
+  },
+  {
     "id": "2026-12-22-manha",
     "data": "2026-12-22",
     "turno": "manha",
