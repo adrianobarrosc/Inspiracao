@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-22-manha",
+  "data": "2026-12-22",
+  "turno": "manha",
+  "data_extenso": "Terça-feira, 22 de dezembro de 2026",
+  "tema": "Repensar",
+  "titulo": "Mudar de ideia sem perder o chão",
+  "linha_fina": "Rever uma posição não é sinal de fraqueza: é o jeito mais honesto de continuar aprendendo.",
+  "texto": [
+    "Quase todo mundo conhece a sensação. Você passa dias convencido de uma coisa, defende essa ideia numa reunião, escreve sobre ela, e de repente aparece um detalhe que não encaixa. Um documento que ninguém tinha lido, um argumento que você não tinha considerado, uma pergunta simples feita por alguém de fora. Nesse momento, o corpo costuma reagir antes da cabeça: dá vontade de proteger o que já foi dito, como quem protege a própria imagem.",
+    "O psicólogo organizacional Adam Grant chama atenção para os papéis que assumimos quando pensamos. Às vezes agimos como pregadores, tentando converter os outros à nossa verdade. Às vezes como promotores, procurando falhas no raciocínio alheio. Às vezes como políticos, buscando aprovação. O que ele propõe é um quarto papel, menos comum e mais leve: o do cientista, que trata as próprias opiniões como hipóteses. Para quem pensa assim, descobrir que estava errado não é uma derrota, é uma notícia. Significa que agora se sabe um pouco mais do que antes.",
+    "Richard Feynman, físico conhecido pela curiosidade e pelo bom humor, insistia num cuidado que parece óbvio e é dificílimo: não enganar a si mesmo. Ele lembrava que a pessoa mais fácil de enganar somos nós, porque queremos que as nossas ideias estejam certas. Por isso valorizava tanto a dúvida honesta. Dizer que não sabe, ou que precisa olhar de novo, era para ele um sinal de rigor, não de insegurança.",
+    "Daniel Kahneman ajuda a entender por que isso custa tanto. Ele descreve dois modos de pensar: um rápido, intuitivo e confiante, que resolve a maior parte do dia sem esforço; e outro lento, deliberado, que só entra em cena quando o chamamos. O modo rápido é ótimo para muita coisa, mas tem uma tendência a construir histórias coerentes com pouca informação e a se sentir seguro demais com elas. A sensação de certeza, lembra Kahneman, não é prova de que estamos certos.",
+    "No trabalho jurídico de um órgão público, essas ideias têm endereço concreto. Um parecer, uma minuta de contrato, uma resposta a um questionamento: cada um deles nasce de uma primeira leitura, e a primeira leitura quase sempre é feita pelo modo rápido. Reservar um momento para reler como quem procura o próprio erro, e não como quem busca confirmação, é uma forma de respeito com quem vai depender daquele texto. E quando um colega aponta uma falha, agradecer antes de explicar muda o clima de qualquer equipe.",
+    "Repensar também tem um lado sereno. Quem não precisa estar sempre certo carrega menos peso. Pode ouvir com mais atenção, perguntar sem medo de parecer ignorante e mudar de rota sem drama. A firmeza não está em nunca mudar de ideia, e sim em saber por que se mudou.",
+    "Talvez o melhor começo de dia seja este: escolher uma convicção pequena e tratá-la, por algumas horas, como uma hipótese. Não para abandonar o que você pensa, mas para segurá-lo com a mão aberta."
+  ],
+  "destaque": "A firmeza não está em nunca mudar de ideia, e sim em saber por que se mudou.",
+  "autores": [
+    {
+      "nome": "Adam Grant",
+      "campo": "Psicologia organizacional",
+      "ideia": "Pensar como um cientista, tratando as próprias opiniões como hipóteses, torna mais fácil aprender e rever posições."
+    },
+    {
+      "nome": "Richard Feynman",
+      "campo": "Física",
+      "ideia": "O primeiro cuidado de quem busca a verdade é não enganar a si mesmo, e a dúvida honesta é um sinal de rigor."
+    },
+    {
+      "nome": "Daniel Kahneman",
+      "campo": "Psicologia e economia comportamental",
+      "ideia": "O pensamento rápido cria certezas com pouca informação, e a sensação de estar certo não garante que estejamos."
+    }
+  ],
+  "pratica": [
+    "Antes de enviar o próximo parecer ou despacho, releia-o uma vez procurando o ponto mais fraco do seu próprio argumento.",
+    "Escolha uma opinião que você tem sobre um processo ou um colega e pergunte a si mesmo: o que me faria mudar de ideia?",
+    "Quando alguém apontar um erro seu hoje, agradeça primeiro e só depois explique o seu raciocínio.",
+    "Numa conversa, faça uma pergunta genuína a quem pensa diferente e escute a resposta até o fim, sem preparar a réplica."
+  ],
+  "pergunta": "Que certeza sua merece ser olhada de novo hoje, com curiosidade em vez de defesa?",
+  "leituras": [
+    {
+      "autor": "Adam Grant",
+      "obra": "Pense de novo"
+    },
+    {
+      "autor": "Richard Feynman",
+      "obra": "Deve ser brincadeira, Sr. Feynman!"
+    },
+    {
+      "autor": "Daniel Kahneman",
+      "obra": "Rápido e devagar"
+    }
+  ],
+  "imagem": "manha",
+  "gerado_em": "2026-12-22T08:15:00-03:00",
+  "audio": "audio/2026-12-22-manha.mp3",
+  "audio_duracao": "3:18"
+}
