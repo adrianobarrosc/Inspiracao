@@ -1,65 +1,61 @@
 {
-  "id": "2026-12-22-tarde",
-  "data": "2026-12-22",
-  "turno": "tarde",
-  "data_extenso": "Terça-feira, 22 de dezembro de 2026",
-  "tema": "Esperança",
-  "titulo": "A esperança como trabalho de mãos",
-  "linha_fina": "Esperança não é prever um ano melhor: é cuidar, todos os dias, do que está ao nosso alcance.",
+  "id": "2026-12-23-manha",
+  "data": "2026-12-23",
+  "turno": "manha",
+  "data_extenso": "Quarta-feira, 23 de dezembro de 2026",
+  "tema": "Presença",
+  "titulo": "Chegar inteiro aos dias que importam",
+  "linha_fina": "Às vésperas das festas, o melhor presente pode ser a atenção que a gente decide não entregar à tela.",
   "texto": [
-    "Nesta época do ano, a palavra esperança aparece em todo canto: nos cartões, nas mensagens de grupo, nos discursos de confraternização. De tanto ser repetida, ela corre o risco de virar enfeite, uma coisa bonita que se pendura em dezembro e se guarda em janeiro. Mas há um jeito mais firme de pensar nela, que não depende de otimismo nem de previsões favoráveis para o ano que vem.",
-    "bell hooks escreveu muito sobre comunidade e sobre o amor como prática, e não como sentimento que simplesmente acontece. Para ela, amar é uma soma de gestos escolhidos todos os dias: cuidar, ser honesto, assumir responsabilidade, reconhecer o outro. Quando falava de esperança, ia na mesma direção. Esperança não seria uma espera passiva de que as coisas melhorem, e sim a decisão de agir como se a mudança fosse possível, mesmo sem garantia. Ela vem menos de olhar o horizonte e mais de colocar as mãos no que está perto.",
-    "Leonardo Boff ajuda a dar chão a essa ideia. Ele descreve o cuidado como algo que está na base de tudo o que é humano: sem alguém que cuide, nada floresce, nem uma criança, nem uma planta, nem uma cidade. O cuidado é miúdo, repetido, quase invisível. E é justamente por isso que ele sustenta a esperança. Quem cuida de alguma coisa está, sem dizer, apostando que ela tem futuro.",
-    "Oliver Burkeman acrescenta uma camada que pode parecer pessimista, mas é libertadora. Ele lembra que o nosso tempo é curto e que nunca daremos conta de tudo o que gostaríamos. Muita gente perde a esperança exatamente aí, diante do tamanho dos problemas: a fila que não diminui, a cidade que precisa de tanto, a sensação de que o esforço de uma pessoa não muda nada. Burkeman sugere aceitar esse limite de frente. Não vamos resolver tudo, e não precisamos. Podemos escolher bem onde colocar a nossa parte e fazê-la com inteireza.",
-    "Para quem trabalha no serviço público, essa conversa tem endereço certo. Um parecer bem fundamentado que destrava uma obra de drenagem, uma resposta clara a um cidadão que esperava há meses, uma orientação paciente a um colega novo. Nada disso aparece nas manchetes, e quase nunca alguém agradece. Ainda assim, são essas peças pequenas que fazem uma cidade funcionar um pouco melhor. A esperança, ali, não é um sentimento de fim de ano. É a prática de fazer direito aquilo que está ao alcance, sabendo que outras pessoas estão fazendo o mesmo em outras mesas.",
-    "Talvez por isso a esperança cresça melhor em companhia. Sozinhos, diante do noticiário ou da tela do celular, tendemos a enxergar só o que falta. À mesa, numa conversa sem pressa, lembramos que há gente cuidando, consertando, recomeçando. O desânimo costuma ser solitário; a esperança quase sempre é partilhada.",
-    "Nestes últimos dias do ano, vale trocar a pergunta. Em vez de querer saber se o ano que vem será melhor, perguntar o que você pode cuidar nele, por pequeno que seja. A esperança não é uma previsão. É um jeito de pôr as mãos no mundo."
+    "Esta é uma semana curiosa. O calendário ainda marca expediente, os processos continuam chegando, mas a cabeça já anda meio longe, entre a lista de compras, a mesa que vai reunir a família e aquele cansaço acumulado do ano inteiro. É fácil chegar aos dias de festa do mesmo jeito que se chega a uma reunião atrasada: de corpo presente, com metade da atenção ainda presa em outro lugar. E quase sempre essa outra metade está no bolso, na tela que vibra.",
+    "Jonathan Haidt tem insistido que a vida mediada pelo celular não rouba só tempo; ela fragmenta a atenção e vai substituindo, aos poucos, o encontro de carne e osso por uma conversa em pedaços. Ele escreve sobretudo pensando em crianças e adolescentes, mas qualquer adulto se reconhece no retrato: o jantar em que todos olham para baixo, a conversa interrompida por uma notificação que não era urgente, a sensação de ter estado junto sem ter estado de verdade.",
+    "A psiquiatra Anna Lembke ajuda a entender por que é tão difícil largar o aparelho mesmo quando a gente quer. Ela descreve o cérebro como uma balança que busca equilíbrio: cada pequena recompensa rápida pesa de um lado, e o organismo compensa do outro com inquietação e vontade de mais. A saída que ela propõe é menos heroica do que parece. Um período de distância deliberada, curto e combinado, já permite que a balança volte ao meio e que coisas simples, como uma conversa lenta ou um café sem pressa, recuperem o gosto.",
+    "Rick Rubin, que passou a vida ajudando músicos a encontrar o próprio som, fala da atenção como uma prática de abertura. Para ele, perceber o mundo com calma, reparar no que normalmente passa batido, não é um talento de artistas, e sim um hábito que qualquer pessoa pode cultivar. A qualidade do que criamos, e eu diria também a qualidade dos nossos encontros, depende da qualidade do que conseguimos notar.",
+    "Juntas, essas ideias sugerem um pequeno gesto para os próximos dias. Não é preciso uma grande ruptura com a tecnologia, nem um discurso sobre ela à mesa. Basta escolher, de vez em quando, um dia inteiro sem internet, e os dias de festa são uma ocasião natural para isso. Avisar antes quem precisa saber, deixar o celular numa gaveta e descobrir o que aparece no lugar: o tempo esticado de uma tarde, uma história de família que só sai quando ninguém está com pressa, o silêncio bom depois do almoço.",
+    "No trabalho, a lógica é a mesma, em escala menor. Antes de sair para o recesso, vale fechar as pendências com cuidado e deixar recados claros, justamente para que a cabeça não precise ficar de plantão. Quem cuida do serviço público sabe que as demandas nunca acabam; por isso mesmo, desligar de verdade por alguns dias é uma forma de voltar melhor para elas.",
+    "A presença não se compra nem se embrulha. Ela se oferece, um pouco por vez, a quem está do nosso lado."
   ],
-  "destaque": "A esperança não é uma previsão. É um jeito de pôr as mãos no mundo.",
+  "destaque": "A presença não se compra nem se embrulha. Ela se oferece, um pouco por vez, a quem está do nosso lado.",
   "autores": [
     {
-      "nome": "bell hooks",
-      "campo": "Educação e crítica cultural",
-      "ideia": "Amor e esperança são práticas escolhidas no dia a dia, feitas de gestos concretos, e não sentimentos que apenas esperamos sentir."
+      "nome": "Jonathan Haidt",
+      "campo": "Psicologia social",
+      "ideia": "A vida mediada pelo celular fragmenta a atenção e substitui aos poucos o encontro presencial por uma convivência em pedaços."
     },
     {
-      "nome": "Leonardo Boff",
-      "campo": "Filosofia e ética",
-      "ideia": "O cuidado está na base de tudo o que é humano, e quem cuida de algo aposta, sem dizer, no futuro daquilo."
+      "nome": "Anna Lembke",
+      "campo": "Psiquiatria",
+      "ideia": "Um período curto e deliberado longe dos estímulos rápidos ajuda o cérebro a reequilibrar prazer e desconforto e a voltar a apreciar o simples."
     },
     {
-      "nome": "Oliver Burkeman",
-      "campo": "Jornalismo e comportamento",
-      "ideia": "Aceitar que nunca daremos conta de tudo nos liberta para escolher bem onde colocar a nossa parte."
+      "nome": "Rick Rubin",
+      "campo": "Criatividade",
+      "ideia": "Perceber o mundo com calma é um hábito que qualquer pessoa pode cultivar, e a qualidade do que fazemos depende do que conseguimos notar."
     }
   ],
   "pratica": [
-    "Escolha uma tarefa pequena que depende só de você, como uma resposta atrasada ou um despacho simples, e conclua-a com capricho ainda hoje.",
-    "Mande uma mensagem curta a um colega agradecendo algo concreto que ele fez neste ano e que talvez ninguém tenha notado.",
-    "Faça a refeição desta noite sem celular na mesa e conte a quem estiver com você uma coisa boa que viu acontecer neste ano.",
-    "Anote uma coisa, uma pessoa ou um lugar de que você quer cuidar melhor no próximo ano."
+    "Escolha um dos dias de festa para passar inteiro sem internet e avise antes as pessoas que talvez precisem falar com você.",
+    "Hoje, antes de encerrar o expediente, deixe anotado para cada pendência importante em que pé ela está e quem pode responder por ela.",
+    "Na próxima conversa com alguém da família ou do trabalho, guarde o celular fora da vista até a conversa terminar.",
+    "Repare hoje em três detalhes do caminho ou do ambiente que normalmente passariam despercebidos."
   ],
-  "pergunta": "O que, por pequeno que seja, você quer cuidar no ano que vem?",
+  "pergunta": "Com quem você quer estar inteiro nestes dias, e o que precisa deixar de lado para conseguir?",
   "leituras": [
     {
-      "autor": "bell hooks",
-      "obra": "Tudo sobre o amor: novas perspectivas"
+      "autor": "Jonathan Haidt",
+      "obra": "A geração ansiosa"
     },
     {
-      "autor": "bell hooks",
-      "obra": "Ensinando comunidade: uma pedagogia da esperança"
+      "autor": "Anna Lembke",
+      "obra": "Nação dopamina"
     },
     {
-      "autor": "Leonardo Boff",
-      "obra": "Saber cuidar: ética do humano, compaixão pela terra"
-    },
-    {
-      "autor": "Oliver Burkeman",
-      "obra": "Quatro mil semanas: gestão do tempo para mortais"
+      "autor": "Rick Rubin",
+      "obra": "O ato criativo"
     }
   ],
-  "imagem": "tarde",
-  "gerado_em": "2026-12-22T14:10:00-03:00",
-  "audio": "audio/2026-12-22-tarde.mp3",
-  "audio_duracao": "3:04"
+  "imagem": "manha",
+  "gerado_em": "2026-12-23T08:20:00-03:00",
+  "audio": "audio/2026-12-23-manha.mp3",
+  "audio_duracao": "3:07"
 }
