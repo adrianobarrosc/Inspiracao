@@ -1,61 +1,61 @@
 {
-  "id": "2026-12-23-manha",
+  "id": "2026-12-23-tarde",
   "data": "2026-12-23",
-  "turno": "manha",
+  "turno": "tarde",
   "data_extenso": "Quarta-feira, 23 de dezembro de 2026",
-  "tema": "Presença",
-  "titulo": "Chegar inteiro aos dias que importam",
-  "linha_fina": "Às vésperas das festas, o melhor presente pode ser a atenção que a gente decide não entregar à tela.",
+  "tema": "Generosidade",
+  "titulo": "A generosidade que cabe num dia comum",
+  "linha_fina": "Nem sempre generosidade é presente embrulhado: às vezes é tempo, atenção e a disposição de pensar bem do outro.",
   "texto": [
-    "Esta é uma semana curiosa. O calendário ainda marca expediente, os processos continuam chegando, mas a cabeça já anda meio longe, entre a lista de compras, a mesa que vai reunir a família e aquele cansaço acumulado do ano inteiro. É fácil chegar aos dias de festa do mesmo jeito que se chega a uma reunião atrasada: de corpo presente, com metade da atenção ainda presa em outro lugar. E quase sempre essa outra metade está no bolso, na tela que vibra.",
-    "Jonathan Haidt tem insistido que a vida mediada pelo celular não rouba só tempo; ela fragmenta a atenção e vai substituindo, aos poucos, o encontro de carne e osso por uma conversa em pedaços. Ele escreve sobretudo pensando em crianças e adolescentes, mas qualquer adulto se reconhece no retrato: o jantar em que todos olham para baixo, a conversa interrompida por uma notificação que não era urgente, a sensação de ter estado junto sem ter estado de verdade.",
-    "A psiquiatra Anna Lembke ajuda a entender por que é tão difícil largar o aparelho mesmo quando a gente quer. Ela descreve o cérebro como uma balança que busca equilíbrio: cada pequena recompensa rápida pesa de um lado, e o organismo compensa do outro com inquietação e vontade de mais. A saída que ela propõe é menos heroica do que parece. Um período de distância deliberada, curto e combinado, já permite que a balança volte ao meio e que coisas simples, como uma conversa lenta ou um café sem pressa, recuperem o gosto.",
-    "Rick Rubin, que passou a vida ajudando músicos a encontrar o próprio som, fala da atenção como uma prática de abertura. Para ele, perceber o mundo com calma, reparar no que normalmente passa batido, não é um talento de artistas, e sim um hábito que qualquer pessoa pode cultivar. A qualidade do que criamos, e eu diria também a qualidade dos nossos encontros, depende da qualidade do que conseguimos notar.",
-    "Juntas, essas ideias sugerem um pequeno gesto para os próximos dias. Não é preciso uma grande ruptura com a tecnologia, nem um discurso sobre ela à mesa. Basta escolher, de vez em quando, um dia inteiro sem internet, e os dias de festa são uma ocasião natural para isso. Avisar antes quem precisa saber, deixar o celular numa gaveta e descobrir o que aparece no lugar: o tempo esticado de uma tarde, uma história de família que só sai quando ninguém está com pressa, o silêncio bom depois do almoço.",
-    "No trabalho, a lógica é a mesma, em escala menor. Antes de sair para o recesso, vale fechar as pendências com cuidado e deixar recados claros, justamente para que a cabeça não precise ficar de plantão. Quem cuida do serviço público sabe que as demandas nunca acabam; por isso mesmo, desligar de verdade por alguns dias é uma forma de voltar melhor para elas.",
-    "A presença não se compra nem se embrulha. Ela se oferece, um pouco por vez, a quem está do nosso lado."
+    "Dezembro tem um jeito próprio de falar de generosidade. Há campanhas, amigos secretos, listas de presentes e aquela pressa de última hora nas lojas. Tudo isso tem o seu lugar. Mas, nesta tarde de véspera de véspera, vale olhar para uma generosidade menos vistosa, a que acontece num dia de trabalho comum, sem papel de presente e quase sempre sem plateia.",
+    "O historiador Rutger Bregman passou anos reunindo argumentos para uma ideia que soa quase ingênua: a de que a maioria das pessoas, na maior parte do tempo, tende a ser decente. Ele mostra como histórias famosas sobre o egoísmo humano foram, muitas vezes, contadas pela metade, e como o pessimismo costuma virar profecia que se cumpre sozinha. Quando esperamos o pior de alguém, tratamos essa pessoa com desconfiança, e ela acaba respondendo do mesmo jeito. Quando partimos da boa-fé, abrimos espaço para o contrário.",
+    "Simon Sinek leva essa conversa para dentro das organizações. Ele observa que as equipes funcionam melhor quando as pessoas se sentem protegidas por quem está ao lado, num círculo de segurança em que ninguém precisa gastar energia se defendendo dos colegas. E esse círculo não nasce de regulamento. Nasce de gestos repetidos: alguém que cede o próprio tempo para explicar um procedimento, que assume um pedaço do problema, que divide o mérito em vez de guardá-lo.",
+    "Brené Brown acrescenta um lado que costuma ficar escondido. Muita gente se orgulha de ajudar, mas sente vergonha de pedir ajuda. Ela descreve como essa assimetria acaba envenenando a própria generosidade: quem nunca aceita receber passa a dar com um certo ar de superioridade, como se ajudar fosse prova de força e precisar fosse sinal de fraqueza. Ser generoso, nesse sentido, inclui também deixar que os outros sejam generosos com a gente.",
+    "No serviço público, essas ideias ganham contornos bem concretos. Generosidade pode ser responder com clareza a um servidor de outra secretaria que não entende o trâmite, em vez de devolver o processo com uma linha seca. Pode ser ler o pedido de um colega imaginando a melhor intenção possível por trás dele. Pode ser repassar um modelo de parecer que deu trabalho para construir, para que outra pessoa não precise começar do zero. Pode ser, ainda, admitir que um caso está difícil e pedir uma segunda leitura.",
+    "Nada disso aparece em relatório de produtividade, e é justamente por isso que importa. A confiança de uma equipe é feita desses pequenos depósitos que ninguém contabiliza, mas que todos sentem quando faltam. E há um efeito curioso: quem pratica esse tipo de generosidade costuma terminar o dia menos cansado, não mais. Trabalhar entre pessoas que se ajudam pesa menos do que trabalhar entre pessoas que se vigiam.",
+    "Antes de o ano fechar, talvez o melhor presente seja este: oferecer o que temos de mais escasso, que é tempo e boa vontade, e aceitar de volta o que vier."
   ],
-  "destaque": "A presença não se compra nem se embrulha. Ela se oferece, um pouco por vez, a quem está do nosso lado.",
+  "destaque": "Trabalhar entre pessoas que se ajudam pesa menos do que trabalhar entre pessoas que se vigiam.",
   "autores": [
     {
-      "nome": "Jonathan Haidt",
-      "campo": "Psicologia social",
-      "ideia": "A vida mediada pelo celular fragmenta a atenção e substitui aos poucos o encontro presencial por uma convivência em pedaços."
+      "nome": "Rutger Bregman",
+      "campo": "História",
+      "ideia": "A maioria das pessoas tende a ser decente, e esperar o pior dos outros costuma provocar justamente o pior."
     },
     {
-      "nome": "Anna Lembke",
-      "campo": "Psiquiatria",
-      "ideia": "Um período curto e deliberado longe dos estímulos rápidos ajuda o cérebro a reequilibrar prazer e desconforto e a voltar a apreciar o simples."
+      "nome": "Simon Sinek",
+      "campo": "Liderança",
+      "ideia": "Equipes prosperam quando as pessoas se sentem protegidas umas pelas outras, num círculo de segurança feito de gestos repetidos."
     },
     {
-      "nome": "Rick Rubin",
-      "campo": "Criatividade",
-      "ideia": "Perceber o mundo com calma é um hábito que qualquer pessoa pode cultivar, e a qualidade do que fazemos depende do que conseguimos notar."
+      "nome": "Brené Brown",
+      "campo": "Pesquisa social",
+      "ideia": "Quem só sabe dar e tem vergonha de receber transforma a ajuda em julgamento; generosidade inclui aceitar ajuda."
     }
   ],
   "pratica": [
-    "Escolha um dos dias de festa para passar inteiro sem internet e avise antes as pessoas que talvez precisem falar com você.",
-    "Hoje, antes de encerrar o expediente, deixe anotado para cada pendência importante em que pé ela está e quem pode responder por ela.",
-    "Na próxima conversa com alguém da família ou do trabalho, guarde o celular fora da vista até a conversa terminar.",
-    "Repare hoje em três detalhes do caminho ou do ambiente que normalmente passariam despercebidos."
+    "Escolha um colega de outra área que costuma ter dúvidas sobre os trâmites e explique um deles com calma, por escrito ou numa conversa rápida.",
+    "Compartilhe hoje um modelo, uma planilha ou uma anotação útil que você construiu e que pode poupar trabalho a alguém.",
+    "Peça ajuda ou uma segunda opinião em algum caso que está difícil, sem pedir desculpas por isso.",
+    "Diante de um pedido ou e-mail que pareça mal-educado, releia imaginando a melhor intenção possível antes de responder."
   ],
-  "pergunta": "Com quem você quer estar inteiro nestes dias, e o que precisa deixar de lado para conseguir?",
+  "pergunta": "Que ajuda você poderia oferecer hoje sem esperar nada em troca, e que ajuda você anda precisando aceitar?",
   "leituras": [
     {
-      "autor": "Jonathan Haidt",
-      "obra": "A geração ansiosa"
+      "autor": "Rutger Bregman",
+      "obra": "Humanidade: uma história otimista do homem"
     },
     {
-      "autor": "Anna Lembke",
-      "obra": "Nação dopamina"
+      "autor": "Simon Sinek",
+      "obra": "Líderes se servem por último"
     },
     {
-      "autor": "Rick Rubin",
-      "obra": "O ato criativo"
+      "autor": "Brené Brown",
+      "obra": "A coragem de ser imperfeito"
     }
   ],
-  "imagem": "manha",
-  "gerado_em": "2026-12-23T08:20:00-03:00",
-  "audio": "audio/2026-12-23-manha.mp3",
-  "audio_duracao": "3:07"
+  "imagem": "tarde",
+  "gerado_em": "2026-12-23T14:20:00-03:00",
+  "audio": "audio/2026-12-23-tarde.mp3",
+  "audio_duracao": "3:11"
 }

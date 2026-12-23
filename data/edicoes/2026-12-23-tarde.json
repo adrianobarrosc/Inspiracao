@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-23-tarde",
+  "data": "2026-12-23",
+  "turno": "tarde",
+  "data_extenso": "Quarta-feira, 23 de dezembro de 2026",
+  "tema": "Generosidade",
+  "titulo": "A generosidade que cabe num dia comum",
+  "linha_fina": "Nem sempre generosidade é presente embrulhado: às vezes é tempo, atenção e a disposição de pensar bem do outro.",
+  "texto": [
+    "Dezembro tem um jeito próprio de falar de generosidade. Há campanhas, amigos secretos, listas de presentes e aquela pressa de última hora nas lojas. Tudo isso tem o seu lugar. Mas, nesta tarde de véspera de véspera, vale olhar para uma generosidade menos vistosa, a que acontece num dia de trabalho comum, sem papel de presente e quase sempre sem plateia.",
+    "O historiador Rutger Bregman passou anos reunindo argumentos para uma ideia que soa quase ingênua: a de que a maioria das pessoas, na maior parte do tempo, tende a ser decente. Ele mostra como histórias famosas sobre o egoísmo humano foram, muitas vezes, contadas pela metade, e como o pessimismo costuma virar profecia que se cumpre sozinha. Quando esperamos o pior de alguém, tratamos essa pessoa com desconfiança, e ela acaba respondendo do mesmo jeito. Quando partimos da boa-fé, abrimos espaço para o contrário.",
+    "Simon Sinek leva essa conversa para dentro das organizações. Ele observa que as equipes funcionam melhor quando as pessoas se sentem protegidas por quem está ao lado, num círculo de segurança em que ninguém precisa gastar energia se defendendo dos colegas. E esse círculo não nasce de regulamento. Nasce de gestos repetidos: alguém que cede o próprio tempo para explicar um procedimento, que assume um pedaço do problema, que divide o mérito em vez de guardá-lo.",
+    "Brené Brown acrescenta um lado que costuma ficar escondido. Muita gente se orgulha de ajudar, mas sente vergonha de pedir ajuda. Ela descreve como essa assimetria acaba envenenando a própria generosidade: quem nunca aceita receber passa a dar com um certo ar de superioridade, como se ajudar fosse prova de força e precisar fosse sinal de fraqueza. Ser generoso, nesse sentido, inclui também deixar que os outros sejam generosos com a gente.",
+    "No serviço público, essas ideias ganham contornos bem concretos. Generosidade pode ser responder com clareza a um servidor de outra secretaria que não entende o trâmite, em vez de devolver o processo com uma linha seca. Pode ser ler o pedido de um colega imaginando a melhor intenção possível por trás dele. Pode ser repassar um modelo de parecer que deu trabalho para construir, para que outra pessoa não precise começar do zero. Pode ser, ainda, admitir que um caso está difícil e pedir uma segunda leitura.",
+    "Nada disso aparece em relatório de produtividade, e é justamente por isso que importa. A confiança de uma equipe é feita desses pequenos depósitos que ninguém contabiliza, mas que todos sentem quando faltam. E há um efeito curioso: quem pratica esse tipo de generosidade costuma terminar o dia menos cansado, não mais. Trabalhar entre pessoas que se ajudam pesa menos do que trabalhar entre pessoas que se vigiam.",
+    "Antes de o ano fechar, talvez o melhor presente seja este: oferecer o que temos de mais escasso, que é tempo e boa vontade, e aceitar de volta o que vier."
+  ],
+  "destaque": "Trabalhar entre pessoas que se ajudam pesa menos do que trabalhar entre pessoas que se vigiam.",
+  "autores": [
+    {
+      "nome": "Rutger Bregman",
+      "campo": "História",
+      "ideia": "A maioria das pessoas tende a ser decente, e esperar o pior dos outros costuma provocar justamente o pior."
+    },
+    {
+      "nome": "Simon Sinek",
+      "campo": "Liderança",
+      "ideia": "Equipes prosperam quando as pessoas se sentem protegidas umas pelas outras, num círculo de segurança feito de gestos repetidos."
+    },
+    {
+      "nome": "Brené Brown",
+      "campo": "Pesquisa social",
+      "ideia": "Quem só sabe dar e tem vergonha de receber transforma a ajuda em julgamento; generosidade inclui aceitar ajuda."
+    }
+  ],
+  "pratica": [
+    "Escolha um colega de outra área que costuma ter dúvidas sobre os trâmites e explique um deles com calma, por escrito ou numa conversa rápida.",
+    "Compartilhe hoje um modelo, uma planilha ou uma anotação útil que você construiu e que pode poupar trabalho a alguém.",
+    "Peça ajuda ou uma segunda opinião em algum caso que está difícil, sem pedir desculpas por isso.",
+    "Diante de um pedido ou e-mail que pareça mal-educado, releia imaginando a melhor intenção possível antes de responder."
+  ],
+  "pergunta": "Que ajuda você poderia oferecer hoje sem esperar nada em troca, e que ajuda você anda precisando aceitar?",
+  "leituras": [
+    {
+      "autor": "Rutger Bregman",
+      "obra": "Humanidade: uma história otimista do homem"
+    },
+    {
+      "autor": "Simon Sinek",
+      "obra": "Líderes se servem por último"
+    },
+    {
+      "autor": "Brené Brown",
+      "obra": "A coragem de ser imperfeito"
+    }
+  ],
+  "imagem": "tarde",
+  "gerado_em": "2026-12-23T14:20:00-03:00",
+  "audio": "audio/2026-12-23-tarde.mp3",
+  "audio_duracao": "3:11"
+}

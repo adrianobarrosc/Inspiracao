@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-23-tarde",
+    "data": "2026-12-23",
+    "turno": "tarde",
+    "tema": "Generosidade",
+    "titulo": "A generosidade que cabe num dia comum",
+    "autores": [
+      "Rutger Bregman",
+      "Simon Sinek",
+      "Brené Brown"
+    ]
+  },
+  {
     "id": "2026-12-23-manha",
     "data": "2026-12-23",
     "turno": "manha",
