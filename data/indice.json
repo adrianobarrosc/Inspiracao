@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-24-tarde",
+    "data": "2026-12-24",
+    "turno": "tarde",
+    "tema": "Saudade",
+    "titulo": "A saudade também tem lugar à mesa",
+    "autores": [
+      "Susan Cain",
+      "Ethan Kross",
+      "Daniel Kahneman"
+    ]
+  },
+  {
     "id": "2026-12-24-manha",
     "data": "2026-12-24",
     "turno": "manha",

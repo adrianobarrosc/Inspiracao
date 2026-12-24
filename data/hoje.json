@@ -1,56 +1,61 @@
 {
-  "id": "2026-12-24-manha",
+  "id": "2026-12-24-tarde",
   "data": "2026-12-24",
-  "turno": "manha",
+  "turno": "tarde",
   "data_extenso": "Quinta-feira, 24 de dezembro de 2026",
-  "tema": "Expectativas",
-  "titulo": "A festa possível, não a perfeita",
-  "linha_fina": "Na véspera de Natal, soltar a cena ideal pode ser o jeito mais simples de aproveitar a cena real.",
+  "tema": "Saudade",
+  "titulo": "A saudade também tem lugar à mesa",
+  "linha_fina": "Numa noite de festa, a falta de alguém não precisa ser escondida: ela pode ser uma forma de lembrar o que nos une.",
   "texto": [
-    "Há uma cena que muita gente carrega na cabeça sem perceber: a mesa posta, todo mundo chegando na hora, a conversa leve, ninguém cansado, nenhum assunto atravessado. É a festa ideal, montada a partir de filmes, de lembranças da infância e de fotos alheias. Hoje, véspera de Natal, essa cena costuma pesar um pouco mais. E, para quem ainda tem pendências no trabalho, o dia chega dividido entre o que falta resolver e o que falta preparar.",
-    "Mark Manson tem uma observação que parece pessimista, mas é libertadora. Para ele, a busca insistente por uma experiência perfeita acaba produzindo justamente a sensação contrária: quanto mais queremos que tudo dê certo, mais notamos cada coisa que deu errado. A régua alta demais não melhora o dia; só aumenta a distância entre o que acontece e o que achávamos que deveria acontecer. A proposta dele é escolher com cuidado as poucas coisas com que vale a pena se importar e soltar o resto.",
-    "A psicanalista Ana Suy, ao escrever sobre o amor e os encontros, lembra que o outro nunca corresponde inteiramente à imagem que fazemos dele. Sempre falta alguma coisa, e é nessa falta que a relação acontece de verdade. O parente que repete a mesma história, o colega que responde seco, a gente mesmo, mais cansado do que gostaria: nada disso é defeito da festa. É a própria matéria de que os encontros são feitos. Esperar pessoas sem arestas é uma forma discreta de não encontrar ninguém.",
-    "Frei Betto escreve há décadas sobre o contraste entre ter e conviver. Em vários textos, ele critica a ideia de que a alegria pode ser comprada e lembra que a partilha simples, a mesa dividida e a atenção ao outro valem mais do que qualquer embrulho. Não é um elogio à pobreza nem um sermão contra os presentes. É um convite a reparar no que de fato sustenta uma comunidade: a disposição de estar junto, mesmo quando as coisas não saem como o planejado.",
-    "Juntas, essas ideias sugerem uma intenção possível para esta manhã: trocar a festa ideal pela festa real. Isso vale também para o trabalho. Talvez não dê para fechar todos os processos antes do recesso, e tudo bem. Vale mais deixar duas ou três coisas importantes bem encaminhadas, com uma anotação clara para quem for pegar o caso, do que correr atrás de uma caixa de entrada vazia que não vai existir. Expectativa ajustada não é desânimo; é uma forma de respeito pelo tempo que se tem.",
-    "No fim do dia, ninguém vai lembrar se a toalha estava passada ou se a resposta àquele ofício saiu hoje ou na segunda. As pessoas lembram de como se sentiram ao lado umas das outras. Uma véspera mais leve começa quando decidimos, logo cedo, que não precisamos acertar tudo para que o dia valha a pena."
+    "Há um momento, nas noites de festa, em que alguém olha para uma cadeira e pensa em quem já sentou ali. Pode ser um avô, uma amiga que mudou de cidade, um colega que se aposentou, ou simplesmente uma versão mais leve de nós mesmos, de outros anos. A saudade chega sem pedir licença, muitas vezes no meio da alegria, e a gente costuma tratá-la como uma intrusa que estraga a noite.",
+    "Susan Cain propõe olhar de outro jeito. Ela descreve aquilo que chama de agridoce: a mistura de alegria e tristeza que sentimos quando percebemos que as coisas boas passam. Para ela, esse sentimento não é defeito de quem não sabe ser feliz. É uma das fontes mais antigas de ligação entre as pessoas, porque quem sente falta sabe o valor do que teve, e esse saber nos aproxima de quem também perdeu, também espera, também ama alguém que não está.",
+    "Isso não quer dizer que a saudade deva tomar conta da noite. Ethan Kross estuda a conversa interna que levamos na cabeça e mostra como ela pode girar em círculos, repetindo a mesma ferida. Uma das ferramentas que ele descreve é tomar distância: falar consigo mesmo pelo próprio nome, como falaria com um amigo, ou se perguntar como vai enxergar este momento daqui a alguns anos. A falta continua lá, mas deixa de ser um redemoinho e vira algo que se pode olhar com carinho.",
+    "Daniel Kahneman ajuda a entender por que certas noites ficam marcadas. Ele separa o eu que vive a experiência do eu que se lembra dela, e observa que a memória não guarda tudo por igual: ela se apega aos momentos mais intensos e ao modo como as coisas terminam. Uma ceia inteira pode ser lembrada por um brinde, uma conversa sincera, um abraço na despedida. Isso tira um peso dos ombros. Não é preciso que tudo saia perfeito; basta cuidar de alguns instantes que valham a pena.",
+    "Juntas, essas ideias sugerem um gesto simples para esta noite: dar à saudade um lugar, em vez de fingir que ela não existe. Contar uma história de quem faz falta, preparar a receita que essa pessoa fazia, dizer o nome dela em voz alta num brinde. Quem está à mesa costuma agradecer, porque quase sempre carrega uma falta parecida e não sabia se podia falar dela.",
+    "Para quem passou o ano entre processos, prazos e despachos, esta tarde também é uma pequena despedida. Fecha-se uma porta de expediente, e há colegas, conquistas e até frustrações que vão ficar no ano que termina. Vale olhar para tudo isso sem pressa e sem tribunal, reconhecendo o que foi bom e o que pesou.",
+    "A saudade é o eco do que foi importante. Quando a gente a deixa sentar à mesa, ela costuma trazer junto a gratidão."
   ],
-  "destaque": "Esperar pessoas sem arestas é uma forma discreta de não encontrar ninguém.",
+  "destaque": "A saudade é o eco do que foi importante; quando a deixamos sentar à mesa, ela traz junto a gratidão.",
   "autores": [
     {
-      "nome": "Mark Manson",
+      "nome": "Susan Cain",
       "campo": "Comportamento",
-      "ideia": "Perseguir uma experiência perfeita aumenta a atenção ao que falha; escolher poucas coisas com que se importar alivia o resto."
+      "ideia": "A mistura de alegria e tristeza diante do que passa não é fraqueza, e sim uma ponte que nos liga a outras pessoas."
     },
     {
-      "nome": "Ana Suy",
-      "campo": "Psicanálise",
-      "ideia": "O outro nunca corresponde inteiramente à imagem que fazemos dele, e é nessa falta que os encontros acontecem."
+      "nome": "Ethan Kross",
+      "campo": "Psicologia",
+      "ideia": "Tomar distância da própria conversa interna, falando consigo pelo nome ou olhando de um ponto futuro, acalma pensamentos que giram em círculo."
     },
     {
-      "nome": "Frei Betto",
-      "campo": "Ética e convivência",
-      "ideia": "A alegria não se compra: a partilha simples e a disposição de estar junto sustentam uma comunidade mais do que qualquer presente."
+      "nome": "Daniel Kahneman",
+      "campo": "Psicologia e economia",
+      "ideia": "A memória de uma experiência se apoia nos momentos mais intensos e no final, mais do que na soma de tudo o que aconteceu."
     }
   ],
   "pratica": [
-    "Escolha agora as duas ou três coisas do trabalho que realmente precisam ficar encaminhadas antes do recesso e deixe o resto para depois, com uma anotação de onde parou.",
-    "Para cada processo que vai esperar, escreva uma linha clara sobre o próximo passo, pensando em quem for retomá-lo.",
-    "Pense em uma expectativa que você tem para a noite de hoje e pergunte a si mesmo se ela é sua ou de uma cena ideal que você nem escolheu.",
-    "Quando alguém ou alguma coisa sair do roteiro hoje, respire uma vez antes de reagir e procure o que ainda está bom naquele momento."
+    "Na ceia desta noite, deixe o celular longe da mesa durante a refeição inteira e repare nas conversas que surgem no lugar dele.",
+    "Conte a alguém uma história curta sobre uma pessoa que faz falta, ou proponha um brinde dizendo o nome dela.",
+    "Se a saudade apertar, fale consigo mesmo pelo seu nome, com a gentileza que usaria com um amigo, e pergunte como vai lembrar desta noite daqui a alguns anos.",
+    "Antes de dormir, escolha um momento da noite que você quer guardar e anote-o em uma linha."
   ],
-  "pergunta": "Que parte da festa ideal você pode soltar hoje para conseguir estar de verdade na festa real?",
+  "pergunta": "De quem você sente falta nesta noite, e o que dessa pessoa continua vivo no seu jeito de estar com os outros?",
   "leituras": [
     {
-      "autor": "Mark Manson",
-      "obra": "A sutil arte de ligar o f*da-se"
+      "autor": "Susan Cain",
+      "obra": "O poder dos quietos"
     },
     {
-      "autor": "Ana Suy",
-      "obra": "A gente mira no amor e acerta na solidão"
+      "autor": "Ethan Kross",
+      "obra": "A voz na sua cabeça"
+    },
+    {
+      "autor": "Daniel Kahneman",
+      "obra": "Rápido e devagar"
     }
   ],
-  "imagem": "manha",
-  "gerado_em": "2026-12-24T08:20:00-03:00",
-  "audio": "audio/2026-12-24-manha.mp3",
-  "audio_duracao": "3:23"
+  "imagem": "tarde",
+  "gerado_em": "2026-12-24T14:20:00-03:00",
+  "audio": "audio/2026-12-24-tarde.mp3",
+  "audio_duracao": "3:40"
 }

@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-24-tarde",
+  "data": "2026-12-24",
+  "turno": "tarde",
+  "data_extenso": "Quinta-feira, 24 de dezembro de 2026",
+  "tema": "Saudade",
+  "titulo": "A saudade também tem lugar à mesa",
+  "linha_fina": "Numa noite de festa, a falta de alguém não precisa ser escondida: ela pode ser uma forma de lembrar o que nos une.",
+  "texto": [
+    "Há um momento, nas noites de festa, em que alguém olha para uma cadeira e pensa em quem já sentou ali. Pode ser um avô, uma amiga que mudou de cidade, um colega que se aposentou, ou simplesmente uma versão mais leve de nós mesmos, de outros anos. A saudade chega sem pedir licença, muitas vezes no meio da alegria, e a gente costuma tratá-la como uma intrusa que estraga a noite.",
+    "Susan Cain propõe olhar de outro jeito. Ela descreve aquilo que chama de agridoce: a mistura de alegria e tristeza que sentimos quando percebemos que as coisas boas passam. Para ela, esse sentimento não é defeito de quem não sabe ser feliz. É uma das fontes mais antigas de ligação entre as pessoas, porque quem sente falta sabe o valor do que teve, e esse saber nos aproxima de quem também perdeu, também espera, também ama alguém que não está.",
+    "Isso não quer dizer que a saudade deva tomar conta da noite. Ethan Kross estuda a conversa interna que levamos na cabeça e mostra como ela pode girar em círculos, repetindo a mesma ferida. Uma das ferramentas que ele descreve é tomar distância: falar consigo mesmo pelo próprio nome, como falaria com um amigo, ou se perguntar como vai enxergar este momento daqui a alguns anos. A falta continua lá, mas deixa de ser um redemoinho e vira algo que se pode olhar com carinho.",
+    "Daniel Kahneman ajuda a entender por que certas noites ficam marcadas. Ele separa o eu que vive a experiência do eu que se lembra dela, e observa que a memória não guarda tudo por igual: ela se apega aos momentos mais intensos e ao modo como as coisas terminam. Uma ceia inteira pode ser lembrada por um brinde, uma conversa sincera, um abraço na despedida. Isso tira um peso dos ombros. Não é preciso que tudo saia perfeito; basta cuidar de alguns instantes que valham a pena.",
+    "Juntas, essas ideias sugerem um gesto simples para esta noite: dar à saudade um lugar, em vez de fingir que ela não existe. Contar uma história de quem faz falta, preparar a receita que essa pessoa fazia, dizer o nome dela em voz alta num brinde. Quem está à mesa costuma agradecer, porque quase sempre carrega uma falta parecida e não sabia se podia falar dela.",
+    "Para quem passou o ano entre processos, prazos e despachos, esta tarde também é uma pequena despedida. Fecha-se uma porta de expediente, e há colegas, conquistas e até frustrações que vão ficar no ano que termina. Vale olhar para tudo isso sem pressa e sem tribunal, reconhecendo o que foi bom e o que pesou.",
+    "A saudade é o eco do que foi importante. Quando a gente a deixa sentar à mesa, ela costuma trazer junto a gratidão."
+  ],
+  "destaque": "A saudade é o eco do que foi importante; quando a deixamos sentar à mesa, ela traz junto a gratidão.",
+  "autores": [
+    {
+      "nome": "Susan Cain",
+      "campo": "Comportamento",
+      "ideia": "A mistura de alegria e tristeza diante do que passa não é fraqueza, e sim uma ponte que nos liga a outras pessoas."
+    },
+    {
+      "nome": "Ethan Kross",
+      "campo": "Psicologia",
+      "ideia": "Tomar distância da própria conversa interna, falando consigo pelo nome ou olhando de um ponto futuro, acalma pensamentos que giram em círculo."
+    },
+    {
+      "nome": "Daniel Kahneman",
+      "campo": "Psicologia e economia",
+      "ideia": "A memória de uma experiência se apoia nos momentos mais intensos e no final, mais do que na soma de tudo o que aconteceu."
+    }
+  ],
+  "pratica": [
+    "Na ceia desta noite, deixe o celular longe da mesa durante a refeição inteira e repare nas conversas que surgem no lugar dele.",
+    "Conte a alguém uma história curta sobre uma pessoa que faz falta, ou proponha um brinde dizendo o nome dela.",
+    "Se a saudade apertar, fale consigo mesmo pelo seu nome, com a gentileza que usaria com um amigo, e pergunte como vai lembrar desta noite daqui a alguns anos.",
+    "Antes de dormir, escolha um momento da noite que você quer guardar e anote-o em uma linha."
+  ],
+  "pergunta": "De quem você sente falta nesta noite, e o que dessa pessoa continua vivo no seu jeito de estar com os outros?",
+  "leituras": [
+    {
+      "autor": "Susan Cain",
+      "obra": "O poder dos quietos"
+    },
+    {
+      "autor": "Ethan Kross",
+      "obra": "A voz na sua cabeça"
+    },
+    {
+      "autor": "Daniel Kahneman",
+      "obra": "Rápido e devagar"
+    }
+  ],
+  "imagem": "tarde",
+  "gerado_em": "2026-12-24T14:20:00-03:00",
+  "audio": "audio/2026-12-24-tarde.mp3",
+  "audio_duracao": "3:40"
+}
