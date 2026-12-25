@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-25-manha",
+  "data": "2026-12-25",
+  "turno": "manha",
+  "data_extenso": "Sexta-feira, 25 de dezembro de 2026",
+  "tema": "Rituais",
+  "titulo": "Os rituais que dão forma ao tempo",
+  "linha_fina": "Pequenos gestos repetidos com atenção transformam dias soltos em um lugar onde dá para morar.",
+  "texto": [
+    "A manhã de 25 de dezembro tem um ritmo próprio. A casa acorda devagar, sobra comida da noite anterior, alguém faz café sem pressa, e quase ninguém olha o relógio. É uma manhã que não pede produtividade. Talvez por isso ela seja um bom momento para pensar numa coisa que costuma passar despercebida no resto do ano: os rituais, grandes e pequenos, que dão forma aos nossos dias.",
+    "O filósofo Byung-Chul Han observa que os rituais estão desaparecendo da vida contemporânea, e que isso tem um custo. Para ele, os rituais fazem com o tempo o que uma casa faz com o espaço: tornam o tempo habitável. Sem eles, os dias viram uma sequência de acontecimentos que passam, se acumulam e não deixam marca. Han nota que vivemos cercados de comunicação, mas com pouca comunidade; trocamos muitas mensagens e repetimos poucos gestos juntos. O ritual é justamente o que nos faz repetir algo com outras pessoas e, ao repetir, pertencer.",
+    "Charles Duhigg ajuda a ver o outro lado da moeda. Ele explica que boa parte do que fazemos todos os dias é hábito: uma deixa dispara uma rotina, que entrega uma recompensa, e o cérebro aprende a seguir esse circuito quase sem pensar. Isso é útil, porque nos poupa energia. Mas também explica por que, sem perceber, enchemos o dia de automatismos que não escolhemos, como abrir o celular a cada intervalo. A boa notícia, na leitura de Duhigg, é que hábitos podem ser redesenhados: dá para manter a deixa e trocar a rotina por outra que nos faça mais bem.",
+    "Juntando as duas ideias, aparece uma diferença sutil. O hábito acontece no piloto automático; o ritual acontece com atenção. O café da manhã pode ser só combustível engolido de pé, ou pode ser o momento em que a família se encontra antes de o dia começar. O primeiro despacho da semana pode ser apenas mais um arquivo aberto, ou pode vir depois de cinco minutos em que você revisa o que importa e decide por onde começar. O gesto é o mesmo. O que muda é a presença de quem o faz.",
+    "Leonardo Boff costuma lembrar que o cuidado é um modo de estar no mundo, e não apenas uma tarefa a cumprir. Os rituais de convivência, como sentar à mesa, perguntar como foi o dia ou visitar alguém em data marcada, são formas concretas desse cuidado. Eles dizem ao outro que ele tem lugar garantido no nosso tempo, sem precisar disputar espaço com a próxima urgência. Uma comunidade, seja uma família, seja uma equipe de trabalho, se sustenta muito por esses gestos repetidos que ninguém anota em relatório.",
+    "No serviço público, onde as demandas chegam sem aviso e raramente terminam, alguns rituais simples funcionam como corrimão: a conversa curta da equipe no início da semana, a revisão calma antes de assinar, o hábito de fechar o dia anotando onde cada coisa parou. Não resolvem tudo, mas dão chão.",
+    "Hoje é um bom dia para olhar com carinho os rituais que já existem na sua vida e perguntar quais merecem continuar, quais viraram só automatismo e qual vale a pena começar no ano que chega."
+  ],
+  "destaque": "O gesto é o mesmo. O que muda é a presença de quem o faz.",
+  "autores": [
+    {
+      "nome": "Byung-Chul Han",
+      "campo": "Filosofia",
+      "ideia": "Os rituais tornam o tempo habitável, como uma casa torna o espaço habitável, e o seu desaparecimento deixa muita comunicação e pouca comunidade."
+    },
+    {
+      "nome": "Charles Duhigg",
+      "campo": "Hábitos e comportamento",
+      "ideia": "Hábitos seguem um circuito de deixa, rotina e recompensa, e podem ser redesenhados trocando a rotina e mantendo a deixa."
+    },
+    {
+      "nome": "Leonardo Boff",
+      "campo": "Ética do cuidado",
+      "ideia": "O cuidado é um modo de estar no mundo, que se expressa em gestos concretos de convivência e atenção ao outro."
+    }
+  ],
+  "pratica": [
+    "Escolha um gesto que você repete todo dia, como o primeiro café, e faça-o hoje com atenção inteira, sem tela e sem pressa.",
+    "Combine com quem mora com você uma noite fixa por semana sem redes sociais, para conversar, jogar ou simplesmente ficar junto, e comece por esta semana.",
+    "Identifique um automatismo que você não escolheu, como pegar o celular em toda pausa, e pense em outra rotina para a mesma deixa.",
+    "Anote um pequeno ritual de trabalho que você quer levar para o ano novo, como revisar as prioridades antes de abrir o primeiro processo."
+  ],
+  "pergunta": "Qual gesto repetido da sua vida merece deixar de ser automático e voltar a ser um ritual?",
+  "leituras": [
+    {
+      "autor": "Byung-Chul Han",
+      "obra": "O desaparecimento dos rituais"
+    },
+    {
+      "autor": "Charles Duhigg",
+      "obra": "O poder do hábito"
+    },
+    {
+      "autor": "Leonardo Boff",
+      "obra": "Saber cuidar"
+    }
+  ],
+  "imagem": "manha",
+  "gerado_em": "2026-12-25T08:15:00-03:00",
+  "audio": "audio/2026-12-25-manha.mp3",
+  "audio_duracao": "3:35"
+}
