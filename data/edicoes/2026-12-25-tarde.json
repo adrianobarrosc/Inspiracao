@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-25-tarde",
+  "data": "2026-12-25",
+  "turno": "tarde",
+  "data_extenso": "Sexta-feira, 25 de dezembro de 2026",
+  "tema": "Ócio",
+  "titulo": "A tarde que não precisa render",
+  "linha_fina": "Ficar sem fazer nada por algumas horas não é desperdício; é o momento em que o corpo e a atenção finalmente descansam.",
+  "texto": [
+    "A tarde de Natal tem uma qualidade rara: ela não precisa render. O almoço já passou, a louça pode esperar, e por algumas horas ninguém cobra resultado de ninguém. Para muita gente, essa folga provoca um pequeno desconforto. A mão procura o celular, a cabeça lembra do processo que ficou na mesa, aparece a vontade de arrumar alguma coisa. Vale perguntar por que é tão difícil simplesmente ficar.",
+    "Oliver Burkeman tem uma resposta que alivia. Ele lembra que a vida humana é curta e que a lista de coisas por fazer nunca vai acabar, por mais eficientes que sejamos. Quem espera zerar as pendências para só então descansar vai esperar para sempre. Burkeman também desconfia do hábito de justificar o descanso pela produtividade, como se a pausa só valesse porque nos devolve ao trabalho mais afiados. Para ele, há atividades que valem por si mesmas, sem servir a nada depois: uma conversa sem pauta, uma caminhada sem destino, uma tarde sem plano.",
+    "Robert Sapolsky ajuda a entender o corpo nessa história. Ele explica que o nosso sistema de estresse foi feito para emergências curtas, como fugir de um perigo real e depois voltar ao normal. O problema é que nós conseguimos acionar esse mesmo sistema apenas pensando: num prazo, numa conversa difícil, num e-mail que ainda não chegou. O alarme, que deveria tocar por minutos, fica ligado por semanas. Uma tarde de ócio verdadeiro é uma das poucas ocasiões em que esse alarme tem chance de desligar.",
+    "Anna Lembke acrescenta uma camada importante. Ela descreve como a oferta constante de pequenos prazeres, especialmente os que cabem numa tela, desequilibra a nossa capacidade de sentir satisfação. Quanto mais estímulo recebemos, mais estímulo parece faltar. Por isso o tédio de uma tarde parada incomoda tanto no começo. Mas Lembke também mostra que, quando nos afastamos por um tempo dessas fontes de estímulo, o equilíbrio tende a se refazer, e coisas simples voltam a ter gosto.",
+    "Juntando as três ideias, o ócio deixa de parecer preguiça e passa a parecer cuidado. Não é um luxo de quem não tem o que fazer. É o momento em que o corpo baixa a guarda, a atenção descansa da caça por novidades e a gente lembra que a vida não é só uma fila de tarefas. Quem trabalha com prazos, pareceres e demandas que não param de chegar conhece bem a sensação de estar sempre um pouco atrasado. O ócio não resolve a fila, mas devolve a perspectiva de quem está nela.",
+    "Uma forma concreta de praticar isso, de vez em quando, é reservar um dia inteiro sem internet. Não como penitência, e sim como experiência. As primeiras horas costumam ser estranhas, cheias de impulsos de checar alguma coisa. Depois, o tempo parece se alargar. Sobra espaço para ler devagar, cozinhar, cochilar, conversar sem interrupção. Um feriado como o de hoje, ou um domingo qualquer, pode ser um bom lugar para começar.",
+    "Talvez o melhor presente desta tarde seja esse: a permissão para não ser útil por algumas horas. O mundo continua girando, o trabalho continua lá, e você volta a ele amanhã com um pouco mais de fôlego e um pouco menos de pressa."
+  ],
+  "destaque": "O ócio não resolve a fila, mas devolve a perspectiva de quem está nela.",
+  "autores": [
+    {
+      "nome": "Oliver Burkeman",
+      "campo": "Escrita e filosofia prática",
+      "ideia": "A lista de pendências nunca acaba, então o descanso não pode esperar por ela, e há atividades que valem por si mesmas, sem precisar servir à produtividade."
+    },
+    {
+      "nome": "Robert M. Sapolsky",
+      "campo": "Neurociência e biologia",
+      "ideia": "O sistema de estresse foi feito para emergências curtas, mas os humanos o mantêm ligado por muito tempo apenas com preocupações e pensamentos."
+    },
+    {
+      "nome": "Anna Lembke",
+      "campo": "Psiquiatria",
+      "ideia": "O excesso de pequenos prazeres desequilibra a capacidade de sentir satisfação, e um tempo afastado dessas fontes ajuda esse equilíbrio a se refazer."
+    }
+  ],
+  "pratica": [
+    "Separe uma hora desta tarde para não fazer nada útil: sentar na varanda, olhar a rua, cochilar ou conversar sem pauta.",
+    "Escolha um dia nas próximas semanas, como um domingo ou feriado, para ficar inteiro sem internet, e avise antes quem precisa saber.",
+    "Quando surgir a vontade de checar o celular, espere alguns minutos e repare no que acontece com essa vontade.",
+    "Antes de dormir, anote uma coisa simples de hoje que teve gosto justamente porque você não estava com pressa."
+  ],
+  "pergunta": "O que você faria com uma tarde inteira se não precisasse provar nada a ninguém, nem a si mesmo?",
+  "leituras": [
+    {
+      "autor": "Oliver Burkeman",
+      "obra": "Quatro mil semanas"
+    },
+    {
+      "autor": "Robert M. Sapolsky",
+      "obra": "Por que as zebras não têm úlceras?"
+    },
+    {
+      "autor": "Anna Lembke",
+      "obra": "Nação dopamina"
+    }
+  ],
+  "imagem": "tarde",
+  "gerado_em": "2026-12-25T14:20:00-03:00",
+  "audio": "audio/2026-12-25-tarde.mp3",
+  "audio_duracao": "4:28"
+}

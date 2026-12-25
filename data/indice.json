@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-25-tarde",
+    "data": "2026-12-25",
+    "turno": "tarde",
+    "tema": "Ócio",
+    "titulo": "A tarde que não precisa render",
+    "autores": [
+      "Oliver Burkeman",
+      "Robert M. Sapolsky",
+      "Anna Lembke"
+    ]
+  },
+  {
     "id": "2026-12-25-manha",
     "data": "2026-12-25",
     "turno": "manha",
