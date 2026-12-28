@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-28-manha",
+    "data": "2026-12-28",
+    "turno": "manha",
+    "tema": "Constância",
+    "titulo": "O passo pequeno que se repete",
+    "autores": [
+      "Rick Rubin",
+      "Adam Grant",
+      "Nassim Nicholas Taleb"
+    ]
+  },
+  {
     "id": "2026-12-25-tarde",
     "data": "2026-12-25",
     "turno": "tarde",

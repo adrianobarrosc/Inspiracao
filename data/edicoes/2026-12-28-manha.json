@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-28-manha",
+  "data": "2026-12-28",
+  "turno": "manha",
+  "data_extenso": "Segunda-feira, 28 de dezembro de 2026",
+  "tema": "Constância",
+  "titulo": "O passo pequeno que se repete",
+  "linha_fina": "Nesta semana curta entre um ano e outro, vale menos o grande plano do que o gesto modesto que a gente consegue sustentar.",
+  "texto": [
+    "A última semana do ano tem um clima próprio. O prédio fica mais vazio, os telefones tocam menos, metade da equipe está de férias e a outra metade tenta deixar as coisas em ordem antes de janeiro. É também a semana em que muita gente começa a desenhar resoluções enormes: o ano em que finalmente tudo vai mudar. Antes de entrar nesse embalo, talvez valha olhar para o contrário do grande plano, que é o passo pequeno, feito de novo amanhã.",
+    "Rick Rubin, produtor musical que passou décadas ao lado de artistas muito diferentes, insiste que criar é menos um evento e mais uma prática. Na visão dele, a pessoa que aparece todos os dias para trabalhar, mesmo sem inspiração, está mais perto da boa obra do que quem espera o momento perfeito. O valor não está em cada tentativa isolada, e sim no hábito de voltar. Um parecer bem escrito, um despacho claro, uma planilha organizada: tudo isso também nasce de uma rotina de comparecer, mais do que de lampejos.",
+    "Adam Grant chega a uma conclusão parecida por outro caminho. Ao estudar como as pessoas desenvolvem o que têm de melhor, ele dá peso às habilidades de caráter, como a disposição para começar desconfortável, pedir retorno e continuar quando o progresso parece lento. Grant observa que o avanço raramente é uma linha reta; costuma vir em degraus, com longos trechos em que nada parece acontecer. Quem mede o próprio valor por cada dia isolado desiste cedo. Quem mede pela direção da semana ou do mês tende a seguir em frente.",
+    "Nassim Nicholas Taleb acrescenta uma camada interessante. Ele fala de sistemas que se fortalecem com pequenos choques e pequenos erros, desde que sejam frequentes e possam ser corrigidos. O perigo, para ele, está nos erros raros e gigantes, aqueles que ninguém viu chegar porque tudo parecia calmo demais. Trazido para a vida comum, isso sugere uma estratégia gentil: errar pouco e cedo, em tentativas modestas, em vez de apostar tudo num salto que, se der errado, derruba o ânimo inteiro.",
+    "Juntas, essas ideias desmontam um pouco a lógica das resoluções de Ano-Novo. Em vez de prometer ler cinquenta livros, ler dez páginas hoje. Em vez de reorganizar todo o acervo de processos, arrumar uma pasta antes do almoço. Em vez de virar outra pessoa em janeiro, fazer uma pequena coisa que a pessoa que você quer ser faria, e repetir. O passo pequeno tem uma vantagem que o grande plano não tem: cabe num dia ruim.",
+    "No serviço público, essa constância às vezes passa despercebida. Ninguém celebra quem respondeu com cuidado mais um ofício, quem manteve a tabela de prazos atualizada ou quem deixou uma anotação clara para o colega que vai assumir o caso. Mas é exatamente esse trabalho repetido, sem plateia, que faz uma secretaria funcionar quando metade dela está de férias. A semana mais tranquila do ano pode ser um bom momento para perceber o valor do que você já faz todos os dias.",
+    "Então, nesta segunda-feira, a proposta é modesta. Escolher um gesto pequeno, possível até num dia cansado, e fazê-lo hoje. Amanhã, de novo. Não é preciso esperar janeiro para começar, nem ter certeza de onde isso vai dar. Basta voltar."
+  ],
+  "destaque": "O passo pequeno tem uma vantagem que o grande plano não tem: cabe num dia ruim.",
+  "autores": [
+    {
+      "nome": "Rick Rubin",
+      "campo": "Criatividade",
+      "ideia": "Criar é uma prática diária de comparecer ao trabalho, não um evento que depende de inspiração."
+    },
+    {
+      "nome": "Adam Grant",
+      "campo": "Psicologia organizacional",
+      "ideia": "O crescimento vem em degraus e depende de habilidades de caráter, como persistir quando o progresso parece lento."
+    },
+    {
+      "nome": "Nassim Nicholas Taleb",
+      "campo": "Risco e incerteza",
+      "ideia": "Erros pequenos, frequentes e corrigíveis fortalecem um sistema; o perigo está nos erros raros e enormes."
+    }
+  ],
+  "pratica": [
+    "Escolha um gesto pequeno que você gostaria de levar para o próximo ano, como ler dez páginas ou caminhar quinze minutos, e faça-o hoje, sem esperar janeiro.",
+    "No trabalho, arrume uma única pasta, planilha ou lista de prazos antes do almoço, e pare aí.",
+    "Faça uma tentativa modesta em algo que você vem adiando, aceitando que pode sair imperfeita, e anote o que aprendeu com ela.",
+    "No fim do dia, marque num papel ou calendário que o gesto foi feito, para ver a sequência crescer ao longo da semana."
+  ],
+  "pergunta": "Qual é o menor passo que, repetido todos os dias, faria diferença para você daqui a um ano?",
+  "leituras": [
+    {
+      "autor": "Rick Rubin",
+      "obra": "O ato criativo: uma forma de ser"
+    },
+    {
+      "autor": "Adam Grant",
+      "obra": "Potencial oculto"
+    },
+    {
+      "autor": "Nassim Nicholas Taleb",
+      "obra": "Antifrágil"
+    }
+  ],
+  "imagem": "manha",
+  "gerado_em": "2026-12-28T08:15:00-03:00",
+  "audio": "audio/2026-12-28-manha.mp3",
+  "audio_duracao": "3:31"
+}
