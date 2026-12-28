@@ -1,61 +1,61 @@
 {
-  "id": "2026-12-28-manha",
+  "id": "2026-12-28-tarde",
   "data": "2026-12-28",
-  "turno": "manha",
+  "turno": "tarde",
   "data_extenso": "Segunda-feira, 28 de dezembro de 2026",
-  "tema": "Constância",
-  "titulo": "O passo pequeno que se repete",
-  "linha_fina": "Nesta semana curta entre um ano e outro, vale menos o grande plano do que o gesto modesto que a gente consegue sustentar.",
+  "tema": "Escuta",
+  "titulo": "Escutar até o fim da frase",
+  "linha_fina": "Nos dias de reencontro do fim de ano, o presente mais raro talvez seja deixar o outro terminar de falar.",
   "texto": [
-    "A última semana do ano tem um clima próprio. O prédio fica mais vazio, os telefones tocam menos, metade da equipe está de férias e a outra metade tenta deixar as coisas em ordem antes de janeiro. É também a semana em que muita gente começa a desenhar resoluções enormes: o ano em que finalmente tudo vai mudar. Antes de entrar nesse embalo, talvez valha olhar para o contrário do grande plano, que é o passo pequeno, feito de novo amanhã.",
-    "Rick Rubin, produtor musical que passou décadas ao lado de artistas muito diferentes, insiste que criar é menos um evento e mais uma prática. Na visão dele, a pessoa que aparece todos os dias para trabalhar, mesmo sem inspiração, está mais perto da boa obra do que quem espera o momento perfeito. O valor não está em cada tentativa isolada, e sim no hábito de voltar. Um parecer bem escrito, um despacho claro, uma planilha organizada: tudo isso também nasce de uma rotina de comparecer, mais do que de lampejos.",
-    "Adam Grant chega a uma conclusão parecida por outro caminho. Ao estudar como as pessoas desenvolvem o que têm de melhor, ele dá peso às habilidades de caráter, como a disposição para começar desconfortável, pedir retorno e continuar quando o progresso parece lento. Grant observa que o avanço raramente é uma linha reta; costuma vir em degraus, com longos trechos em que nada parece acontecer. Quem mede o próprio valor por cada dia isolado desiste cedo. Quem mede pela direção da semana ou do mês tende a seguir em frente.",
-    "Nassim Nicholas Taleb acrescenta uma camada interessante. Ele fala de sistemas que se fortalecem com pequenos choques e pequenos erros, desde que sejam frequentes e possam ser corrigidos. O perigo, para ele, está nos erros raros e gigantes, aqueles que ninguém viu chegar porque tudo parecia calmo demais. Trazido para a vida comum, isso sugere uma estratégia gentil: errar pouco e cedo, em tentativas modestas, em vez de apostar tudo num salto que, se der errado, derruba o ânimo inteiro.",
-    "Juntas, essas ideias desmontam um pouco a lógica das resoluções de Ano-Novo. Em vez de prometer ler cinquenta livros, ler dez páginas hoje. Em vez de reorganizar todo o acervo de processos, arrumar uma pasta antes do almoço. Em vez de virar outra pessoa em janeiro, fazer uma pequena coisa que a pessoa que você quer ser faria, e repetir. O passo pequeno tem uma vantagem que o grande plano não tem: cabe num dia ruim.",
-    "No serviço público, essa constância às vezes passa despercebida. Ninguém celebra quem respondeu com cuidado mais um ofício, quem manteve a tabela de prazos atualizada ou quem deixou uma anotação clara para o colega que vai assumir o caso. Mas é exatamente esse trabalho repetido, sem plateia, que faz uma secretaria funcionar quando metade dela está de férias. A semana mais tranquila do ano pode ser um bom momento para perceber o valor do que você já faz todos os dias.",
-    "Então, nesta segunda-feira, a proposta é modesta. Escolher um gesto pequeno, possível até num dia cansado, e fazê-lo hoje. Amanhã, de novo. Não é preciso esperar janeiro para começar, nem ter certeza de onde isso vai dar. Basta voltar."
+    "Quase todo mundo já viveu a cena dos dois lados. Alguém começa a contar uma coisa que importa e, no meio da frase, a gente já está montando a resposta, lembrando de uma história parecida ou pensando no conselho certo. Do outro lado, a sensação é conhecida: a pessoa ouviu as palavras, mas não chegou a nos encontrar. Escutar de verdade é mais raro do que falar bem, e justamente por isso faz tanta diferença.",
+    "A psicanalista Ana Suy costuma lembrar que muito do que sentimos só ganha forma quando é dito a alguém que não tem pressa de responder. A fala vai se organizando enquanto sai, e quem escuta com calma oferece um espaço em que a pessoa descobre o que pensa. Quando interrompemos para explicar, corrigir ou consolar rápido demais, encurtamos esse caminho e, sem querer, devolvemos o outro ao silêncio.",
+    "Brené Brown faz uma distinção que ajuda muito no dia a dia. Diante da dor de alguém, a tentação é procurar o lado bom, dizer que podia ser pior, resolver o problema. Ela descreve a empatia como outra coisa: ficar junto, reconhecer o que a pessoa sente e resistir à vontade de consertar. Muitas vezes a frase mais útil não é uma solução, e sim algo simples como \"entendi, isso pesa mesmo\". A conexão vem antes da resposta, e às vezes ela é a própria resposta.",
+    "bell hooks escreveu que o amor não é só um sentimento, mas uma prática feita de cuidado, respeito, responsabilidade e vontade de conhecer o outro. Escutar é talvez a forma mais concreta dessa prática. Não exige grandes gestos, exige atenção. E atenção é o que mais falta nos dias corridos, quando a conversa divide espaço com a tela, com a lista de tarefas e com a próxima coisa que precisamos dizer.",
+    "No trabalho, isso aparece de maneiras discretas. O cidadão que procura a Secretaria quase sempre chega com uma história antes de chegar com um pedido. O colega da engenharia que liga com uma dúvida às vezes está, na verdade, preocupado com um prazo que ninguém mencionou. Um parecer melhor costuma nascer de uma pergunta a mais, feita no momento certo, e de alguns segundos de silêncio antes de responder. Quem é escutado explica melhor, e quem escuta erra menos.",
+    "Esta semana entre um ano e outro costuma trazer reencontros: parentes que vemos pouco, amigos que voltaram à cidade, conversas longas à mesa. É uma boa ocasião para treinar esse gesto pequeno. Deixar a pessoa terminar a frase. Perguntar \"e aí, como foi?\" e aguentar a resposta inteira. Guardar a própria história para depois, ou para nunca, se ela não for necessária.",
+    "Escutar não resolve tudo, mas muda o clima de quase tudo. A pessoa que se sente ouvida baixa a guarda, e as conversas difíceis ficam um pouco menos difíceis. Talvez seja um bom jeito de fechar o ano: menos preocupado em ter a resposta certa, mais disposto a estar presente quando alguém precisar ser escutado."
   ],
-  "destaque": "O passo pequeno tem uma vantagem que o grande plano não tem: cabe num dia ruim.",
+  "destaque": "Quem é escutado explica melhor, e quem escuta erra menos.",
   "autores": [
     {
-      "nome": "Rick Rubin",
-      "campo": "Criatividade",
-      "ideia": "Criar é uma prática diária de comparecer ao trabalho, não um evento que depende de inspiração."
+      "nome": "Ana Suy",
+      "campo": "Psicanálise",
+      "ideia": "Muito do que sentimos só ganha forma quando é dito a alguém que escuta sem pressa de responder."
     },
     {
-      "nome": "Adam Grant",
-      "campo": "Psicologia organizacional",
-      "ideia": "O crescimento vem em degraus e depende de habilidades de caráter, como persistir quando o progresso parece lento."
+      "nome": "Brené Brown",
+      "campo": "Serviço social e pesquisa",
+      "ideia": "Empatia é ficar junto e reconhecer o que o outro sente, em vez de correr para consertar ou amenizar."
     },
     {
-      "nome": "Nassim Nicholas Taleb",
-      "campo": "Risco e incerteza",
-      "ideia": "Erros pequenos, frequentes e corrigíveis fortalecem um sistema; o perigo está nos erros raros e enormes."
+      "nome": "bell hooks",
+      "campo": "Educação e crítica cultural",
+      "ideia": "O amor é uma prática feita de cuidado, respeito, responsabilidade e vontade de conhecer o outro."
     }
   ],
   "pratica": [
-    "Escolha um gesto pequeno que você gostaria de levar para o próximo ano, como ler dez páginas ou caminhar quinze minutos, e faça-o hoje, sem esperar janeiro.",
-    "No trabalho, arrume uma única pasta, planilha ou lista de prazos antes do almoço, e pare aí.",
-    "Faça uma tentativa modesta em algo que você vem adiando, aceitando que pode sair imperfeita, e anote o que aprendeu com ela.",
-    "No fim do dia, marque num papel ou calendário que o gesto foi feito, para ver a sequência crescer ao longo da semana."
+    "Na próxima conversa que importar hoje, deixe a pessoa terminar a frase e espere dois segundos antes de responder.",
+    "Diante de um desabafo, troque o conselho rápido por uma frase de reconhecimento, como \"entendi, isso pesa mesmo\".",
+    "Em um atendimento ou ligação de trabalho, faça uma pergunta a mais antes de propor a solução, para descobrir o que está por trás do pedido.",
+    "À noite, pergunte a alguém de casa como foi o dia e escute a resposta inteira, sem completar nem comparar com a sua."
   ],
-  "pergunta": "Qual é o menor passo que, repetido todos os dias, faria diferença para você daqui a um ano?",
+  "pergunta": "Quem, na sua vida, está precisando hoje mais de ser escutado do que de receber uma resposta?",
   "leituras": [
     {
-      "autor": "Rick Rubin",
-      "obra": "O ato criativo: uma forma de ser"
+      "autor": "Ana Suy",
+      "obra": "A gente mira no amor e acerta na solidão"
     },
     {
-      "autor": "Adam Grant",
-      "obra": "Potencial oculto"
+      "autor": "Brené Brown",
+      "obra": "A coragem de ser imperfeito"
     },
     {
-      "autor": "Nassim Nicholas Taleb",
-      "obra": "Antifrágil"
+      "autor": "bell hooks",
+      "obra": "Tudo sobre o amor: novas perspectivas"
     }
   ],
-  "imagem": "manha",
-  "gerado_em": "2026-12-28T08:15:00-03:00",
-  "audio": "audio/2026-12-28-manha.mp3",
-  "audio_duracao": "3:31"
+  "imagem": "tarde",
+  "gerado_em": "2026-12-28T14:20:00-03:00",
+  "audio": "audio/2026-12-28-tarde.mp3",
+  "audio_duracao": "3:41"
 }

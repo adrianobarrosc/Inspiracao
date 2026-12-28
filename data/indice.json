@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-28-tarde",
+    "data": "2026-12-28",
+    "turno": "tarde",
+    "tema": "Escuta",
+    "titulo": "Escutar até o fim da frase",
+    "autores": [
+      "Ana Suy",
+      "Brené Brown",
+      "bell hooks"
+    ]
+  },
+  {
     "id": "2026-12-28-manha",
     "data": "2026-12-28",
     "turno": "manha",

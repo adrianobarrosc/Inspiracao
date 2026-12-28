@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-28-tarde",
+  "data": "2026-12-28",
+  "turno": "tarde",
+  "data_extenso": "Segunda-feira, 28 de dezembro de 2026",
+  "tema": "Escuta",
+  "titulo": "Escutar até o fim da frase",
+  "linha_fina": "Nos dias de reencontro do fim de ano, o presente mais raro talvez seja deixar o outro terminar de falar.",
+  "texto": [
+    "Quase todo mundo já viveu a cena dos dois lados. Alguém começa a contar uma coisa que importa e, no meio da frase, a gente já está montando a resposta, lembrando de uma história parecida ou pensando no conselho certo. Do outro lado, a sensação é conhecida: a pessoa ouviu as palavras, mas não chegou a nos encontrar. Escutar de verdade é mais raro do que falar bem, e justamente por isso faz tanta diferença.",
+    "A psicanalista Ana Suy costuma lembrar que muito do que sentimos só ganha forma quando é dito a alguém que não tem pressa de responder. A fala vai se organizando enquanto sai, e quem escuta com calma oferece um espaço em que a pessoa descobre o que pensa. Quando interrompemos para explicar, corrigir ou consolar rápido demais, encurtamos esse caminho e, sem querer, devolvemos o outro ao silêncio.",
+    "Brené Brown faz uma distinção que ajuda muito no dia a dia. Diante da dor de alguém, a tentação é procurar o lado bom, dizer que podia ser pior, resolver o problema. Ela descreve a empatia como outra coisa: ficar junto, reconhecer o que a pessoa sente e resistir à vontade de consertar. Muitas vezes a frase mais útil não é uma solução, e sim algo simples como \"entendi, isso pesa mesmo\". A conexão vem antes da resposta, e às vezes ela é a própria resposta.",
+    "bell hooks escreveu que o amor não é só um sentimento, mas uma prática feita de cuidado, respeito, responsabilidade e vontade de conhecer o outro. Escutar é talvez a forma mais concreta dessa prática. Não exige grandes gestos, exige atenção. E atenção é o que mais falta nos dias corridos, quando a conversa divide espaço com a tela, com a lista de tarefas e com a próxima coisa que precisamos dizer.",
+    "No trabalho, isso aparece de maneiras discretas. O cidadão que procura a Secretaria quase sempre chega com uma história antes de chegar com um pedido. O colega da engenharia que liga com uma dúvida às vezes está, na verdade, preocupado com um prazo que ninguém mencionou. Um parecer melhor costuma nascer de uma pergunta a mais, feita no momento certo, e de alguns segundos de silêncio antes de responder. Quem é escutado explica melhor, e quem escuta erra menos.",
+    "Esta semana entre um ano e outro costuma trazer reencontros: parentes que vemos pouco, amigos que voltaram à cidade, conversas longas à mesa. É uma boa ocasião para treinar esse gesto pequeno. Deixar a pessoa terminar a frase. Perguntar \"e aí, como foi?\" e aguentar a resposta inteira. Guardar a própria história para depois, ou para nunca, se ela não for necessária.",
+    "Escutar não resolve tudo, mas muda o clima de quase tudo. A pessoa que se sente ouvida baixa a guarda, e as conversas difíceis ficam um pouco menos difíceis. Talvez seja um bom jeito de fechar o ano: menos preocupado em ter a resposta certa, mais disposto a estar presente quando alguém precisar ser escutado."
+  ],
+  "destaque": "Quem é escutado explica melhor, e quem escuta erra menos.",
+  "autores": [
+    {
+      "nome": "Ana Suy",
+      "campo": "Psicanálise",
+      "ideia": "Muito do que sentimos só ganha forma quando é dito a alguém que escuta sem pressa de responder."
+    },
+    {
+      "nome": "Brené Brown",
+      "campo": "Serviço social e pesquisa",
+      "ideia": "Empatia é ficar junto e reconhecer o que o outro sente, em vez de correr para consertar ou amenizar."
+    },
+    {
+      "nome": "bell hooks",
+      "campo": "Educação e crítica cultural",
+      "ideia": "O amor é uma prática feita de cuidado, respeito, responsabilidade e vontade de conhecer o outro."
+    }
+  ],
+  "pratica": [
+    "Na próxima conversa que importar hoje, deixe a pessoa terminar a frase e espere dois segundos antes de responder.",
+    "Diante de um desabafo, troque o conselho rápido por uma frase de reconhecimento, como \"entendi, isso pesa mesmo\".",
+    "Em um atendimento ou ligação de trabalho, faça uma pergunta a mais antes de propor a solução, para descobrir o que está por trás do pedido.",
+    "À noite, pergunte a alguém de casa como foi o dia e escute a resposta inteira, sem completar nem comparar com a sua."
+  ],
+  "pergunta": "Quem, na sua vida, está precisando hoje mais de ser escutado do que de receber uma resposta?",
+  "leituras": [
+    {
+      "autor": "Ana Suy",
+      "obra": "A gente mira no amor e acerta na solidão"
+    },
+    {
+      "autor": "Brené Brown",
+      "obra": "A coragem de ser imperfeito"
+    },
+    {
+      "autor": "bell hooks",
+      "obra": "Tudo sobre o amor: novas perspectivas"
+    }
+  ],
+  "imagem": "tarde",
+  "gerado_em": "2026-12-28T14:20:00-03:00",
+  "audio": "audio/2026-12-28-tarde.mp3",
+  "audio_duracao": "3:41"
+}
