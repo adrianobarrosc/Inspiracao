@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-29-manha",
+    "data": "2026-12-29",
+    "turno": "manha",
+    "tema": "Decisões",
+    "titulo": "A primeira resposta merece uma segunda olhada",
+    "autores": [
+      "Daniel Kahneman",
+      "Michael Lewis",
+      "Richard Feynman"
+    ]
+  },
+  {
     "id": "2026-12-28-tarde",
     "data": "2026-12-28",
     "turno": "tarde",

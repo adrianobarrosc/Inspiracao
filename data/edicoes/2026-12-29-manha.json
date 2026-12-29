@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-29-manha",
+  "data": "2026-12-29",
+  "turno": "manha",
+  "data_extenso": "Terça-feira, 29 de dezembro de 2026",
+  "tema": "Decisões",
+  "titulo": "A primeira resposta merece uma segunda olhada",
+  "linha_fina": "A intuição resolve quase tudo, mas as decisões que pesam na vida de alguém pedem um pensamento mais lento.",
+  "texto": [
+    "Toda manhã começa com uma pequena enxurrada de decisões. Qual mensagem responder primeiro, qual processo abrir, que tom usar naquele despacho que ficou pendente. A maior parte delas a gente toma sem perceber, quase no automático, e isso não é defeito: seria impossível pensar devagar sobre tudo. O risco aparece quando a resposta rápida assume o lugar de uma decisão que pedia um pouco mais de cuidado.",
+    "Daniel Kahneman passou a vida estudando essa diferença. Ele descreve a mente como se tivesse dois modos de funcionar: um ligeiro, intuitivo, que reconhece padrões e oferece respostas prontas, e outro lento, trabalhoso, que confere, calcula e duvida. O modo rápido é útil e quase sempre acerta no que é familiar. Mas ele também tem atalhos previsíveis: dá peso demais à primeira informação que chega, confunde o que é fácil de lembrar com o que é provável e prefere uma história coerente a uma história verdadeira. O mais curioso é que a primeira resposta costuma vir acompanhada de uma sensação de certeza, e é justamente essa sensação que dispensa a conferência.",
+    "Michael Lewis contou a história da parceria entre Kahneman e Amos Tversky, dois amigos que transformaram as próprias falhas de raciocínio em objeto de pesquisa. O que chama a atenção nesse relato não é só a descoberta, mas o método: eles se testavam um ao outro, riam dos próprios enganos e desconfiavam das conclusões que pareciam óbvias demais. Pensar bem, ali, era um trabalho feito a dois, com humor e sem vaidade.",
+    "Richard Feynman, físico que adorava desmontar coisas para entender como funcionavam, insistia num princípio simples: o primeiro cuidado de quem busca a verdade é não enganar a si mesmo, porque somos a pessoa mais fácil de enganar. Para ele, a honestidade intelectual começava antes de convencer os outros. Começava ao perguntar, com franqueza, o que poderia mostrar que eu estou errado.",
+    "No trabalho jurídico, essas ideias têm endereço certo. Um parecer pode nascer da primeira impressão sobre um caso que parece igual a tantos outros, e quase sempre isso funciona. Mas vale reservar o pensamento lento para as decisões que têm consequência para alguém: a licitação que vai definir uma obra, o prazo que não pode ser perdido, a resposta ao cidadão que espera há meses. Ler de novo o pedido antes de concluir, procurar o argumento contrário, perguntar a um colega o que ele enxerga ali. Não é burocracia a mais. É respeito por quem vai sentir o efeito da decisão.",
+    "Pensar devagar também pede espaço. É difícil duvidar da própria certeza no meio de notificações, abas abertas e conversas paralelas. Uma refeição sem celular, por exemplo, pode ser o momento em que a cabeça finalmente arruma o que ficou embaralhado pela manhã. Muitas boas ideias chegam quando paramos de alimentar a mente com estímulos novos.",
+    "Não se trata de desconfiar de tudo nem de transformar cada escolha num tribunal. Trata-se de reconhecer quais decisões merecem uma segunda olhada e conceder a elas esse tempo. A intuição continua sendo uma aliada. Só não precisa ser a única voz na sala."
+  ],
+  "destaque": "A primeira resposta costuma vir acompanhada de uma sensação de certeza, e é justamente essa sensação que dispensa a conferência.",
+  "autores": [
+    {
+      "nome": "Daniel Kahneman",
+      "campo": "Psicologia",
+      "ideia": "A mente alterna entre um modo rápido e intuitivo e outro lento e deliberado, e os atalhos do modo rápido geram erros previsíveis."
+    },
+    {
+      "nome": "Michael Lewis",
+      "campo": "Jornalismo",
+      "ideia": "A parceria de Kahneman e Tversky mostra que pensar bem pode ser um trabalho coletivo, feito com humor e disposição para admitir o erro."
+    },
+    {
+      "nome": "Richard Feynman",
+      "campo": "Física",
+      "ideia": "O primeiro dever de quem busca a verdade é não enganar a si mesmo, a pessoa mais fácil de enganar."
+    }
+  ],
+  "pratica": [
+    "Antes de concluir a decisão mais importante do dia, escreva numa linha o melhor argumento contrário à sua primeira impressão.",
+    "Escolha um caso ou parecer em andamento e releia o pedido original, do começo ao fim, antes de seguir adiante.",
+    "Peça a um colega que olhe uma questão difícil com você e pergunte o que ele enxerga que você talvez não tenha visto.",
+    "Faça o almoço de hoje sem celular e deixe a cabeça arrumar sozinha o que ficou embaralhado pela manhã."
+  ],
+  "pergunta": "Qual decisão de hoje você está tomando no automático, e o que mudaria se você lhe desse mais cinco minutos de atenção?",
+  "leituras": [
+    {
+      "autor": "Daniel Kahneman",
+      "obra": "Rápido e devagar: duas formas de pensar"
+    },
+    {
+      "autor": "Michael Lewis",
+      "obra": "O projeto desfazer"
+    },
+    {
+      "autor": "Richard Feynman",
+      "obra": "Deve ser brincadeira, Sr. Feynman!"
+    }
+  ],
+  "imagem": "manha",
+  "gerado_em": "2026-12-29T08:20:00-03:00",
+  "audio": "audio/2026-12-29-manha.mp3",
+  "audio_duracao": "3:23"
+}
