@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-29-tarde",
+    "data": "2026-12-29",
+    "turno": "tarde",
+    "tema": "Perspectiva",
+    "titulo": "Olhar o dia de um pouco mais longe",
+    "autores": [
+      "Ethan Kross",
+      "Jonathan Haidt",
+      "Leonardo Boff"
+    ]
+  },
+  {
     "id": "2026-12-29-manha",
     "data": "2026-12-29",
     "turno": "manha",
