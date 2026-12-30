@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-30-manha",
+    "data": "2026-12-30",
+    "turno": "manha",
+    "tema": "Hábitos",
+    "titulo": "Promessas do tamanho de uma manhã",
+    "autores": [
+      "Charles Duhigg",
+      "Oliver Burkeman",
+      "Mark Manson"
+    ]
+  },
+  {
     "id": "2026-12-29-tarde",
     "data": "2026-12-29",
     "turno": "tarde",

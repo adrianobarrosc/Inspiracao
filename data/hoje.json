@@ -1,60 +1,61 @@
 {
-  "id": "2026-12-29-tarde",
-  "data": "2026-12-29",
-  "turno": "tarde",
-  "data_extenso": "Terça-feira, 29 de dezembro de 2026",
-  "tema": "Perspectiva",
-  "titulo": "Olhar o dia de um pouco mais longe",
-  "linha_fina": "Quando um problema ocupa a tela inteira, dar alguns passos para trás não é fugir dele, é finalmente conseguir enxergá-lo.",
+  "id": "2026-12-30-manha",
+  "data": "2026-12-30",
+  "turno": "manha",
+  "data_extenso": "Quarta-feira, 30 de dezembro de 2026",
+  "tema": "Hábitos",
+  "titulo": "Promessas do tamanho de uma manhã",
+  "linha_fina": "Antes das grandes resoluções de ano novo, vale olhar para os gestos pequenos que já fazemos sem pensar.",
   "texto": [
-    "Tem tarde em que uma coisa pequena toma conta de tudo. Um despacho que voltou com uma observação seca, um e-mail que pareceu atravessado, uma conversa que terminou mal. A gente sai da sala, mas a cena continua passando por dentro, cada vez com uma frase a mais, uma resposta melhor que não foi dita. Quanto mais perto ficamos do problema, maior ele parece, até ocupar o espaço que deveria ser do resto do dia.",
-    "O psicólogo Ethan Kross dá a esse falatório interno um nome curioso: tagarelice. É aquela voz que, em vez de ajudar a pensar, fica girando no mesmo ponto. Kross descreve um recurso simples para sair desse círculo: criar distância. Uma forma é conversar consigo mesmo como conversaria com um amigo, até usando o próprio nome, em vez de dizer eu. Outra é viajar um pouco no tempo e perguntar como esse episódio vai parecer daqui a um mês, ou daqui a um ano. A situação não muda, mas o lugar de onde olhamos para ela, sim, e isso costuma devolver a clareza que a proximidade tinha tirado.",
-    "Jonathan Haidt ajuda a entender por que não basta decidir parar de pensar no assunto. Ele compara a mente a um condutor montado num elefante. O condutor é a parte que raciocina, faz planos e argumenta; o elefante é a emoção, muito maior e mais forte. Quando o elefante se assusta, o condutor quase sempre acaba apenas justificando o rumo que o animal já tomou. Por isso dar ordens a si mesmo raramente funciona. Funciona melhor mudar o caminho: sair da mesa, caminhar, trocar de assunto por alguns minutos, deixar o animal se acalmar antes de voltar à decisão.",
-    "Leonardo Boff oferece uma outra distância, mais larga. Ao falar do cuidado, ele lembra que cada um de nós faz parte de uma teia de relações muito maior do que o problema do momento: pessoas, lugares, a própria Terra que nos sustenta. Olhar para essa teia não diminui o que dói, mas coloca a dor no seu tamanho real. Um mal-entendido no trabalho é um fio, não o tecido inteiro. E, curiosamente, quando nos sentimos parte de algo maior, fica mais fácil cuidar também desse fio, com paciência em vez de pressa.",
-    "No serviço público isso tem um efeito bem prático. Quem trabalha com processos sabe que quase tudo chega como urgência, e que o tom de uma resposta escrita no calor do momento costuma durar mais do que o próprio problema. Ganhar perspectiva antes de responder um ofício difícil, antes de devolver uma minuta, antes de reagir a uma crítica, não é perder tempo. É evitar que a irritação de uma tarde vire o registro permanente de uma relação de trabalho.",
-    "Nesta última semana do ano, há ainda uma distância natural à mão. Olhar para dezembro inteiro, e não só para hoje, mostra quanta coisa que parecia enorme já se resolveu, ou simplesmente perdeu importância. É um bom lembrete para a próxima vez que algo parecer grande demais: talvez seja só o caso de dar alguns passos para trás."
+    "É a semana das listas. Entre um despacho e outro, muita gente começa a rascunhar o que vai mudar a partir de janeiro: ler mais, dormir melhor, largar o celular, organizar a vida. A intenção é boa, mas a experiência de quase todo mundo é conhecida. Em fevereiro, boa parte dessas promessas já ficou para trás, e junto com elas vem aquela sensação de ter falhado mais uma vez.",
+    "Charles Duhigg ajuda a entender por quê. Ele descreve o hábito como um circuito de três partes: uma deixa que dispara o comportamento, uma rotina que se repete quase no automático e uma recompensa que faz o cérebro querer voltar ali. Quem tenta mudar apenas pela força de vontade briga contra esse circuito inteiro. O caminho mais promissor, segundo ele, é observar a deixa e a recompensa com atenção e trocar só a rotina do meio. Se o celular aparece na mão toda vez que uma tarefa emperra, o que se busca talvez seja uma pausa, não a notícia. A pausa pode vir de outro jeito.",
+    "Duhigg também fala dos hábitos que puxam outros consigo. Às vezes uma mudança pequena, bem escolhida, reorganiza o resto do dia sem alarde: arrumar a mesa antes de sair, separar a primeira hora para o processo mais difícil, fechar o computador num horário fixo. Não é preciso reformar a vida inteira em janeiro. Basta acertar o primeiro dominó.",
+    "Oliver Burkeman traz um alívio diferente. Ele observa que muitas resoluções nascem de uma fantasia de controle, a ideia de que, com o sistema certo, finalmente daremos conta de tudo. Como esse dia não chega, vivemos adiando a vida para depois da organização perfeita. A proposta dele é mais humilde e, por isso mesmo, mais leve: aceitar que o tempo é limitado, escolher pouca coisa e começar hoje, de forma imperfeita, em vez de esperar o momento ideal.",
+    "Mark Manson acrescenta uma pergunta que costuma ficar de fora das listas. Em vez de perguntar o que queremos conquistar, ele sugere perguntar que esforço estamos dispostos a sustentar. Todo mundo quer o resultado; poucos querem o desconforto diário que vem junto. Uma promessa honesta já nasce sabendo qual será a parte chata e decide encará-la mesmo assim.",
+    "No serviço público, onde os prazos não respeitam calendário e janeiro costuma chegar com a mesma pilha de dezembro, essas ideias cabem bem. Um hábito pequeno, repetido na manhã de trabalho, vale mais do que um plano grandioso que depende de um ano tranquilo que não virá. Talvez a melhor resolução seja aquela que cabe numa manhã comum como esta.",
+    "Comece pelo que já existe. Observe um hábito que você repete sem perceber, descubra o que ele entrega e pergunte se há um jeito mais gentil de receber a mesma coisa. Mudar devagar também é mudar."
   ],
-  "destaque": "Um mal-entendido no trabalho é um fio, não o tecido inteiro.",
+  "destaque": "Talvez a melhor resolução seja aquela que cabe numa manhã comum como esta.",
   "autores": [
     {
-      "nome": "Ethan Kross",
-      "campo": "Psicologia",
-      "ideia": "Criar distância do problema, falando consigo como com um amigo ou imaginando o futuro, acalma o falatório interno e devolve clareza."
+      "nome": "Charles Duhigg",
+      "campo": "Jornalismo e comportamento",
+      "ideia": "Hábitos funcionam como um circuito de deixa, rotina e recompensa; mudar a rotina mantendo a deixa e a recompensa é mais eficaz do que lutar só com força de vontade."
     },
     {
-      "nome": "Jonathan Haidt",
-      "campo": "Psicologia social",
-      "ideia": "A razão é um condutor montado no elefante das emoções; em vez de dar ordens a si mesmo, funciona melhor mudar o caminho."
+      "nome": "Oliver Burkeman",
+      "campo": "Tempo e finitude",
+      "ideia": "A busca por controle total adia a vida; aceitar limites permite escolher pouco e começar agora, mesmo de forma imperfeita."
     },
     {
-      "nome": "Leonardo Boff",
-      "campo": "Ética e cuidado",
-      "ideia": "Somos parte de uma teia de relações maior que qualquer problema, e perceber isso ajuda a cuidar de cada fio com paciência."
+      "nome": "Mark Manson",
+      "campo": "Comportamento e valores",
+      "ideia": "Mais importante do que o que desejamos conquistar é o esforço que estamos dispostos a sustentar no caminho."
     }
   ],
   "pratica": [
-    "Quando um assunto do trabalho ficar girando na cabeça, pergunte a si mesmo, usando o próprio nome, o que você diria a um amigo nessa situação.",
-    "Antes de responder um e-mail ou ofício que incomodou, levante, dê uma volta de cinco minutos e só então escreva.",
-    "Pense em uma preocupação de hoje e pergunte como ela vai parecer daqui a um ano; anote a resposta numa linha.",
-    "No fim da tarde, relembre três coisas de dezembro que pareciam grandes e já se resolveram."
+    "Escolha um hábito que você repete sem pensar e anote, numa linha, qual é a deixa e qual é a recompensa dele.",
+    "Defina uma única mudança pequena para começar amanhã, algo que caiba em cinco minutos de uma manhã comum.",
+    "Reserve uma noite fixa por semana sem redes sociais em janeiro e marque essa noite na agenda desde já.",
+    "Ao escrever qualquer resolução, acrescente ao lado qual será a parte chata que você aceita enfrentar."
   ],
-  "pergunta": "O que está ocupando espaço demais hoje, e de que distância você precisaria para vê-lo no tamanho certo?",
+  "pergunta": "Qual gesto pequeno, repetido toda manhã, mudaria o seu ano mais do que qualquer grande promessa?",
   "leituras": [
     {
-      "autor": "Ethan Kross",
-      "obra": "A voz na sua cabeça"
+      "autor": "Charles Duhigg",
+      "obra": "O poder do hábito"
     },
     {
-      "autor": "Jonathan Haidt",
-      "obra": "A hipótese da felicidade"
+      "autor": "Oliver Burkeman",
+      "obra": "Quatro mil semanas"
     },
     {
-      "autor": "Leonardo Boff",
-      "obra": "Saber cuidar"
+      "autor": "Mark Manson",
+      "obra": "A sutil arte de ligar o f*da-se"
     }
   ],
-  "imagem": "tarde",
-  "gerado_em": "2026-12-29T14:20:00-03:00",
-  "audio": "audio/2026-12-29-tarde.mp3",
-  "audio_duracao": "3:14"
+  "imagem": "manha",
+  "gerado_em": "2026-12-30T08:15:00-03:00",
+  "audio": "audio/2026-12-30-manha.mp3",
+  "audio_duracao": "3:22"
 }

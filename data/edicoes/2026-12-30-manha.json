@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-30-manha",
+  "data": "2026-12-30",
+  "turno": "manha",
+  "data_extenso": "Quarta-feira, 30 de dezembro de 2026",
+  "tema": "Hábitos",
+  "titulo": "Promessas do tamanho de uma manhã",
+  "linha_fina": "Antes das grandes resoluções de ano novo, vale olhar para os gestos pequenos que já fazemos sem pensar.",
+  "texto": [
+    "É a semana das listas. Entre um despacho e outro, muita gente começa a rascunhar o que vai mudar a partir de janeiro: ler mais, dormir melhor, largar o celular, organizar a vida. A intenção é boa, mas a experiência de quase todo mundo é conhecida. Em fevereiro, boa parte dessas promessas já ficou para trás, e junto com elas vem aquela sensação de ter falhado mais uma vez.",
+    "Charles Duhigg ajuda a entender por quê. Ele descreve o hábito como um circuito de três partes: uma deixa que dispara o comportamento, uma rotina que se repete quase no automático e uma recompensa que faz o cérebro querer voltar ali. Quem tenta mudar apenas pela força de vontade briga contra esse circuito inteiro. O caminho mais promissor, segundo ele, é observar a deixa e a recompensa com atenção e trocar só a rotina do meio. Se o celular aparece na mão toda vez que uma tarefa emperra, o que se busca talvez seja uma pausa, não a notícia. A pausa pode vir de outro jeito.",
+    "Duhigg também fala dos hábitos que puxam outros consigo. Às vezes uma mudança pequena, bem escolhida, reorganiza o resto do dia sem alarde: arrumar a mesa antes de sair, separar a primeira hora para o processo mais difícil, fechar o computador num horário fixo. Não é preciso reformar a vida inteira em janeiro. Basta acertar o primeiro dominó.",
+    "Oliver Burkeman traz um alívio diferente. Ele observa que muitas resoluções nascem de uma fantasia de controle, a ideia de que, com o sistema certo, finalmente daremos conta de tudo. Como esse dia não chega, vivemos adiando a vida para depois da organização perfeita. A proposta dele é mais humilde e, por isso mesmo, mais leve: aceitar que o tempo é limitado, escolher pouca coisa e começar hoje, de forma imperfeita, em vez de esperar o momento ideal.",
+    "Mark Manson acrescenta uma pergunta que costuma ficar de fora das listas. Em vez de perguntar o que queremos conquistar, ele sugere perguntar que esforço estamos dispostos a sustentar. Todo mundo quer o resultado; poucos querem o desconforto diário que vem junto. Uma promessa honesta já nasce sabendo qual será a parte chata e decide encará-la mesmo assim.",
+    "No serviço público, onde os prazos não respeitam calendário e janeiro costuma chegar com a mesma pilha de dezembro, essas ideias cabem bem. Um hábito pequeno, repetido na manhã de trabalho, vale mais do que um plano grandioso que depende de um ano tranquilo que não virá. Talvez a melhor resolução seja aquela que cabe numa manhã comum como esta.",
+    "Comece pelo que já existe. Observe um hábito que você repete sem perceber, descubra o que ele entrega e pergunte se há um jeito mais gentil de receber a mesma coisa. Mudar devagar também é mudar."
+  ],
+  "destaque": "Talvez a melhor resolução seja aquela que cabe numa manhã comum como esta.",
+  "autores": [
+    {
+      "nome": "Charles Duhigg",
+      "campo": "Jornalismo e comportamento",
+      "ideia": "Hábitos funcionam como um circuito de deixa, rotina e recompensa; mudar a rotina mantendo a deixa e a recompensa é mais eficaz do que lutar só com força de vontade."
+    },
+    {
+      "nome": "Oliver Burkeman",
+      "campo": "Tempo e finitude",
+      "ideia": "A busca por controle total adia a vida; aceitar limites permite escolher pouco e começar agora, mesmo de forma imperfeita."
+    },
+    {
+      "nome": "Mark Manson",
+      "campo": "Comportamento e valores",
+      "ideia": "Mais importante do que o que desejamos conquistar é o esforço que estamos dispostos a sustentar no caminho."
+    }
+  ],
+  "pratica": [
+    "Escolha um hábito que você repete sem pensar e anote, numa linha, qual é a deixa e qual é a recompensa dele.",
+    "Defina uma única mudança pequena para começar amanhã, algo que caiba em cinco minutos de uma manhã comum.",
+    "Reserve uma noite fixa por semana sem redes sociais em janeiro e marque essa noite na agenda desde já.",
+    "Ao escrever qualquer resolução, acrescente ao lado qual será a parte chata que você aceita enfrentar."
+  ],
+  "pergunta": "Qual gesto pequeno, repetido toda manhã, mudaria o seu ano mais do que qualquer grande promessa?",
+  "leituras": [
+    {
+      "autor": "Charles Duhigg",
+      "obra": "O poder do hábito"
+    },
+    {
+      "autor": "Oliver Burkeman",
+      "obra": "Quatro mil semanas"
+    },
+    {
+      "autor": "Mark Manson",
+      "obra": "A sutil arte de ligar o f*da-se"
+    }
+  ],
+  "imagem": "manha",
+  "gerado_em": "2026-12-30T08:15:00-03:00",
+  "audio": "audio/2026-12-30-manha.mp3",
+  "audio_duracao": "3:22"
+}
