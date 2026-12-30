@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-30-tarde",
+    "data": "2026-12-30",
+    "turno": "tarde",
+    "tema": "Encerramentos",
+    "titulo": "Fechar o ano antes de abrir o próximo",
+    "autores": [
+      "Byung-Chul Han",
+      "Susan Cain",
+      "Frei Betto"
+    ]
+  },
+  {
     "id": "2026-12-30-manha",
     "data": "2026-12-30",
     "turno": "manha",
