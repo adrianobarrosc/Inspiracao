@@ -1,57 +1,65 @@
 {
-  "id": "2026-12-30-tarde",
-  "data": "2026-12-30",
-  "turno": "tarde",
-  "data_extenso": "Quarta-feira, 30 de dezembro de 2026",
-  "tema": "Encerramentos",
-  "titulo": "Fechar o ano antes de abrir o próximo",
-  "linha_fina": "Antes de correr para janeiro, vale dar ao ano que termina o direito a um fim de verdade.",
+  "id": "2026-12-31-manha",
+  "data": "2026-12-31",
+  "turno": "manha",
+  "data_extenso": "Quinta-feira, 31 de dezembro de 2026",
+  "tema": "Propósito",
+  "titulo": "Um porquê para atravessar a virada",
+  "linha_fina": "Na última manhã do ano, em vez de uma lista de metas, vale escolher a razão que vai sustentar os próximos começos.",
   "texto": [
-    "Nesta altura de dezembro, o calendário parece ter pressa. Mal o ano chega ao fim e já estamos falando do próximo: metas, planejamento, o que vai mudar em janeiro. Os processos continuam chegando, os prazos não respeitam festas, e a passagem de um ano para o outro corre o risco de ser só mais uma virada de página feita no automático. Termina, mas não se encerra.",
-    "Byung-Chul Han tem uma observação que ajuda a ver esse detalhe. Para ele, o nosso tempo anda fragmentado, feito de pontos soltos que se sucedem sem formar uma história. As coisas não terminam, apenas param, interrompidas pela próxima demanda. Falta aquilo que dá ao tempo um certo perfume: a sensação de que algo chegou ao seu fim, foi concluído, e por isso pode ser deixado para trás. Quando nada se conclui, tudo continua pendente por dentro, mesmo o que já passou.",
-    "Encerrar, nesse sentido, é um gesto ativo. Não é só esperar a meia-noite do dia trinta e um. É olhar para o que aconteceu e dar a cada coisa um lugar: o que deu certo, o que doeu, o que ficou pela metade e precisa ser assumido como inacabado, sem drama. No trabalho jurídico, isso tem um paralelo conhecido. Um processo bem arquivado não é aquele que simplesmente saiu da mesa, mas aquele em que se registrou o que foi decidido e por quê. Com o ano, vale o mesmo cuidado.",
-    "Susan Cain escreve sobre os sentimentos agridoces, aqueles em que alegria e tristeza aparecem juntas. Ela sugere que os finais costumam despertar exatamente isso, e que essa mistura não é defeito. A consciência de que algo acaba tende a tornar mais nítido o que ele teve de bom, e muitas vezes nos aproxima das pessoas. Por isso a última tarde de trabalho do ano pode ter um sabor diferente: um pouco de alívio, um pouco de saudade antecipada, um pouco de vontade de agradecer.",
-    "É aí que entra a dimensão da convivência. Frei Betto insiste, em muitos dos seus escritos, que ninguém se faz sozinho, e que a vida em comum se sustenta em gestos pequenos de reconhecimento. Um ano de trabalho também é obra coletiva: o colega que revisou um parecer às pressas, a equipe que segurou uma semana difícil, quem atendeu o telefone quando você não podia. Fechar bem o ano inclui dizer isso em voz alta, ainda que numa mensagem curta.",
-    "Nada disso exige um grande ritual. Basta reservar um tempo, mesmo breve, para que o ano termine de fato antes que o próximo comece. Quem encerra com calma não carrega para janeiro tudo o que ficou em aberto. Carrega só o que escolheu levar.",
-    "E talvez a melhor preparação para o ano novo seja justamente essa: deixar o velho terminar direito."
+    "A última manhã do ano tem uma luz própria. A repartição costuma estar mais vazia, os telefones tocam menos, e mesmo quem está trabalhando sente que o dia pertence um pouco a outra coisa. É comum aproveitar essa brecha para fazer listas: o que mudar, o que conquistar, o que finalmente resolver em janeiro. As listas têm seu valor, mas muitas delas não chegam a fevereiro. Talvez porque comecem pelo lugar errado.",
+    "Simon Sinek ficou conhecido por insistir numa ordem simples: antes de decidir o que fazer e como fazer, vale saber por que se faz. Ele observa que pessoas e equipes que agem a partir de uma razão clara costumam atravessar melhor os períodos difíceis, porque não dependem só do entusiasmo do começo. Em outro momento, Sinek propõe olhar a vida e o trabalho como um jogo que não tem linha de chegada, em que o objetivo não é vencer o ano, mas continuar jogando bem. A virada do calendário, vista assim, não é um placar final. É só uma mudança de quadra.",
+    "Para quem trabalha no serviço público, essa pergunta tem uma resposta que às vezes fica esquecida debaixo dos prazos. Um parecer sobre uma obra, um despacho sobre um contrato, uma resposta a uma consulta de outra secretaria: por trás de cada um há uma rua que vai ser pavimentada, uma ponte que precisa de reparo, uma comunidade esperando uma decisão bem fundamentada. Lembrar disso não diminui o cansaço, mas dá a ele um endereço.",
+    "Brené Brown, nos seus estudos sobre liderança e coragem, sugere um exercício que combina bem com esta manhã. Em vez de dezenas de princípios, escolher apenas um ou dois valores centrais e torná-los concretos: dizer quais comportamentos mostram que você está vivendo aquele valor e quais mostram que se afastou dele. Ela argumenta que valores que ninguém consegue descrever em ações viram enfeite. Já um valor traduzido em gestos funciona como bússola nos dias em que a pressão aperta.",
+    "Rick Rubin acrescenta um cuidado delicado. Ao falar do processo criativo, ele defende que a gente se aproxime das coisas com a mente de quem está começando, sem a pressa de já saber o resultado. Para ele, a atenção ao presente é a matéria-prima de qualquer obra, e isso vale também para uma vida. Aplicado à virada do ano, o conselho é generoso: o porquê não precisa vir com um plano completo. Ele pode ser uma direção, uma disposição, uma forma de olhar para os dias que virão.",
+    "Por isso, talvez a melhor tarefa desta manhã não seja escrever metas, mas uma frase. Algo como: no próximo ano, quero trabalhar e conviver de um jeito que. E completar com sinceridade. Uma razão bem escolhida costuma durar mais do que qualquer resolução, porque não se quebra no primeiro tropeço.",
+    "Amanhã é feriado, e um dia de folga é uma boa ocasião para deixar essa frase assentar. Sem telas, sem pressa, sem a obrigação de provar nada. O ano novo começa melhor quando a gente sabe para que está entrando nele."
   ],
-  "destaque": "Quem encerra com calma não carrega para janeiro tudo o que ficou em aberto. Carrega só o que escolheu levar.",
+  "destaque": "Uma razão bem escolhida costuma durar mais do que qualquer resolução, porque não se quebra no primeiro tropeço.",
   "autores": [
     {
-      "nome": "Byung-Chul Han",
-      "campo": "Filosofia",
-      "ideia": "O tempo contemporâneo se fragmenta em pontos soltos; as coisas param sem se concluir, e por isso nada parece realmente terminar."
+      "nome": "Simon Sinek",
+      "campo": "Liderança",
+      "ideia": "Agir a partir de um porquê claro sustenta pessoas e equipes além do entusiasmo inicial, e a vida pode ser vista como um jogo sem linha de chegada."
     },
     {
-      "nome": "Susan Cain",
-      "campo": "Psicologia e comportamento",
-      "ideia": "Os finais despertam sentimentos agridoces, e essa mistura de alegria e tristeza torna mais nítido o valor do que vivemos e nos aproxima dos outros."
+      "nome": "Brené Brown",
+      "campo": "Pesquisa social",
+      "ideia": "Escolher um ou dois valores centrais e traduzi-los em comportamentos concretos transforma princípios em bússola."
     },
     {
-      "nome": "Frei Betto",
-      "campo": "Educação popular e ética",
-      "ideia": "Ninguém se faz sozinho: a convivência se sustenta em gestos pequenos de reconhecimento entre as pessoas."
+      "nome": "Rick Rubin",
+      "campo": "Música e criatividade",
+      "ideia": "Aproximar-se das coisas com mente de iniciante e atenção ao presente é a matéria-prima de qualquer obra, inclusive de uma vida."
     }
   ],
   "pratica": [
-    "Escreva três linhas sobre 2026: uma coisa que deu certo, uma que pesou e uma que você decide deixar inacabada sem culpa.",
-    "Antes de sair hoje, organize a mesa ou a pasta de trabalho e registre numa nota onde parou cada assunto que vai continuar em janeiro.",
-    "Mande uma mensagem curta de agradecimento a um colega que fez diferença no seu ano, dizendo exatamente o que ele fez.",
-    "À noite, escolha uma única coisa deste ano que você quer levar para o próximo e diga isso a alguém de casa."
+    "Complete por escrito a frase: no próximo ano, quero trabalhar e conviver de um jeito que.",
+    "Escolha um ou dois valores para 2027 e anote, para cada um, um gesto que mostra que você o está vivendo no trabalho.",
+    "Antes de encerrar o expediente, pense em um processo deste ano e lembre quem foi beneficiado por ele do outro lado da mesa.",
+    "Aproveite o feriado de amanhã para passar o dia inteiro sem internet e deixar a sua frase assentar com calma."
   ],
-  "pergunta": "O que do ano de 2026 você ainda não deixou terminar, e o que precisa acontecer para que ele termine de verdade?",
+  "pergunta": "Se você pudesse levar para o próximo ano apenas uma razão para fazer o que faz, qual seria?",
   "leituras": [
     {
-      "autor": "Byung-Chul Han",
-      "obra": "O aroma do tempo"
+      "autor": "Simon Sinek",
+      "obra": "Comece pelo porquê"
     },
     {
-      "autor": "Susan Cain",
-      "obra": "O poder do agridoce"
+      "autor": "Simon Sinek",
+      "obra": "O jogo infinito"
+    },
+    {
+      "autor": "Brené Brown",
+      "obra": "A coragem para liderar"
+    },
+    {
+      "autor": "Rick Rubin",
+      "obra": "O ato criativo"
     }
   ],
-  "imagem": "tarde",
-  "gerado_em": "2026-12-30T14:20:00-03:00",
-  "audio": "audio/2026-12-30-tarde.mp3",
-  "audio_duracao": "3:04"
+  "imagem": "manha",
+  "gerado_em": "2026-12-31T08:15:00-03:00",
+  "audio": "audio/2026-12-31-manha.mp3",
+  "audio_duracao": "3:09"
 }

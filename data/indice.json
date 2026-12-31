@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-31-manha",
+    "data": "2026-12-31",
+    "turno": "manha",
+    "tema": "Propósito",
+    "titulo": "Um porquê para atravessar a virada",
+    "autores": [
+      "Simon Sinek",
+      "Brené Brown",
+      "Rick Rubin"
+    ]
+  },
+  {
     "id": "2026-12-30-tarde",
     "data": "2026-12-30",
     "turno": "tarde",
