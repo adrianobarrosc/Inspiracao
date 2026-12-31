@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-31-tarde",
+    "data": "2026-12-31",
+    "turno": "tarde",
+    "tema": "Recomeço",
+    "titulo": "Recomeçar sem apagar o que foi vivido",
+    "autores": [
+      "Nassim Nicholas Taleb",
+      "Rutger Bregman",
+      "bell hooks"
+    ]
+  },
+  {
     "id": "2026-12-31-manha",
     "data": "2026-12-31",
     "turno": "manha",

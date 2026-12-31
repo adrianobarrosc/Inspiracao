@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-31-tarde",
+  "data": "2026-12-31",
+  "turno": "tarde",
+  "data_extenso": "Quinta-feira, 31 de dezembro de 2026",
+  "tema": "Recomeço",
+  "titulo": "Recomeçar sem apagar o que foi vivido",
+  "linha_fina": "Na última tarde do ano, o convite é entrar em janeiro com o que o ano ensinou, e não como se ele nunca tivesse existido.",
+  "texto": [
+    "A última tarde do ano costuma chegar com um silêncio diferente. Os processos esperam janeiro, as mensagens rareiam, e sobra um pouco de espaço para olhar para trás. Nesse espaço, é fácil cair em dois extremos: fazer um inventário só das falhas ou fingir que nada pesou. Há um terceiro caminho, mais sereno, que é perguntar o que este ano deixou de material útil para o próximo, inclusive nas partes que doeram.",
+    "Nassim Nicholas Taleb ajuda a pensar nisso. Ele chama de antifrágeis as coisas que não apenas resistem aos choques, mas melhoram com eles, como um músculo que se fortalece com o esforço ou um sistema que aprende com cada pequeno erro. Taleb também valoriza o que chama de via negativa: muitas vezes a vida melhora mais pelo que tiramos do que pelo que acrescentamos. Um ano difícil, visto assim, não é só uma conta a pagar. Pode ser o lugar onde aprendemos o que já não precisamos carregar.",
+    "No trabalho jurídico de uma secretaria, isso tem um rosto concreto. Aquele parecer que voltou com questionamentos ensinou a fundamentar melhor. O prazo que apertou mostrou qual etapa do fluxo vivia travando. A reunião tensa revelou quem segura a mão do outro quando a pressão sobe. Nada disso precisa ser romantizado. Mas também não precisa ser jogado fora junto com o calendário velho.",
+    "Rutger Bregman oferece um contrapeso importante a esse balanço. Ele reúne histórias e estudos para argumentar que, ao contrário do que costumamos supor, a maioria das pessoas tende à cooperação e à decência, especialmente quando as coisas dão errado. Em momentos de crise, diz ele, o que mais se vê não é o caos de cada um por si, mas gente ajudando gente. Talvez valha conferir isso no próprio ano: quando a situação apertou, quem apareceu? Muitas vezes a resposta é mais generosa do que a nossa memória cansada admite.",
+    "bell hooks leva essa conversa para dentro de casa e da convivência. Ela insistia que o amor não é apenas um sentimento que acontece com a gente, mas uma prática, feita de escolhas repetidas: cuidado, respeito, responsabilidade, confiança. Para ela, amar é um verbo, e um verbo se conjuga nos dias comuns. Isso tira o peso da noite de hoje ter que ser perfeita. A virada não precisa de grandes declarações. Precisa de presença, de alguém que escuta de verdade, de uma mesa onde cada um se sinta bem-vindo.",
+    "Juntando essas três vozes, recomeçar fica menos parecido com apagar e mais parecido com aproveitar. Não se trata de começar do zero, como se os doze meses não tivessem acontecido. Trata-se de entrar em janeiro com o que o ano ensinou, mais leve do que se saiu de janeiro passado, porque algumas coisas ficaram pelo caminho e algumas pessoas se mostraram mais perto do que pareciam.",
+    "Por isso, antes de fechar a última pasta do ano, vale fazer um gesto simples: separar o que fica e o que vai. O que fica merece ser nomeado e agradecido. O que vai merece ser solto sem drama. E a noite pode ser só isso, uma travessia feita em boa companhia."
+  ],
+  "destaque": "Recomeçar fica menos parecido com apagar e mais parecido com aproveitar.",
+  "autores": [
+    {
+      "nome": "Nassim Nicholas Taleb",
+      "campo": "Ensaísmo e risco",
+      "ideia": "Algumas coisas se fortalecem com os choques, e muitas vezes melhoramos mais tirando o que sobra do que acrescentando."
+    },
+    {
+      "nome": "Rutger Bregman",
+      "campo": "História",
+      "ideia": "A maioria das pessoas tende à cooperação e à decência, sobretudo quando as coisas dão errado."
+    },
+    {
+      "nome": "bell hooks",
+      "campo": "Pensamento crítico e educação",
+      "ideia": "O amor é uma prática feita de escolhas repetidas de cuidado, respeito, responsabilidade e confiança."
+    }
+  ],
+  "pratica": [
+    "Escreva duas colunas curtas sobre 2026: o que fica com você e o que você decide deixar ir.",
+    "Lembre de um momento difícil do ano no trabalho e anote, numa linha, o que ele ensinou que você vai usar em janeiro.",
+    "Pense em quem apareceu quando a situação apertou e diga a essa pessoa, ainda hoje, que você reparou.",
+    "Na virada, escolha escutar alguém de verdade por alguns minutos, sem pressa de responder."
+  ],
+  "pergunta": "Do que este ano te ensinou, o que você quer levar inteiro para o próximo, e o que já pode ficar para trás?",
+  "leituras": [
+    {
+      "autor": "Nassim Nicholas Taleb",
+      "obra": "Antifrágil"
+    },
+    {
+      "autor": "Rutger Bregman",
+      "obra": "Humanidade: uma história otimista do homem"
+    },
+    {
+      "autor": "bell hooks",
+      "obra": "Tudo sobre o amor: novas perspectivas"
+    }
+  ],
+  "imagem": "tarde",
+  "gerado_em": "2026-12-31T14:20:00-03:00",
+  "audio": "audio/2026-12-31-tarde.mp3",
+  "audio_duracao": "3:23"
+}

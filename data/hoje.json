@@ -1,65 +1,61 @@
 {
-  "id": "2026-12-31-manha",
+  "id": "2026-12-31-tarde",
   "data": "2026-12-31",
-  "turno": "manha",
+  "turno": "tarde",
   "data_extenso": "Quinta-feira, 31 de dezembro de 2026",
-  "tema": "Propósito",
-  "titulo": "Um porquê para atravessar a virada",
-  "linha_fina": "Na última manhã do ano, em vez de uma lista de metas, vale escolher a razão que vai sustentar os próximos começos.",
+  "tema": "Recomeço",
+  "titulo": "Recomeçar sem apagar o que foi vivido",
+  "linha_fina": "Na última tarde do ano, o convite é entrar em janeiro com o que o ano ensinou, e não como se ele nunca tivesse existido.",
   "texto": [
-    "A última manhã do ano tem uma luz própria. A repartição costuma estar mais vazia, os telefones tocam menos, e mesmo quem está trabalhando sente que o dia pertence um pouco a outra coisa. É comum aproveitar essa brecha para fazer listas: o que mudar, o que conquistar, o que finalmente resolver em janeiro. As listas têm seu valor, mas muitas delas não chegam a fevereiro. Talvez porque comecem pelo lugar errado.",
-    "Simon Sinek ficou conhecido por insistir numa ordem simples: antes de decidir o que fazer e como fazer, vale saber por que se faz. Ele observa que pessoas e equipes que agem a partir de uma razão clara costumam atravessar melhor os períodos difíceis, porque não dependem só do entusiasmo do começo. Em outro momento, Sinek propõe olhar a vida e o trabalho como um jogo que não tem linha de chegada, em que o objetivo não é vencer o ano, mas continuar jogando bem. A virada do calendário, vista assim, não é um placar final. É só uma mudança de quadra.",
-    "Para quem trabalha no serviço público, essa pergunta tem uma resposta que às vezes fica esquecida debaixo dos prazos. Um parecer sobre uma obra, um despacho sobre um contrato, uma resposta a uma consulta de outra secretaria: por trás de cada um há uma rua que vai ser pavimentada, uma ponte que precisa de reparo, uma comunidade esperando uma decisão bem fundamentada. Lembrar disso não diminui o cansaço, mas dá a ele um endereço.",
-    "Brené Brown, nos seus estudos sobre liderança e coragem, sugere um exercício que combina bem com esta manhã. Em vez de dezenas de princípios, escolher apenas um ou dois valores centrais e torná-los concretos: dizer quais comportamentos mostram que você está vivendo aquele valor e quais mostram que se afastou dele. Ela argumenta que valores que ninguém consegue descrever em ações viram enfeite. Já um valor traduzido em gestos funciona como bússola nos dias em que a pressão aperta.",
-    "Rick Rubin acrescenta um cuidado delicado. Ao falar do processo criativo, ele defende que a gente se aproxime das coisas com a mente de quem está começando, sem a pressa de já saber o resultado. Para ele, a atenção ao presente é a matéria-prima de qualquer obra, e isso vale também para uma vida. Aplicado à virada do ano, o conselho é generoso: o porquê não precisa vir com um plano completo. Ele pode ser uma direção, uma disposição, uma forma de olhar para os dias que virão.",
-    "Por isso, talvez a melhor tarefa desta manhã não seja escrever metas, mas uma frase. Algo como: no próximo ano, quero trabalhar e conviver de um jeito que. E completar com sinceridade. Uma razão bem escolhida costuma durar mais do que qualquer resolução, porque não se quebra no primeiro tropeço.",
-    "Amanhã é feriado, e um dia de folga é uma boa ocasião para deixar essa frase assentar. Sem telas, sem pressa, sem a obrigação de provar nada. O ano novo começa melhor quando a gente sabe para que está entrando nele."
+    "A última tarde do ano costuma chegar com um silêncio diferente. Os processos esperam janeiro, as mensagens rareiam, e sobra um pouco de espaço para olhar para trás. Nesse espaço, é fácil cair em dois extremos: fazer um inventário só das falhas ou fingir que nada pesou. Há um terceiro caminho, mais sereno, que é perguntar o que este ano deixou de material útil para o próximo, inclusive nas partes que doeram.",
+    "Nassim Nicholas Taleb ajuda a pensar nisso. Ele chama de antifrágeis as coisas que não apenas resistem aos choques, mas melhoram com eles, como um músculo que se fortalece com o esforço ou um sistema que aprende com cada pequeno erro. Taleb também valoriza o que chama de via negativa: muitas vezes a vida melhora mais pelo que tiramos do que pelo que acrescentamos. Um ano difícil, visto assim, não é só uma conta a pagar. Pode ser o lugar onde aprendemos o que já não precisamos carregar.",
+    "No trabalho jurídico de uma secretaria, isso tem um rosto concreto. Aquele parecer que voltou com questionamentos ensinou a fundamentar melhor. O prazo que apertou mostrou qual etapa do fluxo vivia travando. A reunião tensa revelou quem segura a mão do outro quando a pressão sobe. Nada disso precisa ser romantizado. Mas também não precisa ser jogado fora junto com o calendário velho.",
+    "Rutger Bregman oferece um contrapeso importante a esse balanço. Ele reúne histórias e estudos para argumentar que, ao contrário do que costumamos supor, a maioria das pessoas tende à cooperação e à decência, especialmente quando as coisas dão errado. Em momentos de crise, diz ele, o que mais se vê não é o caos de cada um por si, mas gente ajudando gente. Talvez valha conferir isso no próprio ano: quando a situação apertou, quem apareceu? Muitas vezes a resposta é mais generosa do que a nossa memória cansada admite.",
+    "bell hooks leva essa conversa para dentro de casa e da convivência. Ela insistia que o amor não é apenas um sentimento que acontece com a gente, mas uma prática, feita de escolhas repetidas: cuidado, respeito, responsabilidade, confiança. Para ela, amar é um verbo, e um verbo se conjuga nos dias comuns. Isso tira o peso da noite de hoje ter que ser perfeita. A virada não precisa de grandes declarações. Precisa de presença, de alguém que escuta de verdade, de uma mesa onde cada um se sinta bem-vindo.",
+    "Juntando essas três vozes, recomeçar fica menos parecido com apagar e mais parecido com aproveitar. Não se trata de começar do zero, como se os doze meses não tivessem acontecido. Trata-se de entrar em janeiro com o que o ano ensinou, mais leve do que se saiu de janeiro passado, porque algumas coisas ficaram pelo caminho e algumas pessoas se mostraram mais perto do que pareciam.",
+    "Por isso, antes de fechar a última pasta do ano, vale fazer um gesto simples: separar o que fica e o que vai. O que fica merece ser nomeado e agradecido. O que vai merece ser solto sem drama. E a noite pode ser só isso, uma travessia feita em boa companhia."
   ],
-  "destaque": "Uma razão bem escolhida costuma durar mais do que qualquer resolução, porque não se quebra no primeiro tropeço.",
+  "destaque": "Recomeçar fica menos parecido com apagar e mais parecido com aproveitar.",
   "autores": [
     {
-      "nome": "Simon Sinek",
-      "campo": "Liderança",
-      "ideia": "Agir a partir de um porquê claro sustenta pessoas e equipes além do entusiasmo inicial, e a vida pode ser vista como um jogo sem linha de chegada."
+      "nome": "Nassim Nicholas Taleb",
+      "campo": "Ensaísmo e risco",
+      "ideia": "Algumas coisas se fortalecem com os choques, e muitas vezes melhoramos mais tirando o que sobra do que acrescentando."
     },
     {
-      "nome": "Brené Brown",
-      "campo": "Pesquisa social",
-      "ideia": "Escolher um ou dois valores centrais e traduzi-los em comportamentos concretos transforma princípios em bússola."
+      "nome": "Rutger Bregman",
+      "campo": "História",
+      "ideia": "A maioria das pessoas tende à cooperação e à decência, sobretudo quando as coisas dão errado."
     },
     {
-      "nome": "Rick Rubin",
-      "campo": "Música e criatividade",
-      "ideia": "Aproximar-se das coisas com mente de iniciante e atenção ao presente é a matéria-prima de qualquer obra, inclusive de uma vida."
+      "nome": "bell hooks",
+      "campo": "Pensamento crítico e educação",
+      "ideia": "O amor é uma prática feita de escolhas repetidas de cuidado, respeito, responsabilidade e confiança."
     }
   ],
   "pratica": [
-    "Complete por escrito a frase: no próximo ano, quero trabalhar e conviver de um jeito que.",
-    "Escolha um ou dois valores para 2027 e anote, para cada um, um gesto que mostra que você o está vivendo no trabalho.",
-    "Antes de encerrar o expediente, pense em um processo deste ano e lembre quem foi beneficiado por ele do outro lado da mesa.",
-    "Aproveite o feriado de amanhã para passar o dia inteiro sem internet e deixar a sua frase assentar com calma."
+    "Escreva duas colunas curtas sobre 2026: o que fica com você e o que você decide deixar ir.",
+    "Lembre de um momento difícil do ano no trabalho e anote, numa linha, o que ele ensinou que você vai usar em janeiro.",
+    "Pense em quem apareceu quando a situação apertou e diga a essa pessoa, ainda hoje, que você reparou.",
+    "Na virada, escolha escutar alguém de verdade por alguns minutos, sem pressa de responder."
   ],
-  "pergunta": "Se você pudesse levar para o próximo ano apenas uma razão para fazer o que faz, qual seria?",
+  "pergunta": "Do que este ano te ensinou, o que você quer levar inteiro para o próximo, e o que já pode ficar para trás?",
   "leituras": [
     {
-      "autor": "Simon Sinek",
-      "obra": "Comece pelo porquê"
+      "autor": "Nassim Nicholas Taleb",
+      "obra": "Antifrágil"
     },
     {
-      "autor": "Simon Sinek",
-      "obra": "O jogo infinito"
+      "autor": "Rutger Bregman",
+      "obra": "Humanidade: uma história otimista do homem"
     },
     {
-      "autor": "Brené Brown",
-      "obra": "A coragem para liderar"
-    },
-    {
-      "autor": "Rick Rubin",
-      "obra": "O ato criativo"
+      "autor": "bell hooks",
+      "obra": "Tudo sobre o amor: novas perspectivas"
     }
   ],
-  "imagem": "manha",
-  "gerado_em": "2026-12-31T08:15:00-03:00",
-  "audio": "audio/2026-12-31-manha.mp3",
-  "audio_duracao": "3:09"
+  "imagem": "tarde",
+  "gerado_em": "2026-12-31T14:20:00-03:00",
+  "audio": "audio/2026-12-31-tarde.mp3",
+  "audio_duracao": "3:23"
 }
