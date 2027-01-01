@@ -1,5 +1,17 @@
 [
   {
+    "id": "2027-01-01-tarde",
+    "data": "2027-01-01",
+    "turno": "tarde",
+    "tema": "Serenidade",
+    "titulo": "Nem todo alarme pede uma corrida",
+    "autores": [
+      "Robert M. Sapolsky",
+      "Ethan Kross",
+      "Anna Lembke"
+    ]
+  },
+  {
     "id": "2027-01-01-manha",
     "data": "2027-01-01",
     "turno": "manha",

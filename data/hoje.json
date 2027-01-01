@@ -1,61 +1,61 @@
 {
-  "id": "2027-01-01-manha",
+  "id": "2027-01-01-tarde",
   "data": "2027-01-01",
-  "turno": "manha",
+  "turno": "tarde",
   "data_extenso": "Sexta-feira, 1 de janeiro de 2027",
-  "tema": "Aprendizado",
-  "titulo": "Um ano para ser aprendiz de novo",
-  "linha_fina": "Na primeira manhã do ano, em vez de uma meta a conquistar, vale escolher algo que você topa aprender do zero.",
+  "tema": "Serenidade",
+  "titulo": "Nem todo alarme pede uma corrida",
+  "linha_fina": "O corpo sabe se defender de um perigo real. O difícil é ensiná-lo a desligar o alarme quando o perigo é só uma lembrança ou uma suposição.",
   "texto": [
-    "O primeiro dia do ano quase sempre amanhece devagar. A cidade acorda tarde, as ruas ficam mais quietas, e não há expediente esperando. É uma manhã boa para uma pergunta diferente das resoluções de costume. Em vez de perguntar o que você quer conquistar em 2027, vale perguntar: o que você gostaria de aprender?",
-    "Richard Feynman passou a vida tratando a curiosidade como uma forma de alegria. Ele falava do prazer de descobrir como as coisas funcionam e dizia que não se incomodava em não saber; achava mais interessante conviver com dúvidas do que se agarrar a respostas que podiam estar erradas. Para ele, o teste de que alguém tinha aprendido algo era conseguir explicá-lo em palavras simples. Quando a explicação travava, não era motivo de vergonha, era um mapa mostrando exatamente onde continuar estudando.",
-    "Adam Grant, ao escrever sobre potencial, propõe mudar a pergunta que costumamos fazer sobre as pessoas, inclusive sobre nós mesmos. O que importa, segundo ele, não é de onde alguém parte, mas até onde consegue chegar. E o que faz diferença nesse caminho não é um talento escondido, mas algumas disposições que se cultivam: tomar a iniciativa de buscar o que não se sabe, aceitar o desconforto de parecer desajeitado no começo, tratar o erro como informação. Grant observa que muita gente evita justamente o método de aprendizado que mais funciona, porque ele é o menos confortável.",
-    "Malcolm Gladwell chega a uma conclusão vizinha por outro caminho. Ao contar histórias de pessoas consideradas fora de série, ele mostra que por trás do brilho quase sempre há anos de prática, oportunidades que se somaram e um contexto que permitiu insistir. A lição não é que tudo depende de sorte, nem que basta esforço. É que aprender de verdade leva tempo, e que o tempo investido com constância rende mais do que o gênio que aparece de uma vez.",
-    "No trabalho jurídico do serviço público, essa atitude de aprendiz é menos um luxo do que uma necessidade. As normas mudam, surgem entendimentos novos dos tribunais e dos órgãos de controle, cada contrato de obra traz uma situação que o anterior não trazia. O parecer mais seguro raramente é o de quem acha que já sabe tudo. Costuma ser o de quem ainda se dá ao trabalho de conferir, de perguntar ao colega que conhece melhor o assunto, de reler a norma antes de citá-la de cabeça.",
-    "Talvez por isso a melhor resolução para hoje seja pequena e curiosa. Escolher um assunto, do trabalho ou da vida, em que você topa ser iniciante outra vez. Pode ser um tema jurídico que sempre pareceu nebuloso, um instrumento musical, uma língua, uma receita de família. Não precisa virar meta com prazo e planilha. Precisa apenas de um primeiro passo e da permissão para ser ruim nele por um tempo.",
-    "Ser aprendiz é uma forma de continuar jovem por dentro sem fingir que não se sabe nada. É olhar para o ano que começa e enxergar nele, antes de tudo, um lugar para crescer."
+    "O primeiro dia do ano costuma ter uma calma curiosa. As ruas ficam mais vazias, o telefone toca menos, ninguém espera resposta imediata. E, mesmo assim, muita gente sente uma inquietação difusa no meio da tarde: a lembrança dos processos que esperam na volta, a lista de metas que ainda nem foi escrita, a sensação de que o descanso está passando rápido demais. O corpo está no sofá, mas alguma parte de nós já chegou à segunda-feira.",
+    "O neurocientista Robert M. Sapolsky ajuda a entender esse descompasso com uma imagem simples. Uma zebra perseguida por um leão aciona uma resposta de estresse poderosa, que acelera o coração e põe toda a energia nas pernas. Quando o perigo passa, o sistema desliga e ela volta a pastar. Nós temos o mesmo mecanismo, mas com um detalhe: conseguimos ligá-lo apenas pensando. Uma reunião daqui a três dias, um prazo que talvez aperte, uma conversa que ainda nem aconteceu. O alarme feito para segundos de perigo fica tocando por semanas, e é esse toque contínuo, mais do que o susto, que desgasta.",
+    "Se o gatilho muitas vezes é um pensamento, parte da saída também passa por ele. O psicólogo Ethan Kross estuda a conversa interna que todos mantemos, aquela voz que ora ajuda a planejar, ora gira em círculos sobre o mesmo problema. Uma das ferramentas que ele descreve é ganhar distância: falar consigo mesmo pelo próprio nome, como quem aconselha um amigo, ou imaginar como aquela preocupação vai parecer daqui a um ano. Não se trata de negar o problema, e sim de sair de dentro dele por alguns instantes, o suficiente para ver o tamanho real das coisas.",
+    "Há ainda um obstáculo mais miúdo, que mora no bolso. A psiquiatra Anna Lembke descreve como os estímulos rápidos e frequentes mantêm o cérebro em estado de busca, sempre à espera da próxima pequena recompensa. Depois de uma tarde rolando notícias e mensagens, raramente nos sentimos serenos; ficamos agitados, com a atenção picotada. A serenidade pede o contrário: intervalos sem estímulo, em que o sistema tem tempo de voltar ao ponto de equilíbrio.",
+    "Juntas, essas ideias desenham uma serenidade menos mística e mais prática. Ela não depende de uma vida sem problemas, coisa que nenhum servidor público com uma pilha de pareceres conhece. Depende de reconhecer quando o alarme está tocando por uma ameaça real e quando está tocando por hábito. O prazo de amanhã merece atenção amanhã; hoje, ele pode esperar numa anotação, fora da cabeça.",
+    "Talvez seja esse o melhor uso de um feriado como este: treinar o desligamento. Perceber o momento em que a mente corre para a segunda-feira e trazê-la de volta, sem bronca, para a mesa, para a conversa, para a luz da tarde. Cada vez que isso acontece, o corpo aprende um pouco que nem todo alarme pede uma corrida.",
+    "E, quando o expediente voltar, a mesma habilidade continua valendo. Diante de um despacho urgente ou de um e-mail atravessado, a pergunta serena não é como fazer tudo agora, e sim o que, de fato, precisa de resposta neste momento e o que pode ser tratado com calma no tempo certo."
   ],
-  "destaque": "O parecer mais seguro raramente é o de quem acha que já sabe tudo.",
+  "destaque": "O prazo de amanhã merece atenção amanhã; hoje, ele pode esperar numa anotação, fora da cabeça.",
   "autores": [
     {
-      "nome": "Richard Feynman",
-      "campo": "Física",
-      "ideia": "A curiosidade é uma fonte de alegria, não saber é um bom ponto de partida, e explicar algo em palavras simples é o teste de que se aprendeu."
+      "nome": "Robert M. Sapolsky",
+      "campo": "Neurociência",
+      "ideia": "A resposta de estresse foi feita para perigos breves, mas os humanos conseguem mantê-la ligada só com pensamentos, e é essa ativação contínua que desgasta."
     },
     {
-      "nome": "Adam Grant",
-      "campo": "Psicologia organizacional",
-      "ideia": "O potencial se mede pela distância percorrida, e cresce com iniciativa, tolerância ao desconforto e disposição de tratar o erro como informação."
+      "nome": "Ethan Kross",
+      "campo": "Psicologia",
+      "ideia": "Ganhar distância da própria conversa interna, falando consigo pelo nome ou olhando o problema de um ponto futuro, reduz a ruminação e devolve proporção."
     },
     {
-      "nome": "Malcolm Gladwell",
-      "campo": "Jornalismo e ciências sociais",
-      "ideia": "Por trás de quem parece fora de série costuma haver anos de prática, oportunidades somadas e um contexto que permitiu insistir."
+      "nome": "Anna Lembke",
+      "campo": "Psiquiatria",
+      "ideia": "Estímulos rápidos e constantes mantêm o cérebro em busca de recompensa, e o equilíbrio volta quando damos a ele intervalos sem estímulo."
     }
   ],
   "pratica": [
-    "Escolha um assunto, do trabalho ou da vida, em que você aceita ser iniciante em 2027, e anote o primeiro passo, pequeno o bastante para fazer ainda nesta semana.",
-    "Explique a alguém de casa, em palavras simples e em dois minutos, algo que você aprendeu em 2026; repare onde a explicação travou.",
-    "Escreva numa folha uma pergunta de trabalho para a qual você ainda não tem resposta e guarde-a na agenda para a volta ao expediente.",
-    "Na primeira semana de janeiro, peça a um colega que lhe ensine algo que ele domina e você não."
+    "Quando perceber a mente correndo para a volta ao trabalho, anote a preocupação num papel com a data em que ela realmente precisa ser tratada e deixe-a lá.",
+    "Faça o jantar de hoje sem celular por perto e repare em como a conversa, ou o silêncio, muda de ritmo.",
+    "Diante de um pensamento que insiste, fale consigo pelo próprio nome, como falaria com um amigo: o que você diria a ele agora?",
+    "Reserve dez minutos da tarde para não fazer nada com estímulo: olhar a janela, ouvir a rua, deixar o corpo desacelerar."
   ],
-  "pergunta": "Em que parte da sua vida você gostaria de voltar a ser aprendiz este ano?",
+  "pergunta": "Que alarme está tocando em você hoje por um perigo que ainda nem chegou?",
   "leituras": [
     {
-      "autor": "Richard Feynman",
-      "obra": "Só pode ser brincadeira, Sr. Feynman!"
+      "autor": "Robert M. Sapolsky",
+      "obra": "Por que as zebras não têm úlceras?"
     },
     {
-      "autor": "Adam Grant",
-      "obra": "Potencial oculto"
+      "autor": "Ethan Kross",
+      "obra": "Chatter"
     },
     {
-      "autor": "Malcolm Gladwell",
-      "obra": "Fora de série"
+      "autor": "Anna Lembke",
+      "obra": "Nação dopamina"
     }
   ],
-  "imagem": "manha",
-  "gerado_em": "2027-01-01T08:20:00-03:00",
-  "audio": "audio/2027-01-01-manha.mp3",
-  "audio_duracao": "3:27"
+  "imagem": "tarde",
+  "gerado_em": "2027-01-01T14:15:00-03:00",
+  "audio": "audio/2027-01-01-tarde.mp3",
+  "audio_duracao": "3:37"
 }
