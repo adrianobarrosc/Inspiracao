@@ -1,5 +1,17 @@
 [
   {
+    "id": "2027-01-01-manha",
+    "data": "2027-01-01",
+    "turno": "manha",
+    "tema": "Aprendizado",
+    "titulo": "Um ano para ser aprendiz de novo",
+    "autores": [
+      "Richard Feynman",
+      "Adam Grant",
+      "Malcolm Gladwell"
+    ]
+  },
+  {
     "id": "2026-12-31-tarde",
     "data": "2026-12-31",
     "turno": "tarde",

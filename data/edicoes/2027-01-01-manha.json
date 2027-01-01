@@ -1,0 +1,61 @@
+{
+  "id": "2027-01-01-manha",
+  "data": "2027-01-01",
+  "turno": "manha",
+  "data_extenso": "Sexta-feira, 1 de janeiro de 2027",
+  "tema": "Aprendizado",
+  "titulo": "Um ano para ser aprendiz de novo",
+  "linha_fina": "Na primeira manhã do ano, em vez de uma meta a conquistar, vale escolher algo que você topa aprender do zero.",
+  "texto": [
+    "O primeiro dia do ano quase sempre amanhece devagar. A cidade acorda tarde, as ruas ficam mais quietas, e não há expediente esperando. É uma manhã boa para uma pergunta diferente das resoluções de costume. Em vez de perguntar o que você quer conquistar em 2027, vale perguntar: o que você gostaria de aprender?",
+    "Richard Feynman passou a vida tratando a curiosidade como uma forma de alegria. Ele falava do prazer de descobrir como as coisas funcionam e dizia que não se incomodava em não saber; achava mais interessante conviver com dúvidas do que se agarrar a respostas que podiam estar erradas. Para ele, o teste de que alguém tinha aprendido algo era conseguir explicá-lo em palavras simples. Quando a explicação travava, não era motivo de vergonha, era um mapa mostrando exatamente onde continuar estudando.",
+    "Adam Grant, ao escrever sobre potencial, propõe mudar a pergunta que costumamos fazer sobre as pessoas, inclusive sobre nós mesmos. O que importa, segundo ele, não é de onde alguém parte, mas até onde consegue chegar. E o que faz diferença nesse caminho não é um talento escondido, mas algumas disposições que se cultivam: tomar a iniciativa de buscar o que não se sabe, aceitar o desconforto de parecer desajeitado no começo, tratar o erro como informação. Grant observa que muita gente evita justamente o método de aprendizado que mais funciona, porque ele é o menos confortável.",
+    "Malcolm Gladwell chega a uma conclusão vizinha por outro caminho. Ao contar histórias de pessoas consideradas fora de série, ele mostra que por trás do brilho quase sempre há anos de prática, oportunidades que se somaram e um contexto que permitiu insistir. A lição não é que tudo depende de sorte, nem que basta esforço. É que aprender de verdade leva tempo, e que o tempo investido com constância rende mais do que o gênio que aparece de uma vez.",
+    "No trabalho jurídico do serviço público, essa atitude de aprendiz é menos um luxo do que uma necessidade. As normas mudam, surgem entendimentos novos dos tribunais e dos órgãos de controle, cada contrato de obra traz uma situação que o anterior não trazia. O parecer mais seguro raramente é o de quem acha que já sabe tudo. Costuma ser o de quem ainda se dá ao trabalho de conferir, de perguntar ao colega que conhece melhor o assunto, de reler a norma antes de citá-la de cabeça.",
+    "Talvez por isso a melhor resolução para hoje seja pequena e curiosa. Escolher um assunto, do trabalho ou da vida, em que você topa ser iniciante outra vez. Pode ser um tema jurídico que sempre pareceu nebuloso, um instrumento musical, uma língua, uma receita de família. Não precisa virar meta com prazo e planilha. Precisa apenas de um primeiro passo e da permissão para ser ruim nele por um tempo.",
+    "Ser aprendiz é uma forma de continuar jovem por dentro sem fingir que não se sabe nada. É olhar para o ano que começa e enxergar nele, antes de tudo, um lugar para crescer."
+  ],
+  "destaque": "O parecer mais seguro raramente é o de quem acha que já sabe tudo.",
+  "autores": [
+    {
+      "nome": "Richard Feynman",
+      "campo": "Física",
+      "ideia": "A curiosidade é uma fonte de alegria, não saber é um bom ponto de partida, e explicar algo em palavras simples é o teste de que se aprendeu."
+    },
+    {
+      "nome": "Adam Grant",
+      "campo": "Psicologia organizacional",
+      "ideia": "O potencial se mede pela distância percorrida, e cresce com iniciativa, tolerância ao desconforto e disposição de tratar o erro como informação."
+    },
+    {
+      "nome": "Malcolm Gladwell",
+      "campo": "Jornalismo e ciências sociais",
+      "ideia": "Por trás de quem parece fora de série costuma haver anos de prática, oportunidades somadas e um contexto que permitiu insistir."
+    }
+  ],
+  "pratica": [
+    "Escolha um assunto, do trabalho ou da vida, em que você aceita ser iniciante em 2027, e anote o primeiro passo, pequeno o bastante para fazer ainda nesta semana.",
+    "Explique a alguém de casa, em palavras simples e em dois minutos, algo que você aprendeu em 2026; repare onde a explicação travou.",
+    "Escreva numa folha uma pergunta de trabalho para a qual você ainda não tem resposta e guarde-a na agenda para a volta ao expediente.",
+    "Na primeira semana de janeiro, peça a um colega que lhe ensine algo que ele domina e você não."
+  ],
+  "pergunta": "Em que parte da sua vida você gostaria de voltar a ser aprendiz este ano?",
+  "leituras": [
+    {
+      "autor": "Richard Feynman",
+      "obra": "Só pode ser brincadeira, Sr. Feynman!"
+    },
+    {
+      "autor": "Adam Grant",
+      "obra": "Potencial oculto"
+    },
+    {
+      "autor": "Malcolm Gladwell",
+      "obra": "Fora de série"
+    }
+  ],
+  "imagem": "manha",
+  "gerado_em": "2027-01-01T08:20:00-03:00",
+  "audio": "audio/2027-01-01-manha.mp3",
+  "audio_duracao": "3:27"
+}
